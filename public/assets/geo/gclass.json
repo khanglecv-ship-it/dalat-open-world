@@ -1,0 +1,260 @@
+{
+ "version": 1,
+ "v": "98ab2f28",
+ "generator": "tools/ground_classes.py",
+ "generated": "2026-12-15 21:27",
+ "note": "Ground classes for src/terrain/terrain.js. Files are gzip streams of row-delta (mod 256) byte planes; fetch with ?v=<v>.",
+ "fine": {
+  "file": "gclass_fine.bin",
+  "bytes": 5994002,
+  "x0": -1280.0,
+  "z0": -1280.0,
+  "cell": 1.0,
+  "nx": 2560,
+  "nz": 2560,
+  "samples": "cell centres",
+  "planes": [
+   "wall_dist_all",
+   "road_dist",
+   "area_sdf",
+   "plot_sdf",
+   "area_class",
+   "plot_hash",
+   "road_info",
+   "angle"
+  ],
+  "textures": {
+   "linear": [
+    "wall_dist_all",
+    "road_dist",
+    "area_sdf",
+    "plot_sdf"
+   ],
+   "nearest": [
+    "area_class",
+    "plot_hash",
+    "road_info",
+    "angle"
+   ]
+  }
+ },
+ "mapped": {
+  "file": "gclass_mapped.bin",
+  "bytes": 1498085,
+  "planes": [
+   "wall_dist_mapped"
+  ],
+  "note": "same grid as fine; fetched only with ?infill=0 and swapped in for wall_dist_all"
+ },
+ "coarse": {
+  "file": "gclass_coarse.bin",
+  "bytes": 1746464,
+  "x0": -5200.0,
+  "z0": -2000.0,
+  "cell": 5.0,
+  "nx": 1641,
+  "nz": 2241,
+  "samples": "grid nodes (same grid as ground.bin)",
+  "planes": [
+   "road_dist",
+   "wall_dist_all",
+   "green_sdf",
+   "paved_sdf"
+  ]
+ },
+ "encoding": {
+  "wall_dist_*": "fine: d = (v - 64) / 20 m (signed, negative inside a footprint); coarse: d = (v - 64) / 4",
+  "road_dist": "distance to the nearest frontage carriageway edge (centreline - w/2); fine: d = (v - 40) / 10; coarse: (v - 40) / 4",
+  "area_sdf": "signed distance to the boundary of the area whose class is in area_class (positive inside); d = (v - 128) / 10",
+  "green_sdf / paved_sdf": "coarse signed distance to green (grass, garden, pitch, cemetery) / paved (plaza, asphalt, parking, court, hex) areas; d = (v - 128) / 4",
+  "plot_sdf": "signed distance to the nearest plot boundary (bisector between the two nearest footprints), + on the side of the larger plot_hash; d = (v - 128) / 20",
+  "plot_hash": "hash of the nearest building (per-plot frontage terraces / yards); inside an area: per-area pattern variant (plaza kind = v >> 6)",
+  "angle": "paving orientation, a = v / 256 * pi (x east, z south): own house for private terraces, nearest road segment otherwise, area outline inside areas",
+  "road_info": "nearest frontage road: bits 0-1 paving style, bit 2 roads.js draws a sidewalk strip, bit 3 strip is 2.6 m (else 1.6 m), bits 4-7 road rank"
+ },
+ "classes": {
+  "0": "none",
+  "1": "plaza",
+  "2": "asphalt_plaza",
+  "3": "parking",
+  "4": "court",
+  "5": "grass",
+  "6": "garden",
+  "7": "pitch",
+  "8": "earth",
+  "9": "cemetery",
+  "10": "forest",
+  "11": "hex_tiles",
+  "12": "zebra"
+ },
+ "styles": {
+  "0": "private terraces (per-plot patchwork)",
+  "1": "municipal grey square tiles",
+  "2": "terrazzo (2026 renovation)",
+  "3": "plain cast cement (alleys, service roads)"
+ },
+ "terrazzo_streets": [
+  "3 Tháng 2",
+  "Ba Tháng Hai",
+  "Nam Kỳ Khởi Nghĩa",
+  "Phan Bội Châu"
+ ],
+ "private_streets": [
+  "Trương Công Định"
+ ],
+ "sources": [
+  "OSM (ODbL) via data/raw/osm_highways.json, osm_pois.json, osm_water.json and the processed areas/roads/water/bld JSON",
+  "ESA WorldCover 2021 (cover.bin)",
+  "inferred infill lots (infill.json, inf:1) are kept in their own wall-distance plane"
+ ],
+ "inferred": [
+  {
+   "what": "plaza",
+   "name": "Chợ Đà Lạt walkway under the cầu nổi",
+   "area_m2": 904,
+   "basis": "strip between the Hòa Bình / market retaining wall (references/28_slopes/EDGE_LINE.md) and the back of the shophouse row OSM 1445968075, levelled by tools/slope_fix.py --market-ground; user screenshot u2 (paved pedestrian lane with stalls); paving kind inferred"
+  },
+  {
+   "what": "parking",
+   "osm": "way/486771719",
+   "name": "Bãi đậu Khu Hòa Bình",
+   "radius_m": 19.3,
+   "area_m2": 366,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1275204057",
+   "name": "",
+   "radius_m": 8.0,
+   "area_m2": 183,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1353912250",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 411,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1356814973",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 483,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1391527304",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 635,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1427022865",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 784,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1475018572",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 591,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1476505440",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 407,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1509984841",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 747,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1525439222",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 366,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "parking",
+   "osm": "way/1593573130",
+   "name": "",
+   "radius_m": 16.0,
+   "area_m2": 716,
+   "basis": "OSM centre only (no polygon on disk); extent = open ground round the centre"
+  },
+  {
+   "what": "asphalt_plaza",
+   "name": "Khu Hòa Bình forecourt",
+   "area_m2": 447,
+   "basis": "flood fill of the open ground inside the loop roads, split at the facade line; references/16_khu_hoa_binh §2.1, 20_social_refs §2d"
+  },
+  {
+   "what": "plaza",
+   "name": "Khu Hòa Bình island pavement round the cinema",
+   "area_m2": 752,
+   "basis": "flood fill of the open ground inside the loop roads, split at the facade line; references/16_khu_hoa_binh §2.1, 20_social_refs §2d"
+  },
+  {
+   "what": "zebra",
+   "centre": [
+    -124.0,
+    -75.2
+   ],
+   "size_m": [
+    9.0,
+    3.5
+   ],
+   "basis": "position read off references/20_social_refs/tiktok/khu_hoa_binh_plaza_cinema_day_tet2026.jpg (approximate)"
+  },
+  {
+   "what": "plaza",
+   "name": "Chợ Đà Lạt east forecourt",
+   "area_m2": 752,
+   "basis": "flood fill (r 30 m) of the open ground between the market east facade and the roundabout ring road; refs 20_social_refs tiktok market shots"
+  }
+ ],
+ "stats": {
+  "fine_class_m2": {
+   "plaza": 10469,
+   "asphalt_plaza": 678,
+   "parking": 5689,
+   "court": 2764,
+   "grass": 906823,
+   "garden": 31370,
+   "pitch": 15445,
+   "forest": 117968,
+   "zebra": 96
+  },
+  "coarse_class_m2": {
+   "plaza": 13200,
+   "parking": 19025,
+   "court": 32100,
+   "grass": 2377775,
+   "garden": 193625,
+   "pitch": 30900,
+   "earth": 145700,
+   "cemetery": 256775,
+   "forest": 32086025
+  }
+ }
+}

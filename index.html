@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đà Lạt — Real World Open World</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<link rel="stylesheet" href="src/ui/style.css">
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.187.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="loading"><div class="t">ĐÀ LẠT</div><div class="s">Real-world reconstruction · OSM · Copernicus DEM · ESA WorldCover</div><div id="loadmsg">Loading geography…</div><div class="bar"><i id="loadbar"></i></div></div>
+<div id="hud" hidden>
+  <div id="loc"></div>
+  <div id="speed"></div>
+  <div id="prompt"></div>
+  <canvas id="minimap" width="220" height="220"></canvas>
+  <div id="help">WASD move · Shift run · Space jump · Mouse/drag look · V camera · F enter/exit vehicle · M map · Y fly · T time · B sunrise · O weather/time panel · H sunset · N night · R weather · J rain · G landmarks · P photo · K NĐQ provisional markers · U perf graph</div>
+  <div id="fps"></div>
+</div>
+<div id="menu" hidden></div>
+<div id="bigmap" hidden><canvas id="bigmapc"></canvas><div class="hint">Click to travel · M to close</div></div>
+<script type="module" src="src/core/main.js"></script>
+</body>
+</html>
