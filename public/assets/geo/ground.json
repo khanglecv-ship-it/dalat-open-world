@@ -1,0 +1,11 @@
+{
+ "cell": 5.0,
+ "nx": 1641,
+ "nz": 2241,
+ "x0": -5200.0,
+ "z0": -2000.0,
+ "encoding": "uint16 LE, h = 1000 + v/20",
+ "source": "Copernicus GLO-30 DSM upsampled to 5 m, canopy-corrected, OSM roads carved, OSM lakes cut",
+ "min": 1080.1040683588944,
+ "max": 1739.6711210609453
+}

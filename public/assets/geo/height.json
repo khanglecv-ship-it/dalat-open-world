@@ -1,0 +1,15 @@
+{
+ "source": "Copernicus DEM GLO-30 (DSM), tile N11 E108, bilinear resample",
+ "cell": 10.0,
+ "nx": 821,
+ "nz": 1121,
+ "x0": -5200.0,
+ "z0": -2000.0,
+ "min": 1086.473876953125,
+ "max": 1748.89404296875,
+ "origin_utm49n": [
+  220850.0,
+  1321490.0
+ ],
+ "vertical": "EGM2008 (Copernicus native)"
+}

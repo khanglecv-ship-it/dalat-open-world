@@ -1,0 +1,8 @@
+{
+ "_comment": "Anchor for 22B and 31 Nguyen Dinh Quan (owner-confirmed: directly opposite each other). Not geocoded by any source. Move it by editing distance_from_hoang_van_thu_m (metres west along OSM way 1427440052 from its junction with Hoang Van Thu) and side_22B ('north' or 'south').",
+ "distance_from_hoang_van_thu_m": 245,
+ "side_22B": "north",
+ "uncertainty_m": 25,
+ "status": "evidence-based (No. 31); 22B by owner statement only",
+ "basis": "references/22_ndq_camly/NOTES.md (2026-12-14): No. 31 verified address on the downhill SOUTH side at ~245 m (220-260) along OSM way 1427440052 from Hoang Van Thu - phone check-in pin at 222 m, Aug-2026 video frame with the 'HEM 31' sign beside the villa, villa photos, slope. 22B exists as an address but is only placed by the owner's 'opposite 31' statement (north side)."
+}
