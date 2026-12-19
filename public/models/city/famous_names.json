@@ -1,0 +1,7 @@
+{
+  "note": "Real names of famous places OUTSIDE the TCĐ hero block, printed as sign TEXT on the city GLB building that contains (or is nearest to, <= 6 m) the point. User approved real names 2026-12-14. Text only: no logos. Each entry cites its source; colours are approximations. Read by blender/scripts/build_city.py; rebuild the cell after editing.",
+  "places": [
+    { "id": "n6152520385", "name": "Café Tùng", "x": -124.3, "z": -150.3, "text": "CAFÉ TÙNG", "bg": [0.24, 0.15, 0.09], "fg": [0.96, 0.80, 0.26],
+      "src": "NOTES §11 #5 (Google 4.4 / 1,191 reviews; projecting dark-brown box sign, name in gold-yellow serif); OSM n6152520385 'Tùng Coffee', 6 Khu Hòa Bình" }
+  ]
+}

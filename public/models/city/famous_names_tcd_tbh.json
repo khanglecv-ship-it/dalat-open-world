@@ -1,0 +1,11 @@
+{
+  "note": "tcd_tbh area builder (2026-12-15). Real names OUTSIDE the arch.js TCĐ hero zone, printed as sign TEXT on the city building that contains (or is nearest to, <= 6 m) the point. Text only, no logos. Sources: references/21_truong_cong_dinh/AREA_2026.md (§3, §4, verification §10). Colours are approximations.",
+  "places": [
+    { "id": "n14304989225", "name": "La Lapine – Bakery & Coffee (16 TBH)", "x": -180.3, "z": -167.5, "text": "LA LAPINE", "bg": [0.95, 0.79, 0.30], "fg": [0.29, 0.16, 0.08],
+      "src": "AREA_2026 TBH-N16 + §10.1 #5 (OSM n14304989225 2026-10-21; branch opened Dec 2025, venue FB; 'yellow arched awning and wall' per its own site, M)", "confidence": "H pos / M look" },
+    { "id": "w1304439942", "name": "Primavera Italian Restaurant (54/7 PĐP)", "x": -288.4, "z": -151.0, "text": "PRIMAVERA", "bg": [0.16, 0.24, 0.16], "fg": [0.96, 0.92, 0.80],
+      "src": "AREA_2026 NB-L-prim + §10.2 (OSM-named way w1304439942 levels 2; own site primaveradalat.com, Trip.com with post-2025 ward name, Tripadvisor 4.4/463)", "confidence": "M (status), H (footprint)" },
+    { "id": "n13420664201", "name": "Bánh Căn Út Cưng (54/5 PĐP)", "x": -293.7, "z": -153.3, "text": "BÁNH CĂN ÚT CƯNG", "bg": [1.0, 1.0, 1.0], "fg": [0.78, 0.12, 0.11],
+      "src": "AREA_2026 NB-L-utcung + §10.2 (OSM n13420664201, 2025-12-31; opens 06:00)", "confidence": "H pos / L look (sign colours generic)" }
+  ]
+}

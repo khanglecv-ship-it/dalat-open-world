@@ -1,0 +1,295 @@
+{
+ "area": "hoabinh",
+ "note": "Khu Hòa Bình ring (hoabinh agent, 2026-12-15). Excludes the wrongly inferred infill lots (audit A12, B3) and opens the ground floors of every building that faces the plaza, so every corner shows open shops (user priority). The SW corner (Gu Coffee, Last Stop Bar, 1303227323/24, 1303249017-21) is inside the TCĐ hero zone (arch.js, tcd_tbh builder) and is NOT set here. Storeys and heights are left to the city rules. Positions of names: famous_names_hoabinh.json. fix2 (2026-12-15 ~19:50, hoabinh-fix): shopOpen=true on every shopfront entry (all bays open around the square).",
+ "buildings": [
+  {
+   "id": 4000000364,
+   "exclude": true,
+   "note": "inferred infill lot removed (B3); the heritage row fronts the plaza directly",
+   "source": "references/29_structure_audit/AUDIT.md B3 (north arc: inferred 4-5 storey tube houses hide the 2-storey heritage row; 27 §1.6, 16 HOA_BINH_2026 §4)",
+   "confidence": "M"
+  },
+  {
+   "id": 4000000365,
+   "exclude": true,
+   "note": "inferred infill lot removed (B3); the heritage row fronts the plaza directly",
+   "source": "references/29_structure_audit/AUDIT.md B3 (north arc: inferred 4-5 storey tube houses hide the 2-storey heritage row; 27 §1.6, 16 HOA_BINH_2026 §4)",
+   "confidence": "M"
+  },
+  {
+   "id": 4000000366,
+   "exclude": true,
+   "note": "inferred infill lot removed (B3); the heritage row fronts the plaza directly",
+   "source": "references/29_structure_audit/AUDIT.md B3 (north arc: inferred 4-5 storey tube houses hide the 2-storey heritage row; 27 §1.6, 16 HOA_BINH_2026 §4)",
+   "confidence": "M"
+  },
+  {
+   "id": 4000000367,
+   "exclude": true,
+   "note": "inferred infill lot removed (B3); the heritage row fronts the plaza directly",
+   "source": "references/29_structure_audit/AUDIT.md B3 (north arc: inferred 4-5 storey tube houses hide the 2-storey heritage row; 27 §1.6, 16 HOA_BINH_2026 §4)",
+   "confidence": "M"
+  },
+  {
+   "id": 4000000368,
+   "exclude": true,
+   "note": "inferred infill lot removed (B3); the heritage row fronts the plaza directly",
+   "source": "references/29_structure_audit/AUDIT.md B3 (north arc: inferred 4-5 storey tube houses hide the 2-storey heritage row; 27 §1.6, 16 HOA_BINH_2026 §4)",
+   "confidence": "M"
+  },
+  {
+   "id": 4000000500,
+   "exclude": true,
+   "note": "inferred infill lot removed (A12); terrace edge is open (rap_hoa_binh east terrace)",
+   "source": "references/29_structure_audit/AUDIT.md A12 (east terrace edge is open: railing, benches; 27 §1.5)",
+   "confidence": "M"
+  },
+  {
+   "id": 4000001780,
+   "exclude": true,
+   "note": "inferred infill lot removed (A12); terrace edge is open (rap_hoa_binh east terrace)",
+   "source": "references/29_structure_audit/AUDIT.md A12 (east terrace edge is open: railing, benches; 27 §1.5)",
+   "confidence": "M"
+  },
+  {
+   "id": 1303227312,
+   "shopfront": true,
+   "note": "heritage row on the north arc: open ground floor (Café Tùng / Gội đầu row); storeys unchanged | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 1303227313,
+   "shopfront": true,
+   "note": "heritage row on the north arc: open ground floor (Café Tùng / Gội đầu row); storeys unchanged | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 1303227314,
+   "shopfront": true,
+   "note": "heritage row on the north arc: open ground floor (Café Tùng / Gội đầu row); storeys unchanged | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 1303227315,
+   "shopfront": true,
+   "note": "heritage row on the north arc: open ground floor (Café Tùng / Gội đầu row); storeys unchanged | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 1303227316,
+   "shopfront": true,
+   "note": "heritage row on the north arc: open ground floor (Café Tùng / Gội đầu row); storeys unchanged | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 1303227317,
+   "shopfront": true,
+   "note": "heritage row on the north arc: open ground floor (Café Tùng / Gội đầu row); storeys unchanged | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 1303227318,
+   "shopfront": true,
+   "note": "heritage row on the north arc: open ground floor (Café Tùng / Gội đầu row); storeys unchanged | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000715,
+   "shopfront": true,
+   "note": "NW corner of the plaza: open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000716,
+   "shopfront": true,
+   "note": "NW corner of the plaza: open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000947,
+   "shopfront": true,
+   "note": "NW corner of the plaza: open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000948,
+   "shopfront": true,
+   "note": "NW corner of the plaza: open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 1316150306,
+   "shopfront": true,
+   "note": "NW corner of the plaza: open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": "-13618,-14751,4",
+   "shopfront": true,
+   "note": "NW corner of the plaza: open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000698,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000699,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000700,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000701,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000702,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000001227,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000001228,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000001229,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000001230,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 1348417560,
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": "-14173,-4076,10",
+   "shopfront": true,
+   "note": "B7: bank / telecom shophouse row opposite the cinema (Nguyễn Chí Thanh west side, KHB 32-54): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "AUDIT B7; 20_social NOTES §2d (photo 2026-10-23 cinema_2026_view_out_to_hoabinh_shophouses.jpg: 4-6 storey shophouses, bank + telecom signs, motorbike parking); OSM POIs Sacombank n1152346318, Agribank n4746779323, MobiFone n14366605702 (39 KHB), BIDV n1152352785",
+   "confidence": "M",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000472,
+   "shopfront": true,
+   "note": "SE corner (Lê Đại Hành head): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000473,
+   "shopfront": true,
+   "note": "SE corner (Lê Đại Hành head): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000707,
+   "shopfront": true,
+   "note": "SE corner (Lê Đại Hành head): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000708,
+   "shopfront": true,
+   "note": "SE corner (Lê Đại Hành head): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000709,
+   "shopfront": true,
+   "note": "SE corner (Lê Đại Hành head): open ground floor | fix2: every shop bay open (shopOpen; build_city leaves 4-15 % random closed bays otherwise)",
+   "source": "16 NOTES §5 #12 (ground floors round the plaza are open cafés and shops); 20_social NOTES §2d; Thanh Niên 23/10/2026 photo (16 HOA_BINH_2026 S3)",
+   "confidence": "L",
+   "shopOpen": true
+  },
+  {
+   "id": 4000000501,
+   "shopfront": true,
+   "shopOpen": true,
+   "note": "NE corner of the loop toward Phan Bội Châu / the bridgehead: open ground floor (fix2). Inferred infill lot; video QEwy90 06:45-07:00 (Aug 2026, night) shows the NE corner shops open (Photo Hồng Châu, 1989 coffee & tea) but their exact lots are not matched",
+   "source": "references/30_video_qewy90/NOTES.md 2.2 (NE corner)",
+   "confidence": "L"
+  }
+ ]
+}

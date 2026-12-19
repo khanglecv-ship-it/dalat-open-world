@@ -1,0 +1,113 @@
+{
+ "note": "Khu Hòa Bình real names (hoabinh agent, 2026-12-15). Text only, no logos. Positions from OSM POIs; VietinBank / Kim Oanh / Liên Minh are seen in 2026 photos but have no position source, so they are NOT placed.",
+ "places": [
+  {
+   "id": "n1152346318",
+   "name": "Sacombank",
+   "x": -152.0,
+   "z": -45.7,
+   "text": "SACOMBANK",
+   "bg": [
+    0.0,
+    0.33,
+    0.62
+   ],
+   "fg": [
+    1,
+    1,
+    1
+   ],
+   "src": "OSM POI (undated; position M) n1152346318; bank row seen across the plaza in the 2026-10-23 photo (20_social §2d); colours approximate"
+  },
+  {
+   "id": "n4746779323",
+   "name": "Agribank",
+   "x": -130.3,
+   "z": -29.0,
+   "text": "AGRIBANK",
+   "bg": [
+    0.55,
+    0.08,
+    0.12
+   ],
+   "fg": [
+    1,
+    1,
+    1
+   ],
+   "src": "OSM POI (undated; position M) n4746779323; 20_social §2d; colours approximate"
+  },
+  {
+   "id": "n14366605702",
+   "name": "MobiFone, 39 Khu Hòa Bình",
+   "x": -126.4,
+   "z": -24.5,
+   "text": "MOBIFONE",
+   "bg": [
+    0.97,
+    0.97,
+    0.97
+   ],
+   "fg": [
+    0.0,
+    0.3,
+    0.65
+   ],
+   "src": "OSM POI (undated; position M) n14366605702 'MobiPhone', 39 Khu Hòa Bình; MobiFone sign visible in the 2026-10-23 photo (20_social §2d); colours approximate"
+  },
+  {
+   "id": "n1152352785",
+   "name": "BIDV",
+   "x": -135.0,
+   "z": 0.0,
+   "text": "BIDV",
+   "bg": [
+    0.0,
+    0.42,
+    0.42
+   ],
+   "fg": [
+    1,
+    1,
+    1
+   ],
+   "src": "OSM POI (undated; position M) n1152352785; BIDV building named in 20_social §2d; colours approximate"
+  },
+  {
+   "id": "n14305140754",
+   "name": "Hồng Trà Hòa Bình",
+   "x": -127.3,
+   "z": 0.6,
+   "text": "HỒNG TRÀ HÒA BÌNH",
+   "bg": [
+    0.62,
+    0.12,
+    0.1
+   ],
+   "fg": [
+    0.98,
+    0.9,
+    0.6
+   ],
+   "src": "OSM POI (undated; position M) n14305140754, 50-52 Khu Hòa Bình; colours approximate"
+  },
+  {
+   "id": "n13016769301",
+   "name": "Eximbank",
+   "x": -130.4,
+   "z": -140.5,
+   "text": "EXIMBANK",
+   "bg": [
+    0.05,
+    0.25,
+    0.55
+   ],
+   "fg": [
+    1,
+    1,
+    1
+   ],
+   "src": "OSM POI (undated; position M) n13016769301; EXIMBANK blue sign west of the plaza in the Thanh Niên 14/12/2026 photo (16 HOA_BINH_2026 §4); colours approximate"
+  }
+ ]
+}

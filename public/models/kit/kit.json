@@ -1,0 +1,930 @@
+{
+ "generated": "2026-12-14 07:08",
+ "tool": "blender/scripts/build_kit.py",
+ "units": "metres; module front = +z, up = +y",
+ "textures": {
+  "stucco": 2.0,
+  "stucco_old": 1.8,
+  "concrete": 2.0,
+  "roof_tile": 2.0,
+  "roof_metal": 1.12,
+  "wood": 1.0,
+  "wood_paint": 1.8,
+  "stone": 1.9,
+  "brick": 1.4,
+  "sidewalk": 1.8,
+  "bark": 2.0,
+  "shutter": 2.0,
+  "foliage": 1.0
+ },
+ "textures_uv_baked": {
+  "stucco": 2.0,
+  "stucco_old": 2.5,
+  "concrete": 2.0,
+  "roof_tile": 2.0,
+  "roof_metal": 2.0,
+  "wood": 1.0,
+  "wood_paint": 1.0,
+  "stone": 1.5,
+  "brick": 1.0,
+  "sidewalk": 1.6,
+  "bark": 1.0,
+  "shutter": 2.0,
+  "foliage": 1.0
+ },
+ "textures_tint": {
+  "stucco": [
+   1.481,
+   1.576,
+   1.605
+  ],
+  "stucco_old": [
+   2.46,
+   2.59,
+   2.71
+  ],
+  "concrete": [
+   1.201,
+   1.212,
+   1.196
+  ],
+  "roof_tile": [
+   0.197,
+   0.084,
+   0.06
+  ],
+  "roof_metal": [
+   1.5,
+   1.34,
+   1.41
+  ],
+  "wood": [
+   0.275,
+   0.152,
+   0.083
+  ],
+  "wood_paint": [
+   1.575,
+   1.902,
+   2.016
+  ],
+  "stone": [
+   1.201,
+   1.563,
+   2.13
+  ],
+  "brick": [
+   0.95,
+   0.95,
+   0.95
+  ],
+  "sidewalk": [
+   1.063,
+   0.994,
+   1.02
+  ],
+  "bark": [
+   0.448,
+   0.274,
+   0.234
+  ],
+  "shutter": [
+   1.45,
+   1.4,
+   1.29
+  ],
+  "foliage": [
+   1,
+   1,
+   1
+  ]
+ },
+ "textures_contrast": {
+  "stucco_old": {
+   "k": 0.3,
+   "mean": [
+    0.2435,
+    0.2224,
+    0.1837
+   ]
+  }
+ },
+ "textures_note": "CC0 install 2026-12-15 (Poly Haven, see DATA_SOURCES.md): textures = real size in m of one texture tile; textures_uv_baked = tile size the dalat_kit.gltf UVs were baked at (build_kit.py TEXINFO); runtime repeat = baked / real (arch.js: own UV tile per set / real; cityModels.js: 2.0 / real). textures_tint = per-channel albedo multiplier (CC0 linear mean -> old procedural mean) so vertex palettes keep value and hue. textures_contrast[slot] = {k, mean}: albedo contrast cut around the CC0 linear mean (arch.js; stucco_old moss would swamp the wall paint). foliage stays procedural. Re-running build_kit.py regenerates the procedural set into public/assets/tex and rewrites this file.",
+ "modules": {
+  "win_villa": {
+   "kind": "window",
+   "min": [
+    -1.02,
+    -0.07,
+    -0.125
+   ],
+   "max": [
+    1.02,
+    1.7100000000000002,
+    0.18
+   ],
+   "mats": [
+    "M_wood_paint",
+    "M_glass",
+    "M_concrete",
+    "M_stucco"
+   ],
+   "tris": 780,
+   "W": 1.0,
+   "H": 1.5,
+   "style": "villa"
+  },
+  "win_old": {
+   "kind": "window",
+   "min": [
+    -1.02,
+    -0.07,
+    -0.125
+   ],
+   "max": [
+    1.02,
+    1.35,
+    0.18
+   ],
+   "mats": [
+    "M_wood_paint",
+    "M_glass",
+    "M_concrete"
+   ],
+   "tris": 684,
+   "W": 1.0,
+   "H": 1.35,
+   "style": "old"
+  },
+  "win_plain": {
+   "kind": "window",
+   "min": [
+    -0.6799999999999999,
+    -0.07,
+    -0.125
+   ],
+   "max": [
+    0.6799999999999999,
+    1.4,
+    0.18
+   ],
+   "mats": [
+    "M_frame_white",
+    "M_glass",
+    "M_concrete"
+   ],
+   "tris": 180,
+   "W": 1.2,
+   "H": 1.4,
+   "style": "plain"
+  },
+  "win_modern": {
+   "kind": "window",
+   "min": [
+    -0.83,
+    -0.07,
+    -0.126
+   ],
+   "max": [
+    0.83,
+    1.5,
+    0.18
+   ],
+   "mats": [
+    "M_frame_alu",
+    "M_glass",
+    "M_concrete"
+   ],
+   "tris": 108,
+   "W": 1.5,
+   "H": 1.5,
+   "style": "modern"
+  },
+  "win_small": {
+   "kind": "window",
+   "min": [
+    -0.38,
+    -0.07,
+    -0.125
+   ],
+   "max": [
+    0.38,
+    0.6,
+    0.18
+   ],
+   "mats": [
+    "M_frame_white",
+    "M_glass",
+    "M_concrete"
+   ],
+   "tris": 180,
+   "W": 0.6,
+   "H": 0.6,
+   "style": "plain"
+  },
+  "door_wood": {
+   "kind": "door",
+   "min": [
+    -0.7000000000000001,
+    -0.06,
+    -0.14500000000000002
+   ],
+   "max": [
+    0.7000000000000001,
+    2.5,
+    0.23
+   ],
+   "mats": [
+    "M_wood",
+    "M_glass",
+    "M_stone"
+   ],
+   "tris": 144,
+   "W": 1.3,
+   "H": 2.5,
+   "style": "wood"
+  },
+  "door_french": {
+   "kind": "door",
+   "min": [
+    -0.7000000000000001,
+    -0.06,
+    -0.14500000000000002
+   ],
+   "max": [
+    0.7000000000000001,
+    2.4,
+    0.23
+   ],
+   "mats": [
+    "M_wood_paint",
+    "M_glass",
+    "M_concrete"
+   ],
+   "tris": 240,
+   "W": 1.3,
+   "H": 2.4,
+   "style": "french"
+  },
+  "shop_bay": {
+   "kind": "shopfront",
+   "min": [
+    -1.6500000000000001,
+    0.0,
+    -3.025
+   ],
+   "max": [
+    1.6500000000000001,
+    2.9,
+    0.22999999999999998
+   ],
+   "mats": [
+    "M_frame_alu",
+    "M_shutter",
+    "M_sidewalk",
+    "M_interior",
+    "M_wood",
+    "M_plastic_color",
+    "M_lamp"
+   ],
+   "tris": 312,
+   "W": 3.2,
+   "H": 2.9
+  },
+  "rail_iron": {
+   "kind": "railing",
+   "min": [
+    0.0,
+    0.08,
+    -0.03
+   ],
+   "max": [
+    1.0,
+    1.025,
+    0.03
+   ],
+   "mats": [
+    "M_iron"
+   ],
+   "tris": 120,
+   "L": 1.0
+  },
+  "rail_ornate": {
+   "kind": "railing",
+   "min": [
+    0.0,
+    0.08,
+    -0.03
+   ],
+   "max": [
+    1.0,
+    1.025,
+    0.03
+   ],
+   "mats": [
+    "M_iron"
+   ],
+   "tris": 280,
+   "L": 1.0
+  },
+  "gutter_1m": {
+   "kind": "gutter",
+   "min": [
+    0.0,
+    -0.07,
+    -0.009999999999999995
+   ],
+   "max": [
+    1.0,
+    0.01,
+    0.15000000000000002
+   ],
+   "mats": [
+    "M_steel",
+    "M_iron"
+   ],
+   "tris": 44,
+   "L": 1.0
+  },
+  "downpipe_1m": {
+   "kind": "pipe",
+   "min": [
+    -0.06,
+    0.0,
+    -0.07500000000000001
+   ],
+   "max": [
+    0.06,
+    1.0,
+    0.045
+   ],
+   "mats": [
+    "M_steel",
+    "M_iron"
+   ],
+   "tris": 32,
+   "L": 1.0
+  },
+  "ridge_1m": {
+   "kind": "ridge",
+   "min": [
+    0.0,
+    0.0,
+    -0.11
+   ],
+   "max": [
+    1.0,
+    0.11,
+    0.11
+   ],
+   "mats": [
+    "M_terracotta"
+   ],
+   "tris": 12,
+   "L": 1.0
+  },
+  "chimney": {
+   "kind": "roofprop",
+   "min": [
+    -0.425,
+    0.0,
+    -0.325
+   ],
+   "max": [
+    0.425,
+    2.25,
+    0.325
+   ],
+   "mats": [
+    "M_stucco_old",
+    "M_concrete",
+    "M_terracotta"
+   ],
+   "tris": 96
+  },
+  "water_tank": {
+   "kind": "roofprop",
+   "min": [
+    -0.92,
+    0.0,
+    -0.52
+   ],
+   "max": [
+    0.92,
+    1.71,
+    0.52
+   ],
+   "mats": [
+    "M_iron",
+    "M_steel",
+    "M_plastic_white"
+   ],
+   "tris": 304
+  },
+  "solar_heater": {
+   "kind": "roofprop",
+   "min": [
+    -0.95,
+    0.2274584365541057,
+    -0.6949855824363648
+   ],
+   "max": [
+    0.95,
+    1.25,
+    0.5166095730653958
+   ],
+   "mats": [
+    "M_frame_alu",
+    "M_glass",
+    "M_steel"
+   ],
+   "tris": 232
+  },
+  "ac_unit": {
+   "kind": "wallprop",
+   "min": [
+    -0.6070345245811266,
+    -0.04,
+    -0.009999999999999981
+   ],
+   "max": [
+    0.4,
+    0.55,
+    0.41000000000000003
+   ],
+   "mats": [
+    "M_plastic_white",
+    "M_plastic_black",
+    "M_iron"
+   ],
+   "tris": 500
+  },
+  "sign_board": {
+   "kind": "sign",
+   "min": [
+    -0.5,
+    0.0,
+    0.0
+   ],
+   "max": [
+    0.5,
+    1.0,
+    0.081
+   ],
+   "mats": [
+    "M_iron",
+    "M_sign"
+   ],
+   "tris": 14
+  },
+  "awning_1m": {
+   "kind": "wallprop",
+   "min": [
+    -0.5,
+    -0.6120333237641825,
+    -0.001940087761016521
+   ],
+   "max": [
+    0.5,
+    -0.026295143211869126,
+    1.1905369236041663
+   ],
+   "mats": [
+    "M_roof_metal",
+    "M_iron"
+   ],
+   "tris": 56
+  },
+  "utility_pole": {
+   "kind": "pole",
+   "min": [
+    -0.95,
+    0.0,
+    -0.17
+   ],
+   "max": [
+    0.95,
+    8.5,
+    0.312
+   ],
+   "mats": [
+    "M_concrete",
+    "M_iron",
+    "M_porcelain",
+    "M_plastic_black",
+    "M_frame_alu",
+    "M_sign"
+   ],
+   "tris": 1108,
+   "H": 8.5
+  },
+  "street_light": {
+   "kind": "light",
+   "min": [
+    -0.15,
+    0.0,
+    -0.09
+   ],
+   "max": [
+    0.15,
+    8.049827287912244,
+    2.225
+   ],
+   "mats": [
+    "M_frame_alu",
+    "M_lamp"
+   ],
+   "tris": 108,
+   "H": 8.0
+  },
+  "fence_2_5": {
+   "kind": "fence",
+   "min": [
+    0.0,
+    0.0,
+    -0.14
+   ],
+   "max": [
+    2.5,
+    1.6500000000000001,
+    0.14
+   ],
+   "mats": [
+    "M_stucco",
+    "M_concrete",
+    "M_iron"
+   ],
+   "tris": 368,
+   "L": 2.5
+  },
+  "pillar": {
+   "kind": "fence",
+   "min": [
+    -0.26,
+    0.0,
+    -0.26
+   ],
+   "max": [
+    0.26,
+    2.08,
+    0.26
+   ],
+   "mats": [
+    "M_stone",
+    "M_concrete"
+   ],
+   "tris": 84
+  },
+  "gate_3": {
+   "kind": "fence",
+   "min": [
+    -1.475,
+    0.07,
+    -0.03
+   ],
+   "max": [
+    1.475,
+    2.02,
+    0.03
+   ],
+   "mats": [
+    "M_iron"
+   ],
+   "tris": 576,
+   "L": 3.0
+  },
+  "drain_1m": {
+   "kind": "street",
+   "min": [
+    0.0,
+    0.0,
+    -0.2
+   ],
+   "max": [
+    1.0,
+    0.063,
+    0.2
+   ],
+   "mats": [
+    "M_concrete",
+    "M_iron"
+   ],
+   "tris": 108,
+   "L": 1.0
+  },
+  "stool": {
+   "kind": "prop",
+   "min": [
+    -0.16900322823949873,
+    -0.002159697078081032,
+    -0.17194274137196552
+   ],
+   "max": [
+    0.16900322823949873,
+    0.44,
+    0.17194274137196552
+   ],
+   "mats": [
+    "M_plastic_color",
+    "M_plastic_black"
+   ],
+   "tris": 200
+  },
+  "table_low": {
+   "kind": "prop",
+   "min": [
+    -0.3,
+    0.0,
+    -0.3
+   ],
+   "max": [
+    0.3,
+    0.515,
+    0.3
+   ],
+   "mats": [
+    "M_plastic_color",
+    "M_steel"
+   ],
+   "tris": 92
+  },
+  "crate": {
+   "kind": "prop",
+   "min": [
+    -0.21000000000000002,
+    0.0,
+    -0.15
+   ],
+   "max": [
+    0.21000000000000002,
+    0.285,
+    0.15
+   ],
+   "mats": [
+    "M_plastic_color",
+    "M_bottle",
+    "M_steel"
+   ],
+   "tris": 1836
+  },
+  "gas_cylinder": {
+   "kind": "prop",
+   "min": [
+    -0.155,
+    0.0,
+    -0.155
+   ],
+   "max": [
+    0.155,
+    0.62,
+    0.155
+   ],
+   "mats": [
+    "M_lpg_blue",
+    "M_steel",
+    "M_plastic_black"
+   ],
+   "tris": 320
+  },
+  "bucket": {
+   "kind": "prop",
+   "min": [
+    -0.16,
+    0.0,
+    -0.16
+   ],
+   "max": [
+    0.16,
+    0.31,
+    0.16
+   ],
+   "mats": [
+    "M_plastic_color"
+   ],
+   "tris": 192
+  },
+  "styro_planter": {
+   "kind": "plant",
+   "min": [
+    -0.3115176722949319,
+    0.0,
+    -0.19
+   ],
+   "max": [
+    0.3,
+    0.5276100593971949,
+    0.23849601231914624
+   ],
+   "mats": [
+    "M_styro",
+    "M_soil",
+    "M_foliage"
+   ],
+   "tris": 42,
+   "R": 0.3
+  },
+  "motorbike": {
+   "kind": "vehicle",
+   "min": [
+    -0.36,
+    0.0,
+    -0.9055942483735404
+   ],
+   "max": [
+    0.36,
+    1.43,
+    0.9355942483735403
+   ],
+   "mats": [
+    "M_rubber",
+    "M_steel",
+    "M_paint",
+    "M_lamp",
+    "M_plastic_black",
+    "M_sign",
+    "M_iron"
+   ],
+   "tris": 924,
+   "L": 1.85
+  },
+  "pine_tall": {
+   "kind": "tree",
+   "min": [
+    -5.125475642263856,
+    -0.0014831505849189125,
+    -4.173616115053864
+   ],
+   "max": [
+    4.532242624961074,
+    24.479899214865483,
+    4.333794815817195
+   ],
+   "mats": [
+    "M_bark",
+    "M_foliage"
+   ],
+   "tris": 1424,
+   "H": 24
+  },
+  "pine_umbrella": {
+   "kind": "tree",
+   "min": [
+    -3.5154061542492356,
+    -0.0018566176365927608,
+    -4.568776371199785
+   ],
+   "max": [
+    5.198073166525901,
+    19.62999992296548,
+    4.935410186650869
+   ],
+   "mats": [
+    "M_bark",
+    "M_foliage"
+   ],
+   "tris": 1024,
+   "H": 19
+  },
+  "pine_young": {
+   "kind": "tree",
+   "min": [
+    -3.12267119901591,
+    -0.0012195151993683526,
+    -3.5272348811731202
+   ],
+   "max": [
+    2.451496980471237,
+    10.834942463743282,
+    2.6516261524945475
+   ],
+   "mats": [
+    "M_bark",
+    "M_foliage"
+   ],
+   "tris": 1264,
+   "H": 9
+  },
+  "tree_broadleaf": {
+   "kind": "tree",
+   "min": [
+    -4.77581896265998,
+    0.0,
+    -4.86094225003604
+   ],
+   "max": [
+    5.353563591888354,
+    10.265563711136817,
+    5.0936955376500475
+   ],
+   "mats": [
+    "M_bark",
+    "M_foliage"
+   ],
+   "tris": 364,
+   "H": 9
+  },
+  "hydrangea": {
+   "kind": "plant",
+   "min": [
+    -1.2706471222971234,
+    -0.10015464742103622,
+    -0.8755051312361144
+   ],
+   "max": [
+    1.1549873113573783,
+    1.08383407787777,
+    0.9322729787916868
+   ],
+   "mats": [
+    "M_foliage"
+   ],
+   "tris": 44,
+   "R": 0.75
+  },
+  "shrub": {
+   "kind": "plant",
+   "min": [
+    -1.031175610442054,
+    -0.08393165416925705,
+    -1.1960294015203625
+   ],
+   "max": [
+    1.4742825574901632,
+    1.4290691416505608,
+    1.3160268419353123
+   ],
+   "mats": [
+    "M_foliage"
+   ],
+   "tris": 40,
+   "R": 0.9
+  },
+  "fern": {
+   "kind": "plant",
+   "min": [
+    -0.848980691691861,
+    0.05,
+    -1.0041771369036776
+   ],
+   "max": [
+    0.9692083964790138,
+    0.5483440221522827,
+    0.9628043582316264
+   ],
+   "mats": [
+    "M_foliage"
+   ],
+   "tris": 66,
+   "R": 1.0
+  },
+  "grass_tuft": {
+   "kind": "plant",
+   "min": [
+    -0.4019613212951487,
+    0.0,
+    -0.13933181014770282
+   ],
+   "max": [
+    0.25553615205445884,
+    0.5511390292622672,
+    0.3709702028904116
+   ],
+   "mats": [
+    "M_foliage"
+   ],
+   "tris": 12,
+   "R": 0.3
+  },
+  "pot_plant": {
+   "kind": "plant",
+   "min": [
+    -0.4955543610301789,
+    0.0,
+    -0.3995698779289527
+   ],
+   "max": [
+    0.27053842424776553,
+    0.9991040739610044,
+    0.3456020720560115
+   ],
+   "mats": [
+    "M_terracotta",
+    "M_foliage"
+   ],
+   "tris": 160,
+   "R": 0.3
+  }
+ },
+ "materials_tinted_at_runtime": [
+  "M_shutter",
+  "M_stucco",
+  "M_stucco_old",
+  "M_wood_paint",
+  "M_roof_metal",
+  "M_plastic_color",
+  "M_paint",
+  "M_fabric",
+  "M_sign"
+ ],
+ "provenance": "All geometry and textures generated procedurally by this script (no photos, no third-party assets)."
+}
