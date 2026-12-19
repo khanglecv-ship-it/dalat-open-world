@@ -1,0 +1,209 @@
+{
+ "builder": "lattice_tower",
+ "bytes": 148900,
+ "checks": [
+  {
+   "game": [
+    154.31,
+    575.82
+   ],
+   "offset_m": 0.001,
+   "ok": true,
+   "osm_anchor": "OSM way 1521161171 centre 'TT. Viễn Thông Đà Lạt' (data/raw/osm_pois.json)"
+  }
+ ],
+ "city_cells": [],
+ "colliders": [
+  {
+   "cx": 6.0,
+   "cz": 6.0,
+   "hx": 0.9,
+   "hz": 0.9,
+   "name": "leg0",
+   "rot": 0.0,
+   "y0": -0.5,
+   "y1": 12.0
+  },
+  {
+   "cx": -6.0,
+   "cz": 6.0,
+   "hx": 0.9,
+   "hz": 0.9,
+   "name": "leg1",
+   "rot": 0.0,
+   "y0": -0.5,
+   "y1": 12.0
+  },
+  {
+   "cx": -6.0,
+   "cz": -6.0,
+   "hx": 0.9,
+   "hz": 0.9,
+   "name": "leg2",
+   "rot": 0.0,
+   "y0": -0.5,
+   "y1": 12.0
+  },
+  {
+   "cx": 6.0,
+   "cz": -6.0,
+   "hx": 0.9,
+   "hz": 0.9,
+   "name": "leg3",
+   "rot": 0.0,
+   "y0": -0.5,
+   "y1": 12.0
+  },
+  {
+   "cx": 9.2,
+   "cz": -0.25,
+   "hx": 2.0,
+   "hz": 1.75,
+   "name": "shelter",
+   "rot": 0.0,
+   "y0": -0.5,
+   "y1": 3.2
+  }
+ ],
+ "cull_footprints": [],
+ "exclude": [],
+ "exclude_ids": [],
+ "exclude_points": [],
+ "footprint_world": [
+  [
+   146.74,
+   571.98
+  ],
+  [
+   158.14,
+   568.24
+  ],
+  [
+   161.88,
+   579.65
+  ],
+  [
+   150.48,
+   583.39
+  ]
+ ],
+ "glb": "vnpt_tower.glb",
+ "ground": {
+  "corner_ground": [
+   1493.56,
+   1493.87,
+   1492.52,
+   1492.33
+  ],
+  "floor_rule": "min",
+  "floor_y": 1492.33,
+  "method": "bilinear ground.bin at the 4 base corners, floor = min (landmarks.js rule)",
+  "plinth_bottom": -0.5,
+  "sampled_max": 1493.87,
+  "sampled_min": 1492.33
+ },
+ "id": "vnpt_tower",
+ "keepout_world": [],
+ "lod1_distance": 320,
+ "name": "Tháp viễn thông VNPT (\"tháp Eiffel Đà Lạt\"), 8 Trần Phú",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [],
+ "position": {
+  "x": 154.311,
+  "y": 1492.33,
+  "z": 575.815
+ },
+ "provenance": {
+  "base_shelter": {
+   "confidence": "low",
+   "source": "inferred",
+   "value": "small equipment shelter beside the tower"
+  },
+  "colour": {
+   "confidence": "low",
+   "source": "inferred (ICAO-style marking common on tall VN towers); the source does not state the paint",
+   "value": "red/white aviation bands"
+  },
+  "height": {
+   "confidence": "medium (single source, 'khoảng')",
+   "source": "https://mia.vn/cam-nang-du-lich/thap-truyen-hinh-da-lat-21067",
+   "value": "about 90 m"
+  },
+  "location": {
+   "confidence": "high (centre); base outline not in local data",
+   "source": "osm:way/1521161171 (man_made=tower, tower:type=communication, operator=VNPT, name 'TT. Viễn Thông Đà Lạt')",
+   "value": "OSM way 1521161171 centre 11.9373286 N 108.4384696 E -> game (154.31, 575.82); NOTES had ~(100, 620) [U], superseded by the OSM tag"
+  },
+  "night_lights": {
+   "confidence": "medium",
+   "source": "https://mia.vn/cam-nang-du-lich/thap-truyen-hinh-da-lat-21067",
+   "value": "yellow lights along the structure (modelled as strips on the legs, lit only at night)"
+  },
+  "plan_shape": {
+   "confidence": "low",
+   "source": "inferred (source does not give the base shape)",
+   "value": "square, 12 m at the base, 1.7 m at 78 m"
+  },
+  "platforms_antennas": {
+   "confidence": "low",
+   "source": "inferred (generic telecom tower equipment, no logos)",
+   "value": "rest platforms at 30/56/72 m, panel antennas and microwave dishes, 12 m top mast, red obstruction lights"
+  },
+  "rotation": {
+   "confidence": "low",
+   "source": "inferred",
+   "value": "0.317 rad, aligned with the neighbouring OSM building 515288674"
+  },
+  "structure": {
+   "confidence": "medium",
+   "source": "https://mia.vn/cam-nang-du-lich/thap-truyen-hinh-da-lat-21067",
+   "value": "steel cross-braced lattice, wide base tapering upwards (Eiffel-like curved taper)"
+  }
+ },
+ "ramps": [],
+ "rotation_y": 0.317,
+ "source": "OSM way 1521161171 (man_made=tower, tower:type=communication, operator VNPT) + published height; members inferred",
+ "spec_version": 1,
+ "tris": {
+  "lod0": 5886,
+  "lod1": 2784
+ },
+ "v": "0129aee818",
+ "veg_clear": [
+  {
+   "lx": 0,
+   "lz": 0,
+   "r": 9
+  }
+ ],
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    -104.8,
+    48.9
+   ],
+   "fly": false,
+   "look": [
+    0,
+    42,
+    0
+   ],
+   "name": "street (cathedral forecourt, looking NE across Trần Phú)"
+  },
+  {
+   "at": [
+    -140.0,
+    -60.0
+   ],
+   "fly": true,
+   "look": [
+    0,
+    40,
+    0
+   ],
+   "name": "aerial (north-west, with the cathedral)",
+   "y": 95
+  }
+ ]
+}

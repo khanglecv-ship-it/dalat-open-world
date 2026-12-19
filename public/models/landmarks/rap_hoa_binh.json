@@ -1,0 +1,3213 @@
+{
+ "builder": "cinema_hb",
+ "bytes": 1964008,
+ "checks": [
+  {
+   "cell": "-1_-1",
+   "footprint": 308446691,
+   "offset_m": 0.002,
+   "ok": true,
+   "vertex_mean": [
+    -111.85,
+    -112.88
+   ]
+  }
+ ],
+ "city_cells": [
+  "-1_-1"
+ ],
+ "colliders": [
+  {
+   "cx": 0.0,
+   "cz": 1.64,
+   "hx": 9.62,
+   "hz": 28.84,
+   "name": "hall",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 9.2
+  },
+  {
+   "cx": -8.02,
+   "cz": -25.0,
+   "hx": 1.6,
+   "hz": 2.2,
+   "name": "tower",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 19.6
+  },
+  {
+   "cx": 9.35,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col0",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": 6.68,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col1",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": 4.01,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col2",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": 1.34,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col3",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": -1.33,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col4",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": -4.0,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col5",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": -6.67,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col6",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": -9.34,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col7",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": -11.92,
+   "cz": -30.45,
+   "hx": 0.18,
+   "hz": 0.18,
+   "name": "col8",
+   "rot": 0.0,
+   "y0": -1.0,
+   "y1": 3.6
+  },
+  {
+   "cx": -8.86,
+   "cz": -35.15,
+   "hx": 3.36,
+   "hz": 0.15,
+   "name": "plinth_e",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 0.6
+  },
+  {
+   "cx": 8.61,
+   "cz": -35.15,
+   "hx": 1.31,
+   "hz": 0.15,
+   "name": "plinth_w",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 0.6
+  },
+  {
+   "cx": 8.65,
+   "cz": -34.5,
+   "hx": 1.15,
+   "hz": 0.45,
+   "name": "hedge0",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 1.2
+  },
+  {
+   "cx": -8.9,
+   "cz": -34.5,
+   "hx": 3.2,
+   "hz": 0.45,
+   "name": "hedge1",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 1.2
+  },
+  {
+   "cx": 11.6,
+   "cz": -32.8,
+   "hx": 1.3,
+   "hz": 1.6,
+   "name": "hedge2",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 1.2
+  },
+  {
+   "cx": -14.15,
+   "cz": -33.0,
+   "hx": 1.45,
+   "hz": 1.4,
+   "name": "hedge3",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 1.2
+  },
+  {
+   "cx": -29.281,
+   "cz": -33.482,
+   "hx": 1.625,
+   "hz": 0.2,
+   "name": "terrace_parapet0_0",
+   "rot": -1.835,
+   "y0": -2.585,
+   "y1": 0.12
+  },
+  {
+   "cx": -30.587,
+   "cz": -28.649,
+   "hx": 1.781,
+   "hz": 0.2,
+   "name": "terrace_parapet1_0",
+   "rot": -1.835,
+   "y0": -2.48,
+   "y1": 0.223
+  },
+  {
+   "cx": -31.581,
+   "cz": -24.972,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet2_0",
+   "rot": -1.835,
+   "y0": -2.377,
+   "y1": 0.329
+  },
+  {
+   "cx": -32.666,
+   "cz": -20.959,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet3_0",
+   "rot": -1.835,
+   "y0": -2.271,
+   "y1": 0.429
+  },
+  {
+   "cx": -33.75,
+   "cz": -16.947,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet4_0",
+   "rot": -1.835,
+   "y0": -2.171,
+   "y1": 0.526
+  },
+  {
+   "cx": -34.835,
+   "cz": -12.935,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet5_0",
+   "rot": -1.835,
+   "y0": -2.074,
+   "y1": 0.621
+  },
+  {
+   "cx": -35.919,
+   "cz": -8.923,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet6_0",
+   "rot": -1.835,
+   "y0": -1.979,
+   "y1": 0.7
+  },
+  {
+   "cx": -37.004,
+   "cz": -4.91,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet7_0",
+   "rot": -1.835,
+   "y0": -1.9,
+   "y1": 0.7
+  },
+  {
+   "cx": -38.088,
+   "cz": -0.898,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet8_0",
+   "rot": -1.835,
+   "y0": -1.9,
+   "y1": 0.7
+  },
+  {
+   "cx": -39.172,
+   "cz": 3.114,
+   "hx": 2.128,
+   "hz": 0.2,
+   "name": "terrace_parapet9_0",
+   "rot": -1.835,
+   "y0": -1.9,
+   "y1": 0.7
+  },
+  {
+   "cx": -40.254,
+   "cz": 7.117,
+   "hx": 2.118,
+   "hz": 0.2,
+   "name": "terrace_parapet10_0",
+   "rot": -1.835,
+   "y0": -1.9,
+   "y1": 0.7
+  },
+  {
+   "cx": -33.981,
+   "cz": -22.917,
+   "hx": 9.8,
+   "hz": 0.06,
+   "name": "wstair0_rail",
+   "rot": -1.835,
+   "y0": -9.221,
+   "y1": -0.004
+  },
+  {
+   "cx": -43.325,
+   "cz": 0.37,
+   "hx": 10.901,
+   "hz": 0.12,
+   "name": "nsb_cheek",
+   "rot": 1.225,
+   "y0": -9.55,
+   "y1": 0.22
+  },
+  {
+   "cx": -37.709,
+   "cz": 0.216,
+   "hx": 9.45,
+   "hz": 0.12,
+   "name": "nsb_wall",
+   "rot": 1.225,
+   "y0": -9.55,
+   "y1": -0.78
+  },
+  {
+   "cx": -47.587,
+   "cz": 10.704,
+   "hx": 0.482,
+   "hz": 0.08,
+   "name": "nsb_conn",
+   "rot": -2.902,
+   "y0": -6.88,
+   "y1": 0.12
+  },
+  {
+   "cx": 34.7,
+   "cz": -10.3,
+   "hx": 6.5,
+   "hz": 3.8,
+   "name": "plot_ĐẶC SẢN ĐÀ L",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 14.0
+  },
+  {
+   "cx": 34.7,
+   "cz": -2.5,
+   "hx": 6.5,
+   "hz": 4.0,
+   "name": "plot_CÀ PHÊ SÁCH",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 14.0
+  },
+  {
+   "cx": 34.7,
+   "cz": 5.3,
+   "hx": 6.5,
+   "hz": 3.8,
+   "name": "plot_NÓN LEN - ÁO",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 14.0
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    -95.27,
+    -140.24
+   ],
+   [
+    -113.97,
+    -144.75
+   ],
+   [
+    -128.43,
+    -85.52
+   ],
+   [
+    -109.72,
+    -81.01
+   ]
+  ],
+  [
+   [
+    -87.97,
+    -153.31
+   ],
+   [
+    -92.25,
+    -154.93
+   ],
+   [
+    -89.96,
+    -160.96
+   ],
+   [
+    -85.68,
+    -159.34
+   ]
+  ],
+  [
+   [
+    -92.25,
+    -154.93
+   ],
+   [
+    -96.02,
+    -156.35
+   ],
+   [
+    -93.38,
+    -163.32
+   ],
+   [
+    -89.61,
+    -161.89
+   ]
+  ],
+  [
+   [
+    -96.02,
+    -156.35
+   ],
+   [
+    -100.75,
+    -158.14
+   ],
+   [
+    -97.77,
+    -166.05
+   ],
+   [
+    -93.03,
+    -164.26
+   ]
+  ],
+  [
+   [
+    -100.97,
+    -158.3
+   ],
+   [
+    -106.07,
+    -160.01
+   ],
+   [
+    -102.91,
+    -169.44
+   ],
+   [
+    -97.81,
+    -167.74
+   ]
+  ],
+  [
+   [
+    -106.07,
+    -160.01
+   ],
+   [
+    -110.57,
+    -161.51
+   ],
+   [
+    -106.79,
+    -172.85
+   ],
+   [
+    -102.28,
+    -171.34
+   ]
+  ],
+  [
+   [
+    -67.04,
+    -140.66
+   ],
+   [
+    -62.23,
+    -143.25
+   ],
+   [
+    -58.22,
+    -135.81
+   ],
+   [
+    -63.03,
+    -133.22
+   ]
+  ],
+  [
+   [
+    -68.12,
+    -121.62
+   ],
+   [
+    -71.47,
+    -124.52
+   ],
+   [
+    -66.27,
+    -130.53
+   ],
+   [
+    -62.92,
+    -127.63
+   ]
+  ]
+ ],
+ "exclude": [
+  {
+   "cell": "-1_-1",
+   "id": 308446691,
+   "name": "OSM 308446691, Rạp Hòa Bình (replaced by the hero model)",
+   "x": -111.85,
+   "z": -112.88
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model",
+   "x": -88.97,
+   "z": -157.13
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model",
+   "x": -92.81,
+   "z": -159.12
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model",
+   "x": -96.89,
+   "z": -161.2
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model",
+   "x": -101.94,
+   "z": -163.87
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model",
+   "x": -106.43,
+   "z": -166.43
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model",
+   "x": -62.63,
+   "z": -138.24
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model",
+   "x": -67.19,
+   "z": -126.08
+  }
+ ],
+ "exclude_ids": [
+  308446691
+ ],
+ "exclude_points": [
+  {
+   "x": -88.97,
+   "z": -157.13
+  },
+  {
+   "x": -92.81,
+   "z": -159.12
+  },
+  {
+   "x": -96.89,
+   "z": -161.2
+  },
+  {
+   "x": -101.94,
+   "z": -163.87
+  },
+  {
+   "x": -106.43,
+   "z": -166.43
+  },
+  {
+   "x": -62.63,
+   "z": -138.24
+  },
+  {
+   "x": -67.19,
+   "z": -126.08
+  }
+ ],
+ "footprint_world": [
+  [
+   -95.27,
+   -140.24
+  ],
+  [
+   -113.97,
+   -144.75
+  ],
+  [
+   -128.43,
+   -85.52
+  ],
+  [
+   -109.72,
+   -81.01
+  ]
+ ],
+ "glb": "rap_hoa_binh.glb",
+ "ground": {
+  "floor_y": 1498.6,
+  "front_ground_rel": {
+   "front_east": -0.87,
+   "front_west": -0.47,
+   "steps_foot": -0.67
+  },
+  "method": "platform level above the front DEM (~1498.2); plaza 1497.5-1498.0 reached by the steps"
+ },
+ "id": "rap_hoa_binh",
+ "keepout_world": [
+  [
+   [
+    -108.39,
+    -73.83
+   ],
+   [
+    -132.71,
+    -79.76
+   ],
+   [
+    -116.17,
+    -147.57
+   ],
+   [
+    -91.84,
+    -141.64
+   ]
+  ],
+  [
+   [
+    -95.98,
+    -73.18
+   ],
+   [
+    -94.8,
+    -77.07
+   ],
+   [
+    -93.69,
+    -80.89
+   ],
+   [
+    -92.54,
+    -84.83
+   ],
+   [
+    -91.39,
+    -88.72
+   ],
+   [
+    -90.29,
+    -92.47
+   ],
+   [
+    -89.21,
+    -96.37
+   ],
+   [
+    -88.06,
+    -100.4
+   ],
+   [
+    -86.92,
+    -104.3
+   ],
+   [
+    -85.9,
+    -107.99
+   ],
+   [
+    -84.83,
+    -111.93
+   ],
+   [
+    -83.75,
+    -115.83
+   ],
+   [
+    -83.49,
+    -116.77
+   ],
+   [
+    -82.81,
+    -118.96
+   ],
+   [
+    -62.6,
+    -112.0
+   ],
+   [
+    -66.25,
+    -112.0
+   ],
+   [
+    -69.9,
+    -112.0
+   ],
+   [
+    -71.9,
+    -108.36
+   ],
+   [
+    -73.91,
+    -104.72
+   ],
+   [
+    -75.91,
+    -101.08
+   ],
+   [
+    -77.92,
+    -97.44
+   ],
+   [
+    -79.92,
+    -93.8
+   ],
+   [
+    -81.93,
+    -90.15
+   ],
+   [
+    -83.93,
+    -86.51
+   ],
+   [
+    -85.94,
+    -82.87
+   ],
+   [
+    -87.94,
+    -79.23
+   ],
+   [
+    -89.95,
+    -75.59
+   ],
+   [
+    -91.95,
+    -71.95
+   ]
+  ],
+  [
+   [
+    -142.37,
+    -105.92
+   ],
+   [
+    -155.19,
+    -109.04
+   ],
+   [
+    -153.44,
+    -116.23
+   ],
+   [
+    -140.62,
+    -113.1
+   ]
+  ],
+  [
+   [
+    -140.57,
+    -113.3
+   ],
+   [
+    -153.39,
+    -116.43
+   ],
+   [
+    -151.54,
+    -124.01
+   ],
+   [
+    -138.72,
+    -120.88
+   ]
+  ],
+  [
+   [
+    -138.67,
+    -121.07
+   ],
+   [
+    -151.5,
+    -124.2
+   ],
+   [
+    -149.74,
+    -131.39
+   ],
+   [
+    -136.92,
+    -128.26
+   ]
+  ],
+  [
+   [
+    -88.17,
+    -154.07
+   ],
+   [
+    -91.59,
+    -155.37
+   ],
+   [
+    -89.76,
+    -160.19
+   ],
+   [
+    -86.34,
+    -158.9
+   ]
+  ],
+  [
+   [
+    -92.36,
+    -155.77
+   ],
+   [
+    -95.38,
+    -156.9
+   ],
+   [
+    -93.27,
+    -162.48
+   ],
+   [
+    -90.25,
+    -161.34
+   ]
+  ],
+  [
+   [
+    -96.19,
+    -157.32
+   ],
+   [
+    -99.98,
+    -158.75
+   ],
+   [
+    -97.59,
+    -165.08
+   ],
+   [
+    -93.8,
+    -163.65
+   ]
+  ],
+  [
+   [
+    -101.16,
+    -159.41
+   ],
+   [
+    -105.24,
+    -160.78
+   ],
+   [
+    -102.72,
+    -168.33
+   ],
+   [
+    -98.64,
+    -166.97
+   ]
+  ],
+  [
+   [
+    -106.14,
+    -161.29
+   ],
+   [
+    -109.74,
+    -162.49
+   ],
+   [
+    -106.72,
+    -171.57
+   ],
+   [
+    -103.11,
+    -170.36
+   ]
+  ],
+  [
+   [
+    -66.16,
+    -140.18
+   ],
+   [
+    -62.31,
+    -142.25
+   ],
+   [
+    -59.1,
+    -136.3
+   ],
+   [
+    -62.95,
+    -134.22
+   ]
+  ],
+  [
+   [
+    -67.94,
+    -122.51
+   ],
+   [
+    -70.61,
+    -124.83
+   ],
+   [
+    -66.45,
+    -129.64
+   ],
+   [
+    -63.77,
+    -127.32
+   ]
+  ]
+ ],
+ "lod1_distance": 240,
+ "name": "Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "-1_-1",
+   "centre": [
+    -111.85,
+    -112.88
+   ],
+   "id": 308446691,
+   "src": "osm"
+  }
+ ],
+ "position": {
+  "x": -111.85,
+  "y": 1498.6,
+  "z": -112.88
+ },
+ "provenance": {
+  "cafe_front": {
+   "confidence": "high (materials), medium (layout)",
+   "source": "fact-check (post-October state); ref 20 §2c",
+   "value": "cream plinth, dark-brown timber wall with pilasters, glazed entrance, gold RẠP 3/4 fascia letters"
+  },
+  "cafe_lan": {
+   "confidence": "high (exists, stools), low (exact spot, cart form)",
+   "source": "Znews 25/10/2025 (16 HOA_BINH_2026 S8)",
+   "value": "coffee cart 'CÀ PHÊ LAN' + low plastic stools at the terrace's south end"
+  },
+  "canopy_columns": {
+   "confidence": "high (count), medium (spacing)",
+   "source": "fact-check (9 posts, 2.8-3.3 m, ratio 1.1-1.35); spacing fitted to the 19.24 m OSM front",
+   "value": "flat white canopy at 3.6-3.95 m on 9 posts: 8 regular at 2.67 m (height/bay 1.35) + the SE corner post where the front and arcade canopies meet"
+  },
+  "detail_2026_12_15": {
+   "confidence": "high (planters / stools / trees exist), low (species, numbers, colours)",
+   "source": "video QEwy90 05:20-06:15 (planters with magenta bedding, granite, cypress row, white light bollards); Znews 2025 (Cà phê Lan stools); hydrangea pots, bedding species, plate numbers, helmets INFERRED",
+   "value": "terrace dressing detail: Cà phê Lan low plastic stools modelled (seat, skirt, splayed legs; they read as coloured buckets), lamp-side pots = glazed pots with hydrangea (was cones with icosahedra), planters with base course, block joints, bevelled overhanging coping, soil, leafy mound + magenta / pink bedding flowers, layered conifers, textured granite slabs (CB_concrete), stair (a) outer flank coursing + cap, per-bike plates / 4 models / helmets, bollard diffuser bands, night light pools, café glow / lit windows toned down (lit flag 0.5 / 0.6)"
+  },
+  "east_terrace": {
+   "confidence": "high (terrace, railing, benches, wall exist), medium (wall height), low (exact edge line, number/positions of benches, lamps, bikes, planters)",
+   "source": "Znews 1/10/2025 + 25/10/2025; Báo Lâm Đồng 2/4/2026; structure audit references/29_structure_audit/AUDIT.md A3 (16 NOTES §2.3-2.4, 19 V8 ~Nov 2026, 27 §1.5)",
+   "value": "plaza-level paved terrace on the east edge (the Phong Lan kiosk row was removed from 10/9/2025; planters with 3 kinds of flowers Oct 2025; motorbike parking added by Apr 2026), light-grey paving, black iron railing with lamp posts and potted flowers, outward-facing slat benches, over a grey stone retaining wall about 8-10 m high toward the market lane"
+  },
+  "east_terrace_edge": {
+   "confidence": "medium (agreed line), position inferred +-3 m",
+   "source": "references/28_slopes/EDGE_LINE.md (slopes agent)",
+   "value": "E0 (-103.9,-61.3) -> E1 (-69.9,-112.0) -> E2 (-62.6,-112.0)"
+  },
+  "excluded_infill": {
+   "confidence": "medium",
+   "source": "audit B3, A12; Thanh Niên 23/10/2026 photo from Café Tùng",
+   "value": "inferred infill lots 4000000364-368 (in front of the 2-storey heritage row on the north arc) and 4000000500 / 4000001780 (on the east terrace edge) are kept out via keepout polygons (auto-excluded at runtime and kept out of a regenerated infill)"
+  },
+  "fix2_2026_12_15": {
+   "confidence": "geometry fix, positions as before",
+   "source": "in-game QA screenshots/hoabinh/before_fix2 + references/31_user_shots/u1_hoabinh_forecourt_slab.webp",
+   "value": "forecourt asphalt follows the street grade (no pit/slab, no own zebra, worn-grey asphalt); terrace wall start moved onto the actual terrain drop; end-face normals/UVs fixed; 1 m paving joints; retaining wall albedo lightened"
+  },
+  "fix2_2026_12_15b": {
+   "confidence": "H for the existence of each element (video), L-M for exact positions/sizes/colours",
+   "source": "references/31_user_shots/u1_hoabinh_forecourt_slab.webp; references/30_video_qewy90/NOTES.md Top-10 #1-#3 (Aug 2026, night, rain); in-game probes 2026-12-15",
+   "value": "forecourt asphalt re-coloured to the road's worn grey (was rendering near-black); triangle island planted (inferred); terrace paving dark charcoal granite with grey bands + tactile strip, granite planters with magenta flowers, dark benches facing out, grey steel tube railing, white light bollards, cypress row (video QEwy90); stair down the wall face beside the kiosk (video QEwy90 05:25, position inferred); retaining wall lighter (albedo ~0.4) with block coursing; terrace end faces with a granite edge; cinema upper storey grey with white louvre-vent panels on E, W and N; W/N mix of open and graffiti-shuttered bays"
+  },
+  "footprint": {
+   "confidence": "high",
+   "source": "osm:way/308446691 (public/assets/geo/bld, centroid checked at build)",
+   "value": "OSM 308446691 outline: 19.24 x 57.7 m, front faces the plaza (local -z)"
+  },
+  "forecourt": {
+   "confidence": "high (elements), medium (pattern, sizes)",
+   "source": "TikTok 22-23/10/2026 frames (ref 20 §2c); Thanh Niên 14/12/2026 photo 1",
+   "value": "grey-green cement-tile forecourt (two-tone 0.6 m pattern; the real tiles are a finer geometric pattern), light granite steps with pale nosings, cantilever beige umbrellas on square bases, black folding chairs, wooden stools on the steps; QUẦY BÁNH (left) and QUẦY CÀ PHÊ (right) counter signs beside RẠP 3/4"
+  },
+  "front": {
+   "confidence": "high",
+   "source": "coordinator fact-check against the saved 2026 frames (14 Dec 2026)",
+   "value": "main façade on the SOUTH short side of OSM 308446691 (C(-128.4,-85.5) to D(-109.7,-81.0)), facing ~194° (SSW) onto Khu Hòa Bình at the head of Lê Đại Hành; the old procedural buildCinema picked the north end (retired)"
+  },
+  "front_block": {
+   "confidence": "medium",
+   "source": "ref 20 §2b; heights inferred from canopy = 2x person",
+   "value": "flat white box, top 9.0 m, white parapet cap; hall behind at 8.2 m"
+  },
+  "front_plinth": {
+   "confidence": "high (colour, hedges), medium (extent)",
+   "source": "Thanh Niên 14/12/2026 photo 1; TikTok 22/10/2026 frame",
+   "value": "cream plinth walls with clipped hedges / shrubs either side of the central granite steps (the blue plinth of May 2026 is gone), hedge planters at the SW and SE corners"
+  },
+  "hall_roof": {
+   "confidence": "medium (pitch)",
+   "source": "fact-check",
+   "value": "dark low-pitch (10°) corrugated roof over the hall, white gable ends; no clock, spire or tile roof"
+  },
+  "hero_2026_12_15": {
+   "confidence": "H existence of the NE stair; levels/widths/positions INFERRED",
+   "source": "references/16_khu_hoa_binh/PROGRESS_hero.md; ANSWER_market_ground.md #5/#7b (levels); video QEwy90 06:45 (NE stair); in-game probes 2026-12-15",
+   "value": "east terrace: one LEVEL plaza at 1498.20 (was a 0.15/0.08 crossfall slab following the road and 0.1-0.15 below the sidewalk), light grey granite slabs with charcoal bands (was dark charcoal), kerb strip at sidewalk level with tapered steps, north edge steps, NE landing at the plateau level 1497.72 extended to the market balcony (closes the slot), NE stair (b) 'MARCHÉ' (48 risers) on the lane face of E0-E1, corner steps from the NE sidewalk to the plateau, parked rows of the real scooter/underbone models, terrace walk volumes fixed (only one was generated per stair before, so most of the slab was not walkable)."
+  },
+  "interior": {
+   "confidence": "n/a",
+   "source": "fact-check",
+   "value": "not modelled (only seats and raked floor were stripped; vaulted green-panel ceiling, pink ribs and walls remain)"
+  },
+  "island_removed_2026_12_15": {
+   "confidence": "high (absent)",
+   "source": "owner correction 2026-12-15 + video QEwy90 frames 11-00 / 13-00: an open asphalt square (event stage), no kerbs, no planting; the island was only a gap between two OSM road polygons planted by fix2 (INFERRED)",
+   "value": "triangle island bed south of the forecourt REMOVED (dims.island + lawn, shrubs, bedding flowers)"
+  },
+  "kiosks": {
+   "confidence": "high (kiosks open on the long sides), medium (east row identity), low (which side the named west run is on, bay order, north end, goods)",
+   "source": "Thanh Niên 14/12/2026 (36 households trading; photos 2 and 3); ref 20 §2a (east arcade with blue signs); OSM POIs PNJ / Là Việt coffee kiosk on the west strip (undated)",
+   "value": "open kiosks on all three street sides: east 14 bays (blue uniform awnings, names HỒNG TRÀ HÒA BÌNH, SHOP LAN HƯƠNG, ĐỔI SỐ TRÚNG CÁC TỈNH, RƯỢU - BIA & ĐẶC SẢN ĐÀ LẠT, SỬA CHỮA ĐIỆN THOẠI), west 15 bays toward TCĐ (GÓC PHỐ COFFEE 12, TRUNG TÂM TƯ VẤN PHÁP LUẬT SỐ 1 17, TRÀ SỮA - ĂN VẶT 15, YAOURT 71, ĐỒNG HỒ - MẮT KÍNH), north end 4 bays; other boards carry generic category text. Recess 2 m, lit back wall, shelves of goods, counters, rolled-up shutters, stepped canopy on slim posts."
+  },
+  "led_screen": {
+   "confidence": "high (boards, LED on), low (LED picture)",
+   "source": "Thanh Niên 14/12/2026 photo 1 (img/2026/2026-12-14_thanhnien_cinema_centre_hi.jpg)",
+   "value": "LED ON in daylight with festival content: deep-red field, flower band, LÂM ĐỒNG - BẢN GIAO HƯỞNG XANH / CHÀO MỪNG / FESTIVAL HOA ĐÀ LẠT (original art; the third line is blurred in the photo and inferred). Both side boards are now YELLOW slogan boards with sunflowers: left TOÀN ĐẢNG, / TOÀN DÂN, TOÀN QUÂN / RA SỨC THI ĐUA / THỰC HIỆN THẮNG LỢI / NGHỊ QUYẾT ĐẠI HỘI XIV / CỦA ĐẢNG!, right unchanged. Line colours alternate red / dark blue on purpose (the photo is all red) so no board can read as a striped flag."
+  },
+  "night": {
+   "confidence": "medium",
+   "source": "ref 19 vlog notes / ref 20 §6",
+   "value": "NIGHT node: plastic tables and stools (lime, yellow, blue, red) on the raised forecourt between the umbrellas"
+  },
+  "removed": {
+   "confidence": "high",
+   "source": "ref 20 §2a (none visible in any 2026 clip)",
+   "value": "clock face, spire, hipped roof and the 'RẠP HÒA BÌNH' sign of the earlier procedural model"
+  },
+  "state_shown": {
+   "confidence": "high",
+   "source": "Thanh Niên 14/12/2026 (https://thanhnien.vn/hang-chuc-ho-kinh-doanh-quanh-rap-hoa-binh-o-da-lat-lo-mat-sinh-ke-185261214122306157.htm); ref 20 §2c",
+   "value": "mid-December 2026: café front open (Cà phê Độc Lập in the cinema shell), interior works unfinished, kiosks round the cinema still trading (contracts end 31/12/2026, hand-over 1/1/2027)"
+  },
+  "steps_plaza": {
+   "confidence": "medium",
+   "source": "fact-check; ref 20 §2c-2d",
+   "value": "outer flight of 6 risers (0.93 m) from the asphalt to a raised tiled forecourt on the west/centre part, blue plinth wall with planters on the east part; inner flight of 3 risers under the canopy to the café floor; café umbrellas and folding chairs on the forecourt, wooden stools on the inner steps; asphalt plaza with a zebra crossing left to traffic"
+  },
+  "tower": {
+   "confidence": "high (form, position), medium (sizes)",
+   "source": "fact-check (face 3-3.5 m, cap ~20 m, star 1.1-1.5 m); ref 20 §2a",
+   "value": "flat slab at the SE corner D (right end seen from the plaza), 3.2 m face x 4.4 m, cap at 19.6 m above the café forecourt (~20 m above the plaza), thin projecting cap cornice, gold star on a mast ~1.3 m in total"
+  },
+  "tower_text": {
+   "confidence": "high (text), medium (letter size, emblem colour)",
+   "source": "fact-check (saved 2026 frames)",
+   "value": "south face: national emblem ~1 m (red disc, gold star and rim; a newer frame reads yellow, unsettled), six horizontal lines of gold 3D capitals NƯỚC / CỘNG HÒA / XÃ HỘI / CHỦ NGHĨA / VIỆT NAM / MUÔN NĂM; east face: separate gold letter plaques ĐÀ LẠT / THÀNH / PHỐ / FESTIVAL / HOA, lit at night"
+  },
+  "west_plots": {
+   "confidence": "low (inferred)",
+   "source": "audit B2; OSM POI Book Cafe",
+   "value": "INFERRED fill of the ~24 m bare lot between OSM 1303227323 (Gu Coffee) and 1316150306 (audit B2): no OSM/MS footprint, plan unknown. 3 plots, 2-4 storeys like the rest of the row, open ground floors; the middle one is a book café because OSM has a \"Book Cafe\" POI there (undated, so only the generic text CÀ PHÊ SÁCH is shown). Shop texts are generic."
+  }
+ },
+ "ramps": [
+  {
+   "cx": -1.15,
+   "cz": -32.5,
+   "hx": 11.07,
+   "hz": 2.5,
+   "name": "forecourt",
+   "rot": 0.0,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 0.0,
+   "cz": -29.4,
+   "hx": 9.62,
+   "hz": 0.6,
+   "name": "inner_steps",
+   "rot": 0.0,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.45
+  },
+  {
+   "cx": 0.0,
+   "cz": -28.0,
+   "hx": 9.62,
+   "hz": 0.8,
+   "name": "cafe_floor",
+   "rot": 0.0,
+   "y_minus_z": 0.45,
+   "y_plus_z": 0.45
+  },
+  {
+   "cx": 0.9,
+   "cz": -35.96,
+   "hx": 6.4,
+   "hz": 0.96,
+   "name": "steps",
+   "rot": 0.0,
+   "y_minus_z": -0.93,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": -12.467,
+   "cz": -40.025,
+   "hx": 2.133,
+   "hz": 4.775,
+   "name": "apron0",
+   "rot": 0.0,
+   "y_minus_z": -1.248,
+   "y_plus_z": -1.137
+  },
+  {
+   "cx": -8.2,
+   "cz": -40.025,
+   "hx": 2.133,
+   "hz": 4.775,
+   "name": "apron1",
+   "rot": 0.0,
+   "y_minus_z": -1.141,
+   "y_plus_z": -0.83
+  },
+  {
+   "cx": -3.933,
+   "cz": -40.025,
+   "hx": 2.133,
+   "hz": 4.775,
+   "name": "apron2",
+   "rot": 0.0,
+   "y_minus_z": -0.985,
+   "y_plus_z": -0.644
+  },
+  {
+   "cx": 0.333,
+   "cz": -40.025,
+   "hx": 2.133,
+   "hz": 4.775,
+   "name": "apron3",
+   "rot": 0.0,
+   "y_minus_z": -0.861,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": 4.6,
+   "cz": -40.025,
+   "hx": 2.133,
+   "hz": 4.775,
+   "name": "apron4",
+   "rot": 0.0,
+   "y_minus_z": -0.747,
+   "y_plus_z": -0.524
+  },
+  {
+   "cx": 8.867,
+   "cz": -40.025,
+   "hx": 2.133,
+   "hz": 4.775,
+   "name": "apron5",
+   "rot": 0.0,
+   "y_minus_z": -0.637,
+   "y_plus_z": -0.329
+  },
+  {
+   "cx": -27.734,
+   "cz": -32.936,
+   "hx": 0.42,
+   "hz": 2.054,
+   "name": "tp0s_0",
+   "rot": -0.057,
+   "y_minus_z": -1.085,
+   "y_plus_z": -0.98
+  },
+  {
+   "cx": -26.935,
+   "cz": -32.89,
+   "hx": 0.42,
+   "hz": 2.054,
+   "name": "tp0s_1",
+   "rot": -0.057,
+   "y_minus_z": -1.085,
+   "y_plus_z": -0.98
+  },
+  {
+   "cx": -26.137,
+   "cz": -32.845,
+   "hx": 0.42,
+   "hz": 2.054,
+   "name": "tp0s_2",
+   "rot": -0.057,
+   "y_minus_z": -1.085,
+   "y_plus_z": -0.98
+  },
+  {
+   "cx": -25.338,
+   "cz": -32.8,
+   "hx": 0.42,
+   "hz": 2.054,
+   "name": "tp0s_3",
+   "rot": -0.057,
+   "y_minus_z": -1.085,
+   "y_plus_z": -0.98
+  },
+  {
+   "cx": -28.333,
+   "cz": -32.97,
+   "hx": 0.22,
+   "hz": 2.054,
+   "name": "tp1t_0",
+   "rot": -0.057,
+   "y_minus_z": -1.085,
+   "y_plus_z": -0.98
+  },
+  {
+   "cx": -29.652,
+   "cz": -32.763,
+   "hx": 0.388,
+   "hz": 1.772,
+   "name": "tp2p_0",
+   "rot": -0.057,
+   "y_minus_z": -1.071,
+   "y_plus_z": -0.98
+  },
+  {
+   "cx": -28.901,
+   "cz": -33.002,
+   "hx": 0.388,
+   "hz": 2.054,
+   "name": "tp2p_1",
+   "rot": -0.057,
+   "y_minus_z": -1.085,
+   "y_plus_z": -0.98
+  },
+  {
+   "cx": -27.939,
+   "cz": -28.9,
+   "hx": 0.42,
+   "hz": 2.032,
+   "name": "tp3s_0",
+   "rot": -0.044,
+   "y_minus_z": -0.98,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -27.14,
+   "cz": -28.861,
+   "hx": 0.42,
+   "hz": 2.026,
+   "name": "tp3s_1",
+   "rot": -0.044,
+   "y_minus_z": -0.98,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -26.341,
+   "cz": -28.822,
+   "hx": 0.42,
+   "hz": 2.02,
+   "name": "tp3s_2",
+   "rot": -0.044,
+   "y_minus_z": -0.98,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -25.542,
+   "cz": -28.783,
+   "hx": 0.42,
+   "hz": 2.014,
+   "name": "tp3s_3",
+   "rot": -0.044,
+   "y_minus_z": -0.98,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -28.538,
+   "cz": -28.929,
+   "hx": 0.22,
+   "hz": 2.035,
+   "name": "tp4t_0",
+   "rot": -0.044,
+   "y_minus_z": -0.98,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -30.729,
+   "cz": -28.778,
+   "hx": 0.416,
+   "hz": 1.795,
+   "name": "tp5p_0",
+   "rot": -0.044,
+   "y_minus_z": -0.967,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -29.925,
+   "cz": -28.997,
+   "hx": 0.416,
+   "hz": 2.047,
+   "name": "tp5p_1",
+   "rot": -0.044,
+   "y_minus_z": -0.98,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -29.133,
+   "cz": -28.959,
+   "hx": 0.416,
+   "hz": 2.042,
+   "name": "tp5p_2",
+   "rot": -0.044,
+   "y_minus_z": -0.98,
+   "y_plus_z": -0.877
+  },
+  {
+   "cx": -28.116,
+   "cz": -24.85,
+   "hx": 0.42,
+   "hz": 2.064,
+   "name": "tp6s_0",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -27.317,
+   "cz": -24.814,
+   "hx": 0.42,
+   "hz": 2.067,
+   "name": "tp6s_1",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -26.518,
+   "cz": -24.778,
+   "hx": 0.42,
+   "hz": 2.07,
+   "name": "tp6s_2",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -25.719,
+   "cz": -24.742,
+   "hx": 0.42,
+   "hz": 2.073,
+   "name": "tp6s_3",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -28.716,
+   "cz": -24.878,
+   "hx": 0.22,
+   "hz": 2.061,
+   "name": "tp7t_0",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -31.896,
+   "cz": -24.459,
+   "hx": 0.349,
+   "hz": 1.488,
+   "name": "tp8p_0",
+   "rot": -0.043,
+   "y_minus_z": -0.847,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -31.214,
+   "cz": -24.99,
+   "hx": 0.349,
+   "hz": 2.052,
+   "name": "tp8p_1",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -30.558,
+   "cz": -24.96,
+   "hx": 0.349,
+   "hz": 2.054,
+   "name": "tp8p_2",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -29.901,
+   "cz": -24.931,
+   "hx": 0.349,
+   "hz": 2.057,
+   "name": "tp8p_3",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -29.244,
+   "cz": -24.901,
+   "hx": 0.349,
+   "hz": 2.059,
+   "name": "tp8p_4",
+   "rot": -0.043,
+   "y_minus_z": -0.877,
+   "y_plus_z": -0.771
+  },
+  {
+   "cx": -28.304,
+   "cz": -20.783,
+   "hx": 0.42,
+   "hz": 2.05,
+   "name": "tp9s_0",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -27.505,
+   "cz": -20.744,
+   "hx": 0.42,
+   "hz": 2.05,
+   "name": "tp9s_1",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -26.705,
+   "cz": -20.705,
+   "hx": 0.42,
+   "hz": 2.05,
+   "name": "tp9s_2",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -25.906,
+   "cz": -20.666,
+   "hx": 0.42,
+   "hz": 2.05,
+   "name": "tp9s_3",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -28.903,
+   "cz": -20.812,
+   "hx": 0.22,
+   "hz": 2.05,
+   "name": "tp10t_0",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -32.947,
+   "cz": -20.57,
+   "hx": 0.368,
+   "hz": 1.612,
+   "name": "tp11p_0",
+   "rot": -0.049,
+   "y_minus_z": -0.75,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -32.231,
+   "cz": -20.975,
+   "hx": 0.368,
+   "hz": 2.05,
+   "name": "tp11p_1",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -31.535,
+   "cz": -20.941,
+   "hx": 0.368,
+   "hz": 2.05,
+   "name": "tp11p_2",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -30.84,
+   "cz": -20.907,
+   "hx": 0.368,
+   "hz": 2.05,
+   "name": "tp11p_3",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -30.145,
+   "cz": -20.873,
+   "hx": 0.368,
+   "hz": 2.05,
+   "name": "tp11p_4",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -29.45,
+   "cz": -20.839,
+   "hx": 0.368,
+   "hz": 2.05,
+   "name": "tp11p_5",
+   "rot": -0.049,
+   "y_minus_z": -0.771,
+   "y_plus_z": -0.671
+  },
+  {
+   "cx": -28.493,
+   "cz": -16.777,
+   "hx": 0.42,
+   "hz": 2.001,
+   "name": "tp12s_0",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -27.694,
+   "cz": -16.745,
+   "hx": 0.42,
+   "hz": 1.994,
+   "name": "tp12s_1",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -26.894,
+   "cz": -16.714,
+   "hx": 0.42,
+   "hz": 1.987,
+   "name": "tp12s_2",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -26.095,
+   "cz": -16.682,
+   "hx": 0.42,
+   "hz": 1.98,
+   "name": "tp12s_3",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -29.092,
+   "cz": -16.802,
+   "hx": 0.22,
+   "hz": 2.005,
+   "name": "tp13t_0",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -34.02,
+   "cz": -16.602,
+   "hx": 0.383,
+   "hz": 1.655,
+   "name": "tp14p_0",
+   "rot": -0.046,
+   "y_minus_z": -0.652,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -33.277,
+   "cz": -16.968,
+   "hx": 0.383,
+   "hz": 2.043,
+   "name": "tp14p_1",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -32.552,
+   "cz": -16.939,
+   "hx": 0.383,
+   "hz": 2.037,
+   "name": "tp14p_2",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -31.828,
+   "cz": -16.91,
+   "hx": 0.383,
+   "hz": 2.031,
+   "name": "tp14p_3",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -31.103,
+   "cz": -16.881,
+   "hx": 0.383,
+   "hz": 2.024,
+   "name": "tp14p_4",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -30.379,
+   "cz": -16.853,
+   "hx": 0.383,
+   "hz": 2.018,
+   "name": "tp14p_5",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -29.654,
+   "cz": -16.824,
+   "hx": 0.383,
+   "hz": 2.011,
+   "name": "tp14p_6",
+   "rot": -0.046,
+   "y_minus_z": -0.671,
+   "y_plus_z": -0.574
+  },
+  {
+   "cx": -28.645,
+   "cz": -12.783,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp15s_0",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -27.846,
+   "cz": -12.758,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp15s_1",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -27.046,
+   "cz": -12.734,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp15s_2",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -26.247,
+   "cz": -12.709,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp15s_3",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -29.245,
+   "cz": -12.802,
+   "hx": 0.22,
+   "hz": 2.042,
+   "name": "tp16t_0",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -35.115,
+   "cz": -12.55,
+   "hx": 0.397,
+   "hz": 1.609,
+   "name": "tp17p_0",
+   "rot": -0.031,
+   "y_minus_z": -0.554,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -34.347,
+   "cz": -12.959,
+   "hx": 0.397,
+   "hz": 2.042,
+   "name": "tp17p_1",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -33.593,
+   "cz": -12.936,
+   "hx": 0.397,
+   "hz": 2.042,
+   "name": "tp17p_2",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -32.839,
+   "cz": -12.913,
+   "hx": 0.397,
+   "hz": 2.042,
+   "name": "tp17p_3",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -32.085,
+   "cz": -12.889,
+   "hx": 0.397,
+   "hz": 2.042,
+   "name": "tp17p_4",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -31.331,
+   "cz": -12.866,
+   "hx": 0.397,
+   "hz": 2.042,
+   "name": "tp17p_5",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -30.576,
+   "cz": -12.843,
+   "hx": 0.397,
+   "hz": 2.042,
+   "name": "tp17p_6",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -29.822,
+   "cz": -12.819,
+   "hx": 0.397,
+   "hz": 2.042,
+   "name": "tp17p_7",
+   "rot": -0.031,
+   "y_minus_z": -0.574,
+   "y_plus_z": -0.479
+  },
+  {
+   "cx": -28.777,
+   "cz": -8.941,
+   "hx": 0.42,
+   "hz": 1.846,
+   "name": "tp18s_0",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -27.978,
+   "cz": -8.911,
+   "hx": 0.42,
+   "hz": 1.851,
+   "name": "tp18s_1",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -27.178,
+   "cz": -8.881,
+   "hx": 0.42,
+   "hz": 1.856,
+   "name": "tp18s_2",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -26.379,
+   "cz": -8.852,
+   "hx": 0.42,
+   "hz": 1.861,
+   "name": "tp18s_3",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -29.377,
+   "cz": -8.963,
+   "hx": 0.22,
+   "hz": 1.841,
+   "name": "tp19t_0",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -36.049,
+   "cz": -9.09,
+   "hx": 0.401,
+   "hz": 1.679,
+   "name": "tp20p_0",
+   "rot": -0.038,
+   "y_minus_z": -0.473,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -35.284,
+   "cz": -9.183,
+   "hx": 0.401,
+   "hz": 1.804,
+   "name": "tp20p_1",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -34.523,
+   "cz": -9.154,
+   "hx": 0.401,
+   "hz": 1.809,
+   "name": "tp20p_2",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.762,
+   "cz": -9.126,
+   "hx": 0.401,
+   "hz": 1.814,
+   "name": "tp20p_3",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.001,
+   "cz": -9.098,
+   "hx": 0.401,
+   "hz": 1.819,
+   "name": "tp20p_4",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -32.24,
+   "cz": -9.069,
+   "hx": 0.401,
+   "hz": 1.824,
+   "name": "tp20p_5",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -31.479,
+   "cz": -9.041,
+   "hx": 0.401,
+   "hz": 1.829,
+   "name": "tp20p_6",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.718,
+   "cz": -9.013,
+   "hx": 0.401,
+   "hz": 1.833,
+   "name": "tp20p_7",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -29.957,
+   "cz": -8.984,
+   "hx": 0.401,
+   "hz": 1.838,
+   "name": "tp20p_8",
+   "rot": -0.038,
+   "y_minus_z": -0.479,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -28.856,
+   "cz": -6.864,
+   "hx": 0.42,
+   "hz": 0.276,
+   "name": "tp21s_0",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.389
+  },
+  {
+   "cx": -28.057,
+   "cz": -6.829,
+   "hx": 0.42,
+   "hz": 0.277,
+   "name": "tp21s_1",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.389
+  },
+  {
+   "cx": -27.258,
+   "cz": -6.794,
+   "hx": 0.42,
+   "hz": 0.278,
+   "name": "tp21s_2",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.389
+  },
+  {
+   "cx": -26.459,
+   "cz": -6.758,
+   "hx": 0.42,
+   "hz": 0.278,
+   "name": "tp21s_3",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.389
+  },
+  {
+   "cx": -29.456,
+   "cz": -6.891,
+   "hx": 0.22,
+   "hz": 0.275,
+   "name": "tp22t_0",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.395
+  },
+  {
+   "cx": -35.92,
+   "cz": -7.177,
+   "hx": 0.717,
+   "hz": 0.272,
+   "name": "tp23p_0",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -34.528,
+   "cz": -7.115,
+   "hx": 0.717,
+   "hz": 0.274,
+   "name": "tp23p_1",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.136,
+   "cz": -7.054,
+   "hx": 0.717,
+   "hz": 0.275,
+   "name": "tp23p_2",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -31.744,
+   "cz": -6.992,
+   "hx": 0.717,
+   "hz": 0.276,
+   "name": "tp23p_3",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.352,
+   "cz": -6.93,
+   "hx": 0.717,
+   "hz": 0.277,
+   "name": "tp23p_4",
+   "rot": -0.038,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -28.957,
+   "cz": -4.584,
+   "hx": 0.42,
+   "hz": 2.049,
+   "name": "tp24s_0",
+   "rot": -0.045,
+   "y_minus_z": -0.389,
+   "y_plus_z": -0.311
+  },
+  {
+   "cx": -28.158,
+   "cz": -4.548,
+   "hx": 0.42,
+   "hz": 2.049,
+   "name": "tp24s_1",
+   "rot": -0.045,
+   "y_minus_z": -0.389,
+   "y_plus_z": -0.311
+  },
+  {
+   "cx": -27.359,
+   "cz": -4.512,
+   "hx": 0.42,
+   "hz": 2.049,
+   "name": "tp24s_2",
+   "rot": -0.045,
+   "y_minus_z": -0.389,
+   "y_plus_z": -0.311
+  },
+  {
+   "cx": -26.56,
+   "cz": -4.476,
+   "hx": 0.42,
+   "hz": 2.049,
+   "name": "tp24s_3",
+   "rot": -0.045,
+   "y_minus_z": -0.389,
+   "y_plus_z": -0.311
+  },
+  {
+   "cx": -29.557,
+   "cz": -4.611,
+   "hx": 0.22,
+   "hz": 2.049,
+   "name": "tp25t_0",
+   "rot": -0.045,
+   "y_minus_z": -0.395,
+   "y_plus_z": -0.356
+  },
+  {
+   "cx": -36.963,
+   "cz": -4.945,
+   "hx": 0.676,
+   "hz": 2.049,
+   "name": "tp26p_0",
+   "rot": -0.045,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -35.653,
+   "cz": -4.886,
+   "hx": 0.676,
+   "hz": 2.049,
+   "name": "tp26p_1",
+   "rot": -0.045,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -34.343,
+   "cz": -4.827,
+   "hx": 0.676,
+   "hz": 2.049,
+   "name": "tp26p_2",
+   "rot": -0.045,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.032,
+   "cz": -4.768,
+   "hx": 0.676,
+   "hz": 2.049,
+   "name": "tp26p_3",
+   "rot": -0.045,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -31.722,
+   "cz": -4.709,
+   "hx": 0.676,
+   "hz": 2.049,
+   "name": "tp26p_4",
+   "rot": -0.045,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.412,
+   "cz": -4.65,
+   "hx": 0.676,
+   "hz": 2.049,
+   "name": "tp26p_5",
+   "rot": -0.045,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -29.107,
+   "cz": -0.62,
+   "hx": 0.42,
+   "hz": 1.965,
+   "name": "tp27s_0",
+   "rot": -0.03,
+   "y_minus_z": -0.311,
+   "y_plus_z": -0.248
+  },
+  {
+   "cx": -28.307,
+   "cz": -0.591,
+   "hx": 0.42,
+   "hz": 1.958,
+   "name": "tp27s_1",
+   "rot": -0.03,
+   "y_minus_z": -0.311,
+   "y_plus_z": -0.248
+  },
+  {
+   "cx": -27.508,
+   "cz": -0.562,
+   "hx": 0.42,
+   "hz": 1.951,
+   "name": "tp27s_2",
+   "rot": -0.03,
+   "y_minus_z": -0.311,
+   "y_plus_z": -0.248
+  },
+  {
+   "cx": -26.708,
+   "cz": -0.533,
+   "hx": 0.42,
+   "hz": 1.943,
+   "name": "tp27s_3",
+   "rot": -0.03,
+   "y_minus_z": -0.311,
+   "y_plus_z": -0.248
+  },
+  {
+   "cx": -29.706,
+   "cz": -0.64,
+   "hx": 0.22,
+   "hz": 1.969,
+   "name": "tp28t_0",
+   "rot": -0.03,
+   "y_minus_z": -0.356,
+   "y_plus_z": -0.324
+  },
+  {
+   "cx": -37.998,
+   "cz": -0.935,
+   "hx": 0.756,
+   "hz": 2.041,
+   "name": "tp29p_0",
+   "rot": -0.03,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -36.527,
+   "cz": -0.889,
+   "hx": 0.756,
+   "hz": 2.035,
+   "name": "tp29p_1",
+   "rot": -0.03,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -35.056,
+   "cz": -0.836,
+   "hx": 0.756,
+   "hz": 2.022,
+   "name": "tp29p_2",
+   "rot": -0.03,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.584,
+   "cz": -0.783,
+   "hx": 0.756,
+   "hz": 2.009,
+   "name": "tp29p_3",
+   "rot": -0.03,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -32.113,
+   "cz": -0.73,
+   "hx": 0.756,
+   "hz": 1.995,
+   "name": "tp29p_4",
+   "rot": -0.03,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.642,
+   "cz": -0.677,
+   "hx": 0.756,
+   "hz": 1.982,
+   "name": "tp29p_5",
+   "rot": -0.03,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -29.221,
+   "cz": 3.362,
+   "hx": 0.42,
+   "hz": 2.06,
+   "name": "tp30s_0",
+   "rot": -0.027,
+   "y_minus_z": -0.248,
+   "y_plus_z": -0.183
+  },
+  {
+   "cx": -28.421,
+   "cz": 3.385,
+   "hx": 0.42,
+   "hz": 2.061,
+   "name": "tp30s_1",
+   "rot": -0.027,
+   "y_minus_z": -0.248,
+   "y_plus_z": -0.183
+  },
+  {
+   "cx": -27.621,
+   "cz": 3.408,
+   "hx": 0.42,
+   "hz": 2.063,
+   "name": "tp30s_2",
+   "rot": -0.027,
+   "y_minus_z": -0.248,
+   "y_plus_z": -0.183
+  },
+  {
+   "cx": -26.822,
+   "cz": 3.431,
+   "hx": 0.42,
+   "hz": 2.064,
+   "name": "tp30s_3",
+   "rot": -0.027,
+   "y_minus_z": -0.248,
+   "y_plus_z": -0.183
+  },
+  {
+   "cx": -29.82,
+   "cz": 3.345,
+   "hx": 0.22,
+   "hz": 2.058,
+   "name": "tp31t_0",
+   "rot": -0.027,
+   "y_minus_z": -0.324,
+   "y_plus_z": -0.291
+  },
+  {
+   "cx": -39.123,
+   "cz": 3.078,
+   "hx": 0.721,
+   "hz": 2.043,
+   "name": "tp32p_0",
+   "rot": -0.027,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -37.723,
+   "cz": 3.118,
+   "hx": 0.721,
+   "hz": 2.045,
+   "name": "tp32p_1",
+   "rot": -0.027,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -36.322,
+   "cz": 3.158,
+   "hx": 0.721,
+   "hz": 2.048,
+   "name": "tp32p_2",
+   "rot": -0.027,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -34.922,
+   "cz": 3.199,
+   "hx": 0.721,
+   "hz": 2.05,
+   "name": "tp32p_3",
+   "rot": -0.027,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.521,
+   "cz": 3.239,
+   "hx": 0.721,
+   "hz": 2.053,
+   "name": "tp32p_4",
+   "rot": -0.027,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -32.121,
+   "cz": 3.279,
+   "hx": 0.721,
+   "hz": 2.055,
+   "name": "tp32p_5",
+   "rot": -0.027,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.72,
+   "cz": 3.32,
+   "hx": 0.721,
+   "hz": 2.058,
+   "name": "tp32p_6",
+   "rot": -0.027,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -29.338,
+   "cz": 7.421,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp33s_0",
+   "rot": -0.031,
+   "y_minus_z": -0.183,
+   "y_plus_z": -0.122
+  },
+  {
+   "cx": -28.538,
+   "cz": 7.445,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp33s_1",
+   "rot": -0.031,
+   "y_minus_z": -0.183,
+   "y_plus_z": -0.122
+  },
+  {
+   "cx": -27.739,
+   "cz": 7.47,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp33s_2",
+   "rot": -0.031,
+   "y_minus_z": -0.183,
+   "y_plus_z": -0.122
+  },
+  {
+   "cx": -26.939,
+   "cz": 7.494,
+   "hx": 0.42,
+   "hz": 2.042,
+   "name": "tp33s_3",
+   "rot": -0.031,
+   "y_minus_z": -0.183,
+   "y_plus_z": -0.122
+  },
+  {
+   "cx": -29.938,
+   "cz": 7.403,
+   "hx": 0.22,
+   "hz": 2.042,
+   "name": "tp34t_0",
+   "rot": -0.031,
+   "y_minus_z": -0.291,
+   "y_plus_z": -0.261
+  },
+  {
+   "cx": -40.229,
+   "cz": 7.088,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_0",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -38.883,
+   "cz": 7.129,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_1",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -37.538,
+   "cz": 7.17,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_2",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -36.192,
+   "cz": 7.211,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_3",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -34.847,
+   "cz": 7.253,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_4",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.501,
+   "cz": 7.294,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_5",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -32.156,
+   "cz": 7.335,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_6",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.81,
+   "cz": 7.376,
+   "hx": 0.693,
+   "hz": 2.042,
+   "name": "tp35p_7",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -29.415,
+   "cz": 9.928,
+   "hx": 0.42,
+   "hz": 0.507,
+   "name": "tp36s_0",
+   "rot": -0.031,
+   "y_minus_z": -0.122,
+   "y_plus_z": -0.107
+  },
+  {
+   "cx": -28.615,
+   "cz": 9.953,
+   "hx": 0.42,
+   "hz": 0.507,
+   "name": "tp36s_1",
+   "rot": -0.031,
+   "y_minus_z": -0.122,
+   "y_plus_z": -0.107
+  },
+  {
+   "cx": -27.816,
+   "cz": 9.977,
+   "hx": 0.42,
+   "hz": 0.507,
+   "name": "tp36s_2",
+   "rot": -0.031,
+   "y_minus_z": -0.122,
+   "y_plus_z": -0.107
+  },
+  {
+   "cx": -27.016,
+   "cz": 10.002,
+   "hx": 0.42,
+   "hz": 0.507,
+   "name": "tp36s_3",
+   "rot": -0.031,
+   "y_minus_z": -0.122,
+   "y_plus_z": -0.107
+  },
+  {
+   "cx": -30.014,
+   "cz": 9.91,
+   "hx": 0.22,
+   "hz": 0.507,
+   "name": "tp37t_0",
+   "rot": -0.031,
+   "y_minus_z": -0.261,
+   "y_plus_z": -0.254
+  },
+  {
+   "cx": -40.298,
+   "cz": 9.347,
+   "hx": 0.693,
+   "hz": 0.258,
+   "name": "tp38p_0",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -38.96,
+   "cz": 9.626,
+   "hx": 0.693,
+   "hz": 0.496,
+   "name": "tp38p_1",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -37.614,
+   "cz": 9.677,
+   "hx": 0.693,
+   "hz": 0.507,
+   "name": "tp38p_2",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -36.269,
+   "cz": 9.719,
+   "hx": 0.693,
+   "hz": 0.507,
+   "name": "tp38p_3",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -34.923,
+   "cz": 9.76,
+   "hx": 0.693,
+   "hz": 0.507,
+   "name": "tp38p_4",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.578,
+   "cz": 9.801,
+   "hx": 0.693,
+   "hz": 0.507,
+   "name": "tp38p_5",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -32.233,
+   "cz": 9.842,
+   "hx": 0.693,
+   "hz": 0.507,
+   "name": "tp38p_6",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.887,
+   "cz": 9.883,
+   "hx": 0.693,
+   "hz": 0.507,
+   "name": "tp38p_7",
+   "rot": -0.031,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -29.496,
+   "cz": 11.475,
+   "hx": 0.42,
+   "hz": 1.095,
+   "name": "tp39s_0",
+   "rot": -0.062,
+   "y_minus_z": -0.107,
+   "y_plus_z": -0.077
+  },
+  {
+   "cx": -28.698,
+   "cz": 11.524,
+   "hx": 0.42,
+   "hz": 1.12,
+   "name": "tp39s_1",
+   "rot": -0.062,
+   "y_minus_z": -0.107,
+   "y_plus_z": -0.077
+  },
+  {
+   "cx": -27.899,
+   "cz": 11.573,
+   "hx": 0.42,
+   "hz": 1.144,
+   "name": "tp39s_2",
+   "rot": -0.062,
+   "y_minus_z": -0.107,
+   "y_plus_z": -0.077
+  },
+  {
+   "cx": -27.101,
+   "cz": 11.622,
+   "hx": 0.42,
+   "hz": 1.169,
+   "name": "tp39s_3",
+   "rot": -0.062,
+   "y_minus_z": -0.107,
+   "y_plus_z": -0.077
+  },
+  {
+   "cx": -30.094,
+   "cz": 11.438,
+   "hx": 0.22,
+   "hz": 1.07,
+   "name": "tp40t_0",
+   "rot": -0.062,
+   "y_minus_z": -0.254,
+   "y_plus_z": -0.238
+  },
+  {
+   "cx": -37.59,
+   "cz": 10.378,
+   "hx": 0.688,
+   "hz": 0.254,
+   "name": "tp41p_0",
+   "rot": -0.062,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -36.268,
+   "cz": 10.652,
+   "hx": 0.688,
+   "hz": 0.488,
+   "name": "tp41p_1",
+   "rot": -0.062,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -34.947,
+   "cz": 10.927,
+   "hx": 0.688,
+   "hz": 0.722,
+   "name": "tp41p_2",
+   "rot": -0.062,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -33.626,
+   "cz": 11.201,
+   "hx": 0.688,
+   "hz": 0.956,
+   "name": "tp41p_3",
+   "rot": -0.062,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -32.294,
+   "cz": 11.302,
+   "hx": 0.688,
+   "hz": 1.016,
+   "name": "tp41p_4",
+   "rot": -0.062,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -30.96,
+   "cz": 11.384,
+   "hx": 0.688,
+   "hz": 1.058,
+   "name": "tp41p_5",
+   "rot": -0.062,
+   "y_minus_z": -0.4,
+   "y_plus_z": -0.4
+  },
+  {
+   "cx": -37.223,
+   "cz": 10.73,
+   "hx": 0.195,
+   "hz": 4.602,
+   "name": "tp42n_0",
+   "rot": 1.2,
+   "y_minus_z": -0.56,
+   "y_plus_z": -0.56
+  },
+  {
+   "cx": -37.839,
+   "cz": 10.866,
+   "hx": 0.195,
+   "hz": 4.577,
+   "name": "tp43n_0",
+   "rot": 1.2,
+   "y_minus_z": -0.72,
+   "y_plus_z": -0.72
+  },
+  {
+   "cx": -44.788,
+   "cz": 13.148,
+   "hx": 0.659,
+   "hz": 3.665,
+   "name": "tp44n_0",
+   "rot": 1.2,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -43.505,
+   "cz": 12.276,
+   "hx": 0.659,
+   "hz": 4.789,
+   "name": "tp44n_1",
+   "rot": 1.2,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -41.49,
+   "cz": 11.69,
+   "hx": 0.659,
+   "hz": 5.127,
+   "name": "tp44n_2",
+   "rot": 1.2,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -39.241,
+   "cz": 11.194,
+   "hx": 0.659,
+   "hz": 5.216,
+   "name": "tp44n_3",
+   "rot": 1.2,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -30.908,
+   "cz": -31.41,
+   "hx": 0.8,
+   "hz": 0.82,
+   "name": "wstair0_0",
+   "rot": -0.264,
+   "y_minus_z": -1.004,
+   "y_plus_z": -1.004
+  },
+  {
+   "cx": -31.587,
+   "cz": -28.9,
+   "hx": 0.8,
+   "hz": 1.82,
+   "name": "wstair0_1",
+   "rot": -0.264,
+   "y_minus_z": -1.004,
+   "y_plus_z": -2.936
+  },
+  {
+   "cx": -32.839,
+   "cz": -24.266,
+   "hx": 0.8,
+   "hz": 1.82,
+   "name": "wstair0_2",
+   "rot": -0.264,
+   "y_minus_z": -2.936,
+   "y_plus_z": -4.868
+  },
+  {
+   "cx": -34.091,
+   "cz": -19.632,
+   "hx": 0.8,
+   "hz": 1.82,
+   "name": "wstair0_3",
+   "rot": -0.264,
+   "y_minus_z": -4.868,
+   "y_plus_z": -6.8
+  },
+  {
+   "cx": -35.344,
+   "cz": -14.999,
+   "hx": 0.8,
+   "hz": 1.82,
+   "name": "wstair0_4",
+   "rot": -0.264,
+   "y_minus_z": -6.8,
+   "y_plus_z": -8.733
+  },
+  {
+   "cx": -32.213,
+   "cz": -26.583,
+   "hx": 0.8,
+   "hz": 0.62,
+   "name": "wstair0_5",
+   "rot": -0.264,
+   "y_minus_z": -2.936,
+   "y_plus_z": -2.936
+  },
+  {
+   "cx": -33.465,
+   "cz": -21.949,
+   "hx": 0.8,
+   "hz": 0.62,
+   "name": "wstair0_6",
+   "rot": -0.264,
+   "y_minus_z": -4.868,
+   "y_plus_z": -4.868
+  },
+  {
+   "cx": -34.718,
+   "cz": -17.316,
+   "hx": 0.8,
+   "hz": 0.62,
+   "name": "wstair0_7",
+   "rot": -0.264,
+   "y_minus_z": -6.8,
+   "y_plus_z": -6.8
+  },
+  {
+   "cx": -30.208,
+   "cz": 13.003,
+   "hx": 0.2,
+   "hz": 0.525,
+   "name": "nstep0",
+   "rot": -0.093,
+   "y_minus_z": -0.305,
+   "y_plus_z": -0.85
+  },
+  {
+   "cx": -31.672,
+   "cz": 12.867,
+   "hx": 1.271,
+   "hz": 0.525,
+   "name": "nstep1",
+   "rot": -0.093,
+   "y_minus_z": -0.45,
+   "y_plus_z": -0.862
+  },
+  {
+   "cx": -30.084,
+   "cz": 17.556,
+   "hx": 3.118,
+   "hz": 0.715,
+   "name": "cstep",
+   "rot": -1.608,
+   "y_minus_z": -0.109,
+   "y_plus_z": -0.848
+  },
+  {
+   "cx": -29.208,
+   "cz": 20.673,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_0",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -29.18,
+   "cz": 19.903,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_1",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -29.151,
+   "cz": 19.133,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_2",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -29.123,
+   "cz": 18.363,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_3",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -29.095,
+   "cz": 17.592,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_4",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -29.066,
+   "cz": 16.822,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_5",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -29.038,
+   "cz": 16.052,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_6",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -29.01,
+   "cz": 15.282,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_7",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -28.981,
+   "cz": 14.512,
+   "hx": 0.405,
+   "hz": 0.295,
+   "name": "cstep_head_8",
+   "rot": 1.534,
+   "y_minus_z": -0.04,
+   "y_plus_z": -0.04
+  },
+  {
+   "cx": -41.732,
+   "cz": 9.276,
+   "hx": 0.68,
+   "hz": 0.458,
+   "name": "nsb_top_0",
+   "rot": 2.795,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -43.123,
+   "cz": 9.24,
+   "hx": 0.68,
+   "hz": 0.895,
+   "name": "nsb_top_1",
+   "rot": 2.795,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -44.513,
+   "cz": 9.203,
+   "hx": 0.68,
+   "hz": 1.333,
+   "name": "nsb_top_2",
+   "rot": 2.795,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -45.903,
+   "cz": 9.167,
+   "hx": 0.68,
+   "hz": 1.771,
+   "name": "nsb_top_3",
+   "rot": 2.795,
+   "y_minus_z": -0.88,
+   "y_plus_z": -0.88
+  },
+  {
+   "cx": -42.557,
+   "cz": 5.962,
+   "hx": 2.5,
+   "hz": 2.42,
+   "name": "nsb_f0",
+   "rot": 2.795,
+   "y_minus_z": -0.944,
+   "y_plus_z": -3.389
+  },
+  {
+   "cx": -40.419,
+   "cz": 0.036,
+   "hx": 2.5,
+   "hz": 2.42,
+   "name": "nsb_f1",
+   "rot": 2.795,
+   "y_minus_z": -3.501,
+   "y_plus_z": -5.945
+  },
+  {
+   "cx": -38.281,
+   "cz": -5.89,
+   "hx": 2.5,
+   "hz": 2.42,
+   "name": "nsb_f2",
+   "rot": 2.795,
+   "y_minus_z": -6.057,
+   "y_plus_z": -8.502
+  },
+  {
+   "cx": -41.488,
+   "cz": 2.999,
+   "hx": 2.5,
+   "hz": 0.77,
+   "name": "nsb_l17",
+   "rot": 2.795,
+   "y_minus_z": -3.437,
+   "y_plus_z": -3.437
+  },
+  {
+   "cx": -39.35,
+   "cz": -2.927,
+   "hx": 2.5,
+   "hz": 0.77,
+   "name": "nsb_l34",
+   "rot": 2.795,
+   "y_minus_z": -5.993,
+   "y_plus_z": -5.993
+  },
+  {
+   "cx": -37.212,
+   "cz": -8.854,
+   "hx": 2.5,
+   "hz": 0.77,
+   "name": "nsb_l51",
+   "rot": 2.795,
+   "y_minus_z": -8.55,
+   "y_plus_z": -8.55
+  }
+ ],
+ "rotation_y": 2.90229,
+ "source": "OSM way 308446691 (footprint, unchanged); façade, tower, kiosks and forecourt from references/16_khu_hoa_binh/HOA_BINH_2026.md (Thanh Niên photos 14/12/2026 + 23/10/2026, TikTok frames Mar-Oct 2026 in references/20_social_refs); heights inferred",
+ "spec_version": 7,
+ "tris": {
+  "lod0": 93069,
+  "lod1": 23849,
+  "night": 1576
+ },
+ "v": "1a1805cf58",
+ "veg_clear": [
+  {
+   "lx": 0,
+   "lz": 0,
+   "r": 16
+  },
+  {
+   "lx": 0,
+   "lz": -38,
+   "r": 8
+  }
+ ],
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    3.0,
+    -54.0
+   ],
+   "fly": false,
+   "look": [
+    -1.0,
+    6.0,
+    -27.0
+   ],
+   "name": "street (plaza, in front of the steps)"
+  },
+  {
+   "at": [
+    -22.0,
+    -45.0
+   ],
+   "fly": false,
+   "look": [
+    -9.6,
+    5.0,
+    -10.0
+   ],
+   "name": "east side (arcade + tower)"
+  },
+  {
+   "at": [
+    25.0,
+    -75.0
+   ],
+   "fly": true,
+   "look": [
+    0.0,
+    4.0,
+    0.0
+   ],
+   "name": "aerial (over the plaza)",
+   "y": 38
+  },
+  {
+   "at": [
+    24.0,
+    -30.0
+   ],
+   "fly": false,
+   "look": [
+    9.6,
+    2.0,
+    -2.0
+   ],
+   "name": "west side toward Trương Công Định (open kiosks)"
+  }
+ ]
+}

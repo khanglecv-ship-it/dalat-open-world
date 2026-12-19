@@ -1,0 +1,169 @@
+{
+ "tool": "blender/scripts/props_street_kit.py",
+ "units": "metres; origin = ground centre; front = three.js +z; *_tint materials coloured per instance",
+ "props": {
+  "stool": {
+   "tris": 912,
+   "size_m": {
+    "x": 0.3,
+    "y_up": 0.281,
+    "z_depth": 0.3
+   },
+   "materials": [
+    "SP_plastic_tint"
+   ],
+   "bytes": 17624,
+   "note": "tint per instance: red #b81a17 / blue #1f4fa8 (also lime, yellow)"
+  },
+  "table_low": {
+   "tris": 1004,
+   "size_m": {
+    "x": 0.552,
+    "y_up": 0.46,
+    "z_depth": 0.552
+   },
+   "materials": [
+    "SP_plastic_tint"
+   ],
+   "bytes": 19312
+  },
+  "cafe_chair": {
+   "tris": 816,
+   "size_m": {
+    "x": 0.455,
+    "y_up": 0.862,
+    "z_depth": 0.513
+   },
+   "materials": [
+    "SP_steel_black",
+    "SP_wood_teak"
+   ],
+   "bytes": 17824
+  },
+  "cafe_table": {
+   "tris": 1052,
+   "size_m": {
+    "x": 0.6,
+    "y_up": 0.745,
+    "z_depth": 0.6
+   },
+   "materials": [
+    "SP_wood_teak",
+    "SP_steel_black"
+   ],
+   "bytes": 21240
+  },
+  "sandwich_board": {
+   "tris": 712,
+   "size_m": {
+    "x": 0.61,
+    "y_up": 0.884,
+    "z_depth": 0.396
+   },
+   "materials": [
+    "SP_wood_frame",
+    "SP_chalkboard",
+    "SP_chalk_lines",
+    "SP_steel_galv"
+   ],
+   "bytes": 18276
+  },
+  "crate_fruit": {
+   "tris": 1664,
+   "size_m": {
+    "x": 0.512,
+    "y_up": 0.305,
+    "z_depth": 0.352
+   },
+   "materials": [
+    "SP_plastic_tint",
+    "SP_fruit_persimmon",
+    "SP_leaf_dark"
+   ],
+   "bytes": 35112,
+   "note": "persimmons (hồng) / oranges; crate tinted red, blue, green"
+  },
+  "crate_berry": {
+   "tris": 1448,
+   "size_m": {
+    "x": 0.512,
+    "y_up": 0.293,
+    "z_depth": 0.352
+   },
+   "materials": [
+    "SP_plastic_tint",
+    "SP_fruit_strawberry",
+    "SP_leaf"
+   ],
+   "bytes": 37172,
+   "note": "Đà Lạt strawberries; crate tinted"
+  },
+  "basket_goods": {
+   "tris": 1252,
+   "size_m": {
+    "x": 0.624,
+    "y_up": 0.232,
+    "z_depth": 0.624
+   },
+   "materials": [
+    "SP_bamboo",
+    "SP_goods_red",
+    "SP_goods_kraft",
+    "SP_goods_green",
+    "SP_goods_cream"
+   ],
+   "bytes": 24840
+  },
+  "shelf_goods": {
+   "tris": 1944,
+   "size_m": {
+    "x": 0.934,
+    "y_up": 1.45,
+    "z_depth": 0.39
+   },
+   "materials": [
+    "SP_steel_galv",
+    "SP_goods_green",
+    "SP_goods_red",
+    "SP_goods_cream",
+    "SP_goods_kraft",
+    "SP_jar_amber",
+    "SP_lid_gold"
+   ],
+   "bytes": 41860,
+   "note": "jars of mứt, boxed tea / cacao, dried fruit bags (generic, no labels)"
+  },
+  "pot_plant": {
+   "tris": 612,
+   "size_m": {
+    "x": 0.484,
+    "y_up": 0.725,
+    "z_depth": 0.507
+   },
+   "materials": [
+    "SP_pot_tint",
+    "SP_soil",
+    "SP_leaf",
+    "SP_leaf_dark"
+   ],
+   "bytes": 20200,
+   "note": "pot tinted per instance (glazed blue-green, terracotta, cream)"
+  },
+  "umbrella": {
+   "tris": 670,
+   "size_m": {
+    "x": 1.903,
+    "y_up": 2.27,
+    "z_depth": 1.903
+   },
+   "materials": [
+    "SP_canopy_tint",
+    "SP_canopy_white",
+    "SP_steel_galv",
+    "SP_base_dark"
+   ],
+   "bytes": 17868,
+   "note": "panels A tinted (red / maroon / blue), panels B white"
+  }
+ }
+}

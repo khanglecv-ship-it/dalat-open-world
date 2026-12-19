@@ -1,0 +1,338 @@
+{
+ "builder": "ring_block",
+ "bytes": 167920,
+ "checks": [
+  {
+   "cell": "-1_0",
+   "footprint": 1534441231,
+   "offset_m": 0.004,
+   "ok": true,
+   "vertex_mean": [
+    -13.01,
+    78.94
+   ]
+  }
+ ],
+ "city_cells": [
+  "-1_0"
+ ],
+ "colliders": [
+  {
+   "cx": 6.697,
+   "cz": 0.0,
+   "hx": 6.796,
+   "hz": 0.35,
+   "name": "hotel0",
+   "rot": -0.0,
+   "y0": -3.0,
+   "y1": 12.0
+  },
+  {
+   "cx": 13.306,
+   "cz": -15.13,
+   "hx": 15.23,
+   "hz": 0.35,
+   "name": "hotel1",
+   "rot": 1.577,
+   "y0": -3.0,
+   "y1": 12.0
+  },
+  {
+   "cx": 6.524,
+   "cz": -30.26,
+   "hx": 6.796,
+   "hz": 0.35,
+   "name": "hotel2",
+   "rot": -3.142,
+   "y0": -3.0,
+   "y1": 12.0
+  },
+  {
+   "cx": -0.086,
+   "cz": -15.13,
+   "hx": 15.23,
+   "hz": 0.35,
+   "name": "hotel3",
+   "rot": -1.565,
+   "y0": -3.0,
+   "y1": 12.0
+  },
+  {
+   "cx": 0.076,
+   "cz": -38.029,
+   "hx": 7.873,
+   "hz": 0.35,
+   "name": "mcd0",
+   "rot": 1.539,
+   "y0": -4.0,
+   "y1": 12.0
+  },
+  {
+   "cx": 6.773,
+   "cz": -45.66,
+   "hx": 6.551,
+   "hz": 0.35,
+   "name": "mcd1",
+   "rot": -0.022,
+   "y0": -4.0,
+   "y1": 12.0
+  },
+  {
+   "cx": 13.222,
+   "cz": -37.891,
+   "hx": 7.731,
+   "hz": 0.35,
+   "name": "mcd2",
+   "rot": -1.571,
+   "y0": -4.0,
+   "y1": 12.0
+  },
+  {
+   "cx": 6.524,
+   "cz": -30.26,
+   "hx": 6.796,
+   "hz": 0.35,
+   "name": "mcd3",
+   "rot": -3.142,
+   "y0": -4.0,
+   "y1": 12.0
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    -28.12,
+    49.86
+   ],
+   [
+    -29.72,
+    44.24
+   ],
+   [
+    -19.93,
+    41.5
+   ]
+  ],
+  [
+   [
+    -16.14,
+    42.8
+   ],
+   [
+    -8.48,
+    69.68
+   ],
+   [
+    -21.44,
+    73.32
+   ],
+   [
+    -28.12,
+    49.86
+   ],
+   [
+    -19.93,
+    41.5
+   ],
+   [
+    -18.01,
+    40.96
+   ]
+  ],
+  [
+   [
+    -8.48,
+    69.68
+   ],
+   [
+    -4.81,
+    84.77
+   ],
+   [
+    -17.32,
+    88.0
+   ],
+   [
+    -21.44,
+    73.32
+   ]
+  ]
+ ],
+ "exclude": [
+  {
+   "cell": "-1_0",
+   "id": 525191981,
+   "name": "OSM 525191981 Nice Dream Hotel, small piece north of the service road (replaced by the ring landmark)",
+   "x": -25.9,
+   "z": 45.2
+  },
+  {
+   "cell": "-1_0",
+   "id": null,
+   "name": "OSM 525191981 Nice Dream Hotel, main piece (same id; point entry so its outline is culled too)",
+   "x": -18.7,
+   "z": 55.0
+  },
+  {
+   "cell": "-1_0",
+   "id": 1534441231,
+   "name": "OSM 1534441231 McDonald's (replaced by the ring landmark)",
+   "x": -13.0,
+   "z": 78.9
+  }
+ ],
+ "exclude_ids": [
+  525191981,
+  1534441231
+ ],
+ "exclude_points": [
+  {
+   "x": -18.7,
+   "z": 55.0
+  }
+ ],
+ "footprint_world": [
+  [
+   -8.48,
+   69.68
+  ],
+  [
+   -4.81,
+   84.77
+  ],
+  [
+   -17.32,
+   88.0
+  ],
+  [
+   -21.44,
+   73.32
+  ]
+ ],
+ "glb": "ring_nice_dream.glb",
+ "ground": {
+  "floor_y": 1487.6,
+  "method": "floor_y = terrain at the north (ring) front (1487.55, road 1487.73)",
+  "parts": {
+   "hotel": {
+    "max_vertex_off_osm_vertex": 30.27,
+    "top": 11.0
+   },
+   "mcd": {
+    "max_vertex_off_osm_vertex": 0.05,
+    "top": 11.0
+   },
+   "stair_house": {
+    "max_vertex_off_osm_vertex": 14.76,
+    "top": 13.8
+   }
+  }
+ },
+ "id": "ring_nice_dream",
+ "keepout_world": [
+  [
+   [
+    -16.8,
+    40.6
+   ],
+   [
+    -29.7,
+    44.2
+   ],
+   [
+    -21.4,
+    73.3
+   ],
+   [
+    -8.5,
+    69.7
+   ]
+  ],
+  [
+   [
+    -8.5,
+    69.7
+   ],
+   [
+    -4.8,
+    84.8
+   ],
+   [
+    -17.3,
+    88.0
+   ],
+   [
+    -21.4,
+    73.3
+   ]
+  ]
+ ],
+ "lod1_distance": 260,
+ "name": "Nice Dream Hotel + McDonald's (01 Nguyễn Thị Minh Khai)",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "-1_0",
+   "centre": [
+    -13.01,
+    78.94
+   ],
+   "id": 1534441231,
+   "src": "osm"
+  }
+ ],
+ "position": {
+  "x": -16.8,
+  "y": 1487.6,
+  "z": 40.6
+ },
+ "provenance": {
+  "floor_heights": {
+   "source": "INFERRED",
+   "tag": "INFERRED",
+   "value": "G 4.4, upper 3.3 m"
+  },
+  "identity": {
+   "source": "frames 15-00, 04-10; AREA_2026 §5 (Tuổi Trẻ 18/7/2025, CafeF 4/4/2023)",
+   "tag": "frame + text",
+   "value": "Nice Dream Hotel (lit letters NICE DREAM / HOTEL on the north parapet) with McDonald's (text fascia, NO golden arches) under it"
+  },
+  "mcd_part": {
+   "source": "INFERRED (04-10 shows one continuous cream parapet; OSM levels 3)",
+   "tag": "INFERRED",
+   "value": "McDonald's footprint (south) built at the same 3 storeys"
+  },
+  "storeys": {
+   "source": "frame 04-10 (ground, a floor under the McDonald's band, a window floor, parapet letters, roof box), 15-00 (window floor between the band and the letters, roof box at the back); AREA_2026 (4 floors, no lift)",
+   "tag": "frame + text",
+   "value": "ground (McDonald's, 4.4 m) + 2 floors + a roof stair house = \"4 floors\" of the listing"
+  }
+ },
+ "provenance_rule": "tag per entry: \"frame\" = read off the named QEwy90 video frame (references/30_video_qewy90/frames, Aug 2026; storey COUNTS and arrangement only, sizes from frames are approximate); \"osm\" = OSM geometry; \"text\" = written sources in references/27_market_ring/AREA_2026.md; \"INFERRED\" = not seen, chosen to be plausible and kept plain.",
+ "ramps": [],
+ "rotation_y": -2.869447,
+ "source": "OSM ways 525191981 (hotel) + 1534441231 (McDonald's); storeys and signs from QEwy90 frames 15-00, 04-10; AREA_2026 §5",
+ "spec_version": 1,
+ "tris": {
+  "lod0": 7802,
+  "lod1": 3224
+ },
+ "v": "d1f544c456",
+ "veg_clear": null,
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    40.0,
+    55.0
+   ],
+   "fly": false,
+   "look": [
+    5.0,
+    6.0,
+    0.0
+   ],
+   "name": "from the stair top (video 15-00)"
+  }
+ ]
+}

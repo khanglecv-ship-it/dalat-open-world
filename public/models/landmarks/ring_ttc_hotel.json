@@ -1,0 +1,263 @@
+{
+ "builder": "ring_block",
+ "bytes": 127568,
+ "checks": [
+  {
+   "cell": "0_0",
+   "footprint": 308445218,
+   "offset_m": 0.005,
+   "ok": true,
+   "vertex_mean": [
+    72.91,
+    69.45
+   ]
+  }
+ ],
+ "city_cells": [
+  "0_0"
+ ],
+ "colliders": [
+  {
+   "cx": 13.629,
+   "cz": 0.02,
+   "hx": 13.68,
+   "hz": 0.35,
+   "name": "main0",
+   "rot": -0.001,
+   "y0": -2.0,
+   "y1": 24.6
+  },
+  {
+   "cx": 27.175,
+   "cz": -22.742,
+   "hx": 22.871,
+   "hz": 0.35,
+   "name": "main1",
+   "rot": 1.572,
+   "y0": -2.0,
+   "y1": 24.6
+  },
+  {
+   "cx": 17.911,
+   "cz": -45.522,
+   "hx": 9.331,
+   "hz": 0.35,
+   "name": "main2",
+   "rot": 3.141,
+   "y0": -2.0,
+   "y1": 24.6
+  },
+  {
+   "cx": 8.709,
+   "cz": -27.458,
+   "hx": 18.172,
+   "hz": 0.35,
+   "name": "main3",
+   "rot": -1.569,
+   "y0": -2.0,
+   "y1": 24.6
+  },
+  {
+   "cx": 4.385,
+   "cz": -9.393,
+   "hx": 4.453,
+   "hz": 0.35,
+   "name": "main4",
+   "rot": 3.14,
+   "y0": -2.0,
+   "y1": 24.6
+  },
+  {
+   "cx": 0.041,
+   "cz": -4.695,
+   "hx": 4.806,
+   "hz": 0.35,
+   "name": "main5",
+   "rot": -1.569,
+   "y0": -2.0,
+   "y1": 24.6
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    80.35,
+    48.9
+   ],
+   [
+    82.51,
+    58.06
+   ],
+   [
+    74.03,
+    60.03
+   ],
+   [
+    82.32,
+    95.21
+   ],
+   [
+    64.34,
+    99.4
+   ],
+   [
+    53.9,
+    55.07
+   ]
+  ]
+ ],
+ "exclude": [
+  {
+   "cell": "0_0",
+   "id": 308445218,
+   "name": "OSM 308445218 Golf 3 / TTC Hotel (replaced by the ring landmark)",
+   "x": 72.9,
+   "z": 69.4
+  }
+ ],
+ "exclude_ids": [
+  308445218
+ ],
+ "exclude_points": [],
+ "footprint_world": [
+  [
+   80.35,
+   48.9
+  ],
+  [
+   82.51,
+   58.06
+  ],
+  [
+   74.03,
+   60.03
+  ],
+  [
+   82.32,
+   95.21
+  ],
+  [
+   64.34,
+   99.4
+  ],
+  [
+   53.9,
+   55.07
+  ]
+ ],
+ "glb": "ring_ttc_hotel.glb",
+ "ground": {
+  "floor_rule": "min",
+  "floor_y": 1483.659,
+  "method": "floor_y = 'min' terrain over the footprint (OSM base 1483.65; the lot falls ~4 m from the ring side)",
+  "parts": {
+   "main": {
+    "max_vertex_off_osm_vertex": 0.0,
+    "top": 23.6
+   },
+   "top": {
+    "max_vertex_off_osm_vertex": 3.03,
+    "top": 26.8
+   }
+  },
+  "sampled_max": 1487.92,
+  "sampled_min": 1483.66
+ },
+ "id": "ring_ttc_hotel",
+ "keepout_world": [
+  [
+   [
+    80.35,
+    48.9
+   ],
+   [
+    53.9,
+    55.07
+   ],
+   [
+    64.34,
+    99.4
+   ],
+   [
+    82.32,
+    95.21
+   ],
+   [
+    74.03,
+    60.03
+   ],
+   [
+    82.51,
+    58.06
+   ]
+  ]
+ ],
+ "lod1_distance": 300,
+ "name": "TTC Hotel – Đà Lạt (former Golf 3, 4 Nguyễn Thị Minh Khai)",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "0_0",
+   "centre": [
+    72.91,
+    69.45
+   ],
+   "id": 308445218,
+   "src": "osm"
+  }
+ ],
+ "position": {
+  "x": 80.4,
+  "y": 1483.659,
+  "z": 48.9
+ },
+ "provenance": {
+  "facade": {
+   "source": "frame 24-00 (white banded facade)",
+   "tag": "frame",
+   "value": "white, continuous slab bands with recessed window strips"
+  },
+  "floor_heights": {
+   "source": "INFERRED",
+   "tag": "INFERRED",
+   "value": "G 4.4, upper 3.2 m"
+  },
+  "identity": {
+   "source": "OSM name \"Golf 3\"; AREA_2026 §5; frames 04-10 (\"TTC HOTEL\" blue roof letters), 24-00 (blue roof sign)",
+   "tag": "osm + text + frame",
+   "value": "TTC Hotel – Đà Lạt (ex Golf 3, 4 NTMK, 4 stars, 78–80 rooms); blue-lit \"TTC HOTEL\" letters on a roof board (text only)"
+  },
+  "storeys": {
+   "source": "AREA_2026 §5 (Báo Mới/Znews/VietNamNet 2024 \"8 storeys\"; some pages say 7; 6,118 m² floor); frame 24-00 shows >= 5 window bands above the night-market umbrellas",
+   "tag": "text (count) / frame (>= 5) / INFERRED (setback)",
+   "value": "8 storeys = ground + 6 typical floors + a set-back 8th floor (floor area 6,118 m² on a ~923 m² footprint)"
+  }
+ },
+ "provenance_rule": "tag per entry: \"frame\" = read off the named QEwy90 video frame (references/30_video_qewy90/frames, Aug 2026; storey COUNTS and arrangement only, sizes from frames are approximate); \"osm\" = OSM geometry; \"text\" = written sources in references/27_market_ring/AREA_2026.md; \"INFERRED\" = not seen, chosen to be plausible and kept plain.",
+ "ramps": [],
+ "rotation_y": -2.911764,
+ "source": "OSM way 308445218 \"Golf 3\"; storeys from AREA_2026 §5 (press 2024: 8 storeys) + QEwy90 frames 24-00, 04-10",
+ "spec_version": 1,
+ "tris": {
+  "lod0": 8656,
+  "lod1": 1858
+ },
+ "v": "9b5bb13840",
+ "veg_clear": null,
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    5.0,
+    60.0
+   ],
+   "fly": false,
+   "look": [
+    14.0,
+    14.0,
+    0.0
+   ],
+   "name": "from NTMK south"
+  }
+ ]
+}

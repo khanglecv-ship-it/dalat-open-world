@@ -1,0 +1,611 @@
+{
+ "builder": "ring_block",
+ "bytes": 649640,
+ "checks": [
+  {
+   "cell": "0_-1",
+   "footprint": 1303227328,
+   "offset_m": 0.005,
+   "ok": true,
+   "vertex_mean": [
+    86.13,
+    -21.45
+   ]
+  }
+ ],
+ "city_cells": [
+  "0_-1"
+ ],
+ "colliders": [
+  {
+   "cx": 10.8,
+   "cz": -0.006,
+   "hx": 10.895,
+   "hz": 0.35,
+   "name": "main0",
+   "rot": -0.002,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": 21.609,
+   "cz": -3.689,
+   "hx": 3.809,
+   "hz": 0.35,
+   "name": "main1",
+   "rot": 1.567,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": 29.434,
+   "cz": -8.092,
+   "hx": 7.942,
+   "hz": 0.35,
+   "name": "main2",
+   "rot": 0.089,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": 36.327,
+   "cz": -19.462,
+   "hx": 10.816,
+   "hz": 0.35,
+   "name": "main3",
+   "rot": 1.657,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": 30.014,
+   "cz": -29.483,
+   "hx": 5.535,
+   "hz": 0.35,
+   "name": "main4",
+   "rot": -3.021,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": 17.39,
+   "cz": -28.26,
+   "hx": 7.35,
+   "hz": 0.35,
+   "name": "main5",
+   "rot": -3.063,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": 0.649,
+   "cz": -28.375,
+   "hx": 9.638,
+   "hz": 0.35,
+   "name": "main6",
+   "rot": 3.07,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -17.591,
+   "cz": -30.97,
+   "hx": 9.035,
+   "hz": 0.35,
+   "name": "main7",
+   "rot": 2.926,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -27.067,
+   "cz": -31.278,
+   "hx": 1.871,
+   "hz": 0.35,
+   "name": "main8",
+   "rot": -2.007,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -30.456,
+   "cz": -30.395,
+   "hx": 2.838,
+   "hz": 0.35,
+   "name": "main9",
+   "rot": 2.874,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -32.719,
+   "cz": -32.893,
+   "hx": 1.914,
+   "hz": 0.35,
+   "name": "main10",
+   "rot": 1.361,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -41.865,
+   "cz": -39.361,
+   "hx": 10.718,
+   "hz": 0.35,
+   "name": "main11",
+   "rot": 2.684,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -59.836,
+   "cz": -50.605,
+   "hx": 10.788,
+   "hz": 0.35,
+   "name": "main12",
+   "rot": 2.482,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -75.872,
+   "cz": -65.833,
+   "hx": 11.63,
+   "hz": 0.35,
+   "name": "main13",
+   "rot": 2.289,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -92.886,
+   "cz": -66.376,
+   "hx": 12.55,
+   "hz": 0.35,
+   "name": "main14",
+   "rot": -2.429,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -94.208,
+   "cz": -48.225,
+   "hx": 12.981,
+   "hz": 0.35,
+   "name": "main15",
+   "rot": -0.89,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -76.321,
+   "cz": -30.416,
+   "hx": 12.61,
+   "hz": 0.35,
+   "name": "main16",
+   "rot": -0.673,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -56.895,
+   "cz": -17.032,
+   "hx": 11.243,
+   "hz": 0.35,
+   "name": "main17",
+   "rot": -0.525,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -34.7,
+   "cz": -7.38,
+   "hx": 13.295,
+   "hz": 0.35,
+   "name": "main18",
+   "rot": -0.313,
+   "y0": -3.0,
+   "y1": 25.2
+  },
+  {
+   "cx": -11.07,
+   "cz": -1.673,
+   "hx": 11.298,
+   "hz": 0.35,
+   "name": "main19",
+   "rot": -0.147,
+   "y0": -3.0,
+   "y1": 25.2
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    93.17,
+    -27.67
+   ],
+   [
+    104.95,
+    -45.34
+   ],
+   [
+    120.13,
+    -60.39
+   ],
+   [
+    139.31,
+    -73.19
+   ],
+   [
+    125.62,
+    -93.99
+   ],
+   [
+    103.66,
+    -80.52
+   ],
+   [
+    85.66,
+    -63.14
+   ],
+   [
+    72.08,
+    -45.47
+   ],
+   [
+    60.76,
+    -21.63
+   ],
+   [
+    54.63,
+    -0.09
+   ],
+   [
+    51.78,
+    21.31
+   ],
+   [
+    59.13,
+    22.3
+   ],
+   [
+    58.48,
+    37.97
+   ],
+   [
+    79.89,
+    38.92
+   ],
+   [
+    79.99,
+    28.05
+   ],
+   [
+    80.74,
+    13.57
+   ],
+   [
+    84.56,
+    -5.12
+   ],
+   [
+    90.62,
+    -21.93
+   ],
+   [
+    87.63,
+    -23.83
+   ],
+   [
+    89.75,
+    -28.88
+   ]
+  ],
+  [
+   [
+    48.16,
+    -28.37
+   ],
+   [
+    47.42,
+    -14.05
+   ],
+   [
+    59.86,
+    -13.42
+   ],
+   [
+    60.75,
+    -30.81
+   ],
+   [
+    55.02,
+    -31.1
+   ],
+   [
+    54.87,
+    -28.03
+   ]
+  ]
+ ],
+ "exclude": [
+  {
+   "cell": "0_-1",
+   "id": 1303227328,
+   "name": "OSM 1303227328 (replaced by the ring landmark)",
+   "x": 57.0,
+   "z": 5.0
+  },
+  {
+   "auto": "bld",
+   "cell": "0_-1",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the White classical block east of the roundabout (OSM 1303227328, name not identified) model)",
+   "x": 54.35,
+   "z": -24.3
+  }
+ ],
+ "exclude_ids": [
+  1303227328
+ ],
+ "exclude_points": [
+  {
+   "x": 54.35,
+   "z": -24.3
+  }
+ ],
+ "footprint_world": [
+  [
+   93.17,
+   -27.67
+  ],
+  [
+   104.95,
+   -45.34
+  ],
+  [
+   120.13,
+   -60.39
+  ],
+  [
+   139.31,
+   -73.19
+  ],
+  [
+   125.62,
+   -93.99
+  ],
+  [
+   103.66,
+   -80.52
+  ],
+  [
+   85.66,
+   -63.14
+  ],
+  [
+   72.08,
+   -45.47
+  ],
+  [
+   60.76,
+   -21.63
+  ],
+  [
+   54.63,
+   -0.09
+  ],
+  [
+   51.78,
+   21.31
+  ],
+  [
+   59.13,
+   22.3
+  ],
+  [
+   58.48,
+   37.97
+  ],
+  [
+   79.89,
+   38.92
+  ],
+  [
+   79.99,
+   28.05
+  ],
+  [
+   80.74,
+   13.57
+  ],
+  [
+   84.56,
+   -5.12
+  ],
+  [
+   90.62,
+   -21.93
+  ],
+  [
+   87.63,
+   -23.83
+  ],
+  [
+   89.75,
+   -28.88
+  ]
+ ],
+ "glb": "ring_white_classical.glb",
+ "ground": {
+  "floor_rule": "min",
+  "floor_y": 1486.296,
+  "method": "floor_y = 'min' terrain over the footprint; shop glazing follows the terrain per bay",
+  "parts": {
+   "main": {
+    "max_vertex_off_osm_vertex": 0.0,
+    "top": 24.3
+   }
+  },
+  "sampled_max": 1494.71,
+  "sampled_min": 1486.3
+ },
+ "id": "ring_white_classical",
+ "keepout_world": [
+  [
+   [
+    54.63,
+    -0.09
+   ],
+   [
+    51.78,
+    21.31
+   ],
+   [
+    59.13,
+    22.3
+   ],
+   [
+    58.48,
+    37.97
+   ],
+   [
+    79.89,
+    38.92
+   ],
+   [
+    79.99,
+    28.05
+   ],
+   [
+    80.74,
+    13.57
+   ],
+   [
+    84.56,
+    -5.12
+   ],
+   [
+    90.62,
+    -21.93
+   ],
+   [
+    87.63,
+    -23.83
+   ],
+   [
+    89.75,
+    -28.88
+   ],
+   [
+    93.17,
+    -27.67
+   ],
+   [
+    104.95,
+    -45.34
+   ],
+   [
+    120.13,
+    -60.39
+   ],
+   [
+    139.31,
+    -73.19
+   ],
+   [
+    125.62,
+    -93.99
+   ],
+   [
+    103.66,
+    -80.52
+   ],
+   [
+    85.66,
+    -63.14
+   ],
+   [
+    72.08,
+    -45.47
+   ],
+   [
+    60.76,
+    -21.63
+   ]
+  ]
+ ],
+ "lod1_distance": 300,
+ "name": "White classical block east of the roundabout (OSM 1303227328, name not identified)",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "0_-1",
+   "centre": [
+    86.13,
+    -21.45
+   ],
+   "id": 1303227328,
+   "src": "osm"
+  }
+ ],
+ "position": {
+  "x": 54.6,
+  "y": 1486.296,
+  "z": -0.1
+ },
+ "provenance": {
+  "extent": {
+   "source": "INFERRED beyond the west face",
+   "tag": "INFERRED",
+   "value": "the whole OSM outline (curved, ~190 m) is built at this height; only the west face is seen; the north arm is the likely taller white block visible behind Sandals Flora in 16-00/24-00 (bearing check)"
+  },
+  "floor_heights": {
+   "source": "INFERRED",
+   "tag": "INFERRED",
+   "value": "G 4.5, arched 3.6, upper 3.2, attic 3.0 m"
+  },
+  "identity": {
+   "source": "frames 16-00, 24-00 (seen right of Sandals Flora and behind the statue); name searched, not found",
+   "tag": "frame",
+   "value": "unnamed (no sign modelled): a long white classical hotel-like block"
+  },
+  "outer_faces": {
+   "source": "INFERRED",
+   "tag": "INFERRED",
+   "value": "plain punched windows on the east/south faces"
+  },
+  "storeys": {
+   "source": "frames 16-00 (2 arched rows over a shop podium, 3 rectangular rows above, roof structures), 24-00 (same, closer)",
+   "tag": "frame",
+   "value": "ground (shops, dark glazing) + 2 floors of round-arched windows + 3 floors of paired windows with small balconies + a set-back attic = 7 levels"
+  }
+ },
+ "provenance_rule": "tag per entry: \"frame\" = read off the named QEwy90 video frame (references/30_video_qewy90/frames, Aug 2026; storey COUNTS and arrangement only, sizes from frames are approximate); \"osm\" = OSM geometry; \"text\" = written sources in references/27_market_ring/AREA_2026.md; \"INFERRED\" = not seen, chosen to be plausible and kept plain.",
+ "ramps": [],
+ "rotation_y": -1.700898,
+ "source": "OSM way 1303227328 (curved block east of the roundabout); the west face is the long white arched-window facade right of Sandals Flora in QEwy90 frames 16-00 and 24-00",
+ "spec_version": 1,
+ "tris": {
+  "lod0": 48552,
+  "lod1": 2432
+ },
+ "v": "2d70699e36",
+ "veg_clear": null,
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    -8.0,
+    90.0
+   ],
+   "fly": false,
+   "look": [
+    -10.0,
+    12.0,
+    0.0
+   ],
+   "name": "from the roundabout (video 16-00 / 24-00)"
+  }
+ ]
+}

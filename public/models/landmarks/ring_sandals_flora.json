@@ -1,0 +1,505 @@
+{
+ "builder": "ring_block",
+ "bytes": 280208,
+ "checks": [
+  {
+   "cell": "0_-1",
+   "footprint": 1445968077,
+   "offset_m": 0.002,
+   "ok": true,
+   "vertex_mean": [
+    44.32,
+    -46.96
+   ]
+  }
+ ],
+ "city_cells": [
+  "0_-1"
+ ],
+ "colliders": [
+  {
+   "cx": 27.29,
+   "cz": -7.987,
+   "hx": 8.312,
+   "hz": 0.35,
+   "name": "front0",
+   "rot": 1.791,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": 11.151,
+   "cz": -16.0,
+   "hx": 14.441,
+   "hz": 0.35,
+   "name": "front1",
+   "rot": -3.142,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": -1.589,
+   "cz": -7.979,
+   "hx": 8.279,
+   "hz": 0.35,
+   "name": "front2",
+   "rot": -1.374,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": 14.55,
+   "cz": 0.034,
+   "hx": 14.638,
+   "hz": 0.35,
+   "name": "front3",
+   "rot": 0.001,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": 21.242,
+   "cz": -34.94,
+   "hx": 19.511,
+   "hz": 0.35,
+   "name": "rear0",
+   "rot": 1.792,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": 13.834,
+   "cz": -53.269,
+   "hx": 3.317,
+   "hz": 0.35,
+   "name": "rear1",
+   "rot": -2.951,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": 0.48,
+   "cz": -50.665,
+   "hx": 10.489,
+   "hz": 0.35,
+   "name": "rear2",
+   "rot": -2.949,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": -6.454,
+   "cz": -32.336,
+   "hx": 16.759,
+   "hz": 0.35,
+   "name": "rear3",
+   "rot": -1.374,
+   "y0": -3.0,
+   "y1": 17.9
+  },
+  {
+   "cx": 11.151,
+   "cz": -16.0,
+   "hx": 14.441,
+   "hz": 0.35,
+   "name": "rear4",
+   "rot": -0.0,
+   "y0": -3.0,
+   "y1": 17.9
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    56.58,
+    -78.67
+   ],
+   [
+    18.17,
+    -47.17
+   ],
+   [
+    28.62,
+    -33.56
+   ],
+   [
+    31.59,
+    -27.69
+   ],
+   [
+    31.86,
+    -21.52
+   ],
+   [
+    73.74,
+    -57.55
+   ],
+   [
+    69.69,
+    -62.55
+   ]
+  ],
+  [
+   [
+    22.06,
+    -22.81
+   ],
+   [
+    20.24,
+    -26.58
+   ],
+   [
+    29.2,
+    -30.91
+   ],
+   [
+    31.02,
+    -27.14
+   ]
+  ],
+  [
+   [
+    20.24,
+    -26.58
+   ],
+   [
+    18.26,
+    -30.67
+   ],
+   [
+    27.22,
+    -35.0
+   ],
+   [
+    29.2,
+    -30.91
+   ]
+  ],
+  [
+   [
+    17.56,
+    -32.1
+   ],
+   [
+    14.4,
+    -35.37
+   ],
+   [
+    21.21,
+    -41.93
+   ],
+   [
+    24.37,
+    -38.66
+   ]
+  ],
+  [
+   [
+    67.72,
+    -58.25
+   ],
+   [
+    73.39,
+    -52.83
+   ],
+   [
+    86.21,
+    -66.08
+   ],
+   [
+    80.54,
+    -71.49
+   ]
+  ],
+  [
+   [
+    22.48,
+    -16.62
+   ],
+   [
+    21.87,
+    -21.13
+   ],
+   [
+    31.24,
+    -22.38
+   ],
+   [
+    31.84,
+    -17.88
+   ]
+  ]
+ ],
+ "exclude": [
+  {
+   "cell": "0_-1",
+   "id": 1445968077,
+   "name": "OSM 1445968077 (replaced by the Sandals Flora landmark)",
+   "x": 44.3,
+   "z": -47.0
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model",
+   "x": 25.63,
+   "z": -26.86
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model",
+   "x": 23.73,
+   "z": -30.79
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model",
+   "x": 19.39,
+   "z": -37.02
+  },
+  {
+   "auto": "bld",
+   "cell": "0_-1",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model)",
+   "x": 76.97,
+   "z": -62.16
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model",
+   "x": 26.86,
+   "z": -19.5
+  }
+ ],
+ "exclude_ids": [
+  1445968077
+ ],
+ "exclude_points": [
+  {
+   "x": 25.63,
+   "z": -26.86
+  },
+  {
+   "x": 23.73,
+   "z": -30.79
+  },
+  {
+   "x": 19.39,
+   "z": -37.02
+  },
+  {
+   "x": 76.97,
+   "z": -62.16
+  },
+  {
+   "x": 26.86,
+   "z": -19.5
+  }
+ ],
+ "footprint_world": [
+  [
+   56.58,
+   -78.67
+  ],
+  [
+   18.17,
+   -47.17
+  ],
+  [
+   28.62,
+   -33.56
+  ],
+  [
+   31.59,
+   -27.69
+  ],
+  [
+   31.86,
+   -21.52
+  ],
+  [
+   73.74,
+   -57.55
+  ],
+  [
+   69.69,
+   -62.55
+  ]
+ ],
+ "glb": "ring_sandals_flora.glb",
+ "ground": {
+  "floor_y": 1488.8,
+  "method": "y = 0 at the ring-side front, floor_y = mean terrain of the front corners (1489.58 / 1487.99); shop glazing follows the terrain per bay",
+  "parts": {
+   "front": {
+    "max_vertex_off_osm_vertex": 16.36,
+    "top": 17.0
+   },
+   "rear": {
+    "max_vertex_off_osm_vertex": 16.36,
+    "top": 17.0
+   }
+  }
+ },
+ "id": "ring_sandals_flora",
+ "keepout_world": [
+  [
+   [
+    31.86,
+    -21.52
+   ],
+   [
+    44.31,
+    -32.23
+   ],
+   [
+    30.82,
+    -57.54
+   ],
+   [
+    18.17,
+    -47.17
+   ]
+  ],
+  [
+   [
+    44.31,
+    -32.23
+   ],
+   [
+    73.74,
+    -57.55
+   ],
+   [
+    69.69,
+    -62.55
+   ],
+   [
+    56.58,
+    -78.67
+   ],
+   [
+    30.82,
+    -57.54
+   ]
+  ],
+  [
+   [
+    18.2,
+    -47.2
+   ],
+   [
+    31.9,
+    -21.5
+   ],
+   [
+    23.52,
+    -17.03
+   ],
+   [
+    9.82,
+    -42.73
+   ]
+  ]
+ ],
+ "lod1_distance": 260,
+ "name": "Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout)",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "0_-1",
+   "centre": [
+    44.32,
+    -46.96
+   ],
+   "id": 1445968077,
+   "src": "osm"
+  },
+  {
+   "cell": "0_-1",
+   "centre": [
+    76.97,
+    -62.16
+   ],
+   "id": null,
+   "src": "ms"
+  }
+ ],
+ "position": {
+  "x": 18.2,
+  "y": 1488.8,
+  "z": -47.2
+ },
+ "provenance": {
+  "floor_heights": {
+   "source": "INFERRED (typical hotel floors)",
+   "tag": "INFERRED",
+   "value": "ground 4.2 m, upper 3.2 m (top of parapet ~18.1 m above the ring)"
+  },
+  "forecourt": {
+   "source": "frame 16-00",
+   "tag": "frame",
+   "value": "9.5 m keep-out strip (to the ring road) in front of the front face (the inferred infill lots 4000001353–1356 stood there); the ground floor is seen unobstructed in 16-00"
+  },
+  "front": {
+   "source": "frames 15-20, 16-00 (bays/pilasters/balconies); OSM 1445968077 SW edge",
+   "tag": "frame + osm",
+   "value": "one flat front on the chord of the OSM SW edge (29.1 m), 8 bays, pilaster pairs every 2 bays, recessed French windows with black iron balconies, cornice under the sign"
+  },
+  "identity": {
+   "source": "frames 15-20, 16-00, 24-00, 04-10 (sign); OSM node 11104659605; AREA_2026 §4 (trip.com/Hotels.com: 37–40 NTMK, 48 rooms, no lift)",
+   "tag": "frame + osm + text",
+   "value": "Sandals Flora Hotel; roof sign \"SANDALS FLORA\" + \"NAM A BANK\" in yellow LED letters (text only, no roundel logo)"
+  },
+  "rear": {
+   "source": "INFERRED; the taller white block seen behind the sign in 16-00/24-00 is more likely the north arm of OSM 1303227328 (bearing check), so the rear is kept at the front height",
+   "tag": "INFERRED",
+   "value": "rest of the wedge behind a 16 m front block: same 5 storeys, plain windows"
+  },
+  "side_faces": {
+   "source": "frame 16-00 shows 2 window columns on the NW side; SE side not seen",
+   "tag": "frame (NW) / INFERRED (SE)",
+   "value": "plain punched windows on the NW (NTMK lane) and SE sides"
+  },
+  "storeys": {
+   "source": "frames 15-20 (square-on, 4 balcony rows above the lit ground floor), 16-00 (same count), 24-00 (oblique, 4 rows under the sign); consistent with \"no lift\" (Hotels.com). The brief/NOTES #8 said 8 storeys and AREA_2026 6–7 (TikToks): NOT supported by these three frames",
+   "tag": "frame",
+   "value": "front block = ground floor (shopfronts) + 4 balcony floors = 5 storeys, then the roof sign frame"
+  }
+ },
+ "provenance_rule": "tag per entry: \"frame\" = read off the named QEwy90 video frame (references/30_video_qewy90/frames, Aug 2026; storey COUNTS and arrangement only, sizes from frames are approximate); \"osm\" = OSM geometry; \"text\" = written sources in references/27_market_ring/AREA_2026.md; \"INFERRED\" = not seen, chosen to be plausible and kept plain.",
+ "ramps": [],
+ "rotation_y": -1.081041,
+ "source": "OSM way 1445968077 (wedge east of the roundabout; OSM hotel node 11104659605 \"Sandals Flora\" on its west tip); storeys and facade from QEwy90 frames 15-20, 16-00, 24-00, 04-10",
+ "spec_version": 1,
+ "tris": {
+  "lod0": 20137,
+  "lod1": 3521
+ },
+ "v": "68f29796ae",
+ "veg_clear": null,
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    10.0,
+    105.0
+   ],
+   "fly": false,
+   "look": [
+    14.5,
+    10.0,
+    0.0
+   ],
+   "name": "from the big stair (video 15-20)"
+  }
+ ]
+}

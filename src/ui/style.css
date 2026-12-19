@@ -1,0 +1,23 @@
+html,body{margin:0;height:100%;overflow:hidden;background:#0b0f12;font-family:system-ui,"Segoe UI",sans-serif;color:#eee}
+#view{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#loading{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(#1b2a2a,#070a0c);z-index:10}
+#loading .t{font-size:64px;letter-spacing:.35em;font-weight:200}
+#loading .s{opacity:.6;margin:8px 0 26px;font-size:13px;letter-spacing:.08em}
+#loading .bar{width:320px;height:2px;background:#ffffff22}#loading .bar i{display:block;height:100%;width:0;background:#d8c9a0;transition:width .2s}
+#loadmsg{font-size:12px;opacity:.7;margin-bottom:8px}
+#hud{position:fixed;inset:0;pointer-events:none}
+#loc{position:absolute;left:18px;top:14px;font-size:15px;text-shadow:0 1px 3px #000;line-height:1.35}
+#loc small{opacity:.75;font-size:12px}
+#speed{position:absolute;right:250px;bottom:22px;font-size:28px;font-weight:300;text-shadow:0 1px 4px #000}
+#prompt{position:absolute;left:50%;bottom:90px;transform:translateX(-50%);background:#000a;padding:6px 14px;border-radius:4px;font-size:14px;display:none}
+#minimap{position:absolute;right:14px;bottom:14px;border-radius:50%;border:2px solid #ffffff55;background:#0008}
+#help{position:absolute;left:18px;bottom:12px;font-size:11px;opacity:.55;text-shadow:0 1px 2px #000}
+#fps{position:absolute;right:14px;top:10px;font:11px monospace;opacity:.7;text-align:right;white-space:pre}
+#menu{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:#0d1214ee;border:1px solid #ffffff22;padding:18px 22px;border-radius:6px;min-width:420px;max-height:80vh;overflow:auto;z-index:5}
+#menu h3{margin:0 0 10px;font-weight:400;letter-spacing:.1em}
+#menu button{display:block;width:100%;text-align:left;background:#ffffff0d;border:1px solid #ffffff14;color:#eee;padding:8px 10px;margin:4px 0;border-radius:4px;cursor:pointer;font-size:13px}
+#menu button:hover{background:#ffffff22}
+#menu .tag{float:right;font-size:11px;opacity:.6}
+#bigmap{position:fixed;inset:4vh 4vw;background:#0b0f12f0;border:1px solid #ffffff22;z-index:6}
+#bigmapc{width:100%;height:100%;cursor:crosshair}
+#bigmap .hint{position:absolute;left:12px;top:8px;font-size:12px;opacity:.7}
