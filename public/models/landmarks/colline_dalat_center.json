@@ -1,0 +1,909 @@
+{
+ "builder": "colline",
+ "bytes": 351096,
+ "checks": [
+  {
+   "cell": "0_-1",
+   "footprint": 525191979,
+   "offset_m": 0.006,
+   "ok": true,
+   "vertex_mean": [
+    112.83,
+    -182.5
+   ]
+  }
+ ],
+ "city_cells": [
+  "0_-1"
+ ],
+ "colliders": [
+  {
+   "cx": -22.43,
+   "cz": 3.55,
+   "hx": 19.03,
+   "hz": 0.35,
+   "name": "west0",
+   "rot": -0.0,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": -3.5,
+   "cz": 21.425,
+   "hx": 17.975,
+   "hz": 0.35,
+   "name": "west1",
+   "rot": -1.571,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": -22.695,
+   "cz": 39.345,
+   "hx": 19.295,
+   "hz": 0.35,
+   "name": "west2",
+   "rot": -3.139,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": -41.625,
+   "cz": 21.47,
+   "hx": 18.022,
+   "hz": 0.35,
+   "name": "west3",
+   "rot": 1.556,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 11.79,
+   "cz": 3.55,
+   "hx": 8.39,
+   "hz": 0.35,
+   "name": "east0",
+   "rot": -0.0,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 20.175,
+   "cz": 14.295,
+   "hx": 10.845,
+   "hz": 0.35,
+   "name": "east1",
+   "rot": -1.562,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 38.05,
+   "cz": 24.775,
+   "hx": 17.882,
+   "hz": 0.35,
+   "name": "east2",
+   "rot": 0.015,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 45.03,
+   "cz": 38.025,
+   "hx": 17.4,
+   "hz": 0.35,
+   "name": "east3",
+   "rot": -2.245,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 32.195,
+   "cz": 53.35,
+   "hx": 2.823,
+   "hz": 0.35,
+   "name": "east4",
+   "rot": -2.415,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 27.705,
+   "cz": 56.325,
+   "hx": 2.817,
+   "hz": 0.35,
+   "name": "east5",
+   "rot": -2.699,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 22.57,
+   "cz": 57.92,
+   "hx": 2.814,
+   "hz": 0.35,
+   "name": "east6",
+   "rot": -2.983,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 12.975,
+   "cz": 57.065,
+   "hx": 7.133,
+   "hz": 0.35,
+   "name": "east7",
+   "rot": 2.958,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 6.155,
+   "cz": 47.54,
+   "hx": 8.341,
+   "hz": 0.35,
+   "name": "east8",
+   "rot": 1.559,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 4.875,
+   "cz": 39.3,
+   "hx": 1.475,
+   "hz": 0.35,
+   "name": "east9",
+   "rot": -3.142,
+   "y0": -3.0,
+   "y1": 52.685
+  },
+  {
+   "cx": 3.5,
+   "cz": 21.425,
+   "hx": 17.975,
+   "hz": 0.35,
+   "name": "east10",
+   "rot": 1.571,
+   "y0": -3.0,
+   "y1": 52.685
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    146.3,
+    -139.9
+   ],
+   [
+    117.09,
+    -119.12
+   ],
+   [
+    80.74,
+    -168.66
+   ],
+   [
+    97.96,
+    -181.53
+   ],
+   [
+    76.5,
+    -209.88
+   ],
+   [
+    111.07,
+    -208.46
+   ],
+   [
+    116.39,
+    -207.32
+   ],
+   [
+    121.18,
+    -204.74
+   ],
+   [
+    125.04,
+    -200.93
+   ],
+   [
+    131.15,
+    -188.25
+   ],
+   [
+    117.75,
+    -178.66
+   ]
+  ],
+  [
+   [
+    63.34,
+    -214.17
+   ],
+   [
+    72.15,
+    -217.17
+   ],
+   [
+    74.39,
+    -210.59
+   ],
+   [
+    65.58,
+    -207.59
+   ]
+  ],
+  [
+   [
+    73.52,
+    -217.38
+   ],
+   [
+    83.6,
+    -218.29
+   ],
+   [
+    84.27,
+    -210.87
+   ],
+   [
+    74.19,
+    -209.96
+   ]
+  ],
+  [
+   [
+    85.31,
+    -218.49
+   ],
+   [
+    89.68,
+    -218.05
+   ],
+   [
+    88.82,
+    -209.64
+   ],
+   [
+    84.45,
+    -210.09
+   ]
+  ],
+  [
+   [
+    89.68,
+    -218.05
+   ],
+   [
+    95.08,
+    -217.49
+   ],
+   [
+    94.28,
+    -209.58
+   ],
+   [
+    88.87,
+    -210.14
+   ]
+  ],
+  [
+   [
+    95.08,
+    -217.49
+   ],
+   [
+    100.1,
+    -216.98
+   ],
+   [
+    99.34,
+    -209.57
+   ],
+   [
+    94.33,
+    -210.08
+   ]
+  ],
+  [
+   [
+    100.11,
+    -216.98
+   ],
+   [
+    108.86,
+    -216.1
+   ],
+   [
+    108.17,
+    -209.19
+   ],
+   [
+    99.41,
+    -210.07
+   ]
+  ],
+  [
+   [
+    108.85,
+    -216.1
+   ],
+   [
+    112.9,
+    -215.68
+   ],
+   [
+    112.2,
+    -208.77
+   ],
+   [
+    108.15,
+    -209.18
+   ]
+  ],
+  [
+   [
+    113.71,
+    -215.39
+   ],
+   [
+    118.92,
+    -213.92
+   ],
+   [
+    117.18,
+    -207.71
+   ],
+   [
+    111.97,
+    -209.18
+   ]
+  ]
+ ],
+ "dims_basis": {
+  "corridor": "osm (stair line 525191978) + inferred width/ceilings",
+  "dims.apron": "osm (outline edge E..J + Phan Bội Châu way 620575669 kerb line ~4 m off the centreline, inferred width)",
+  "dims.apron_strip": "osm (inner = outline E..I; outer = back of the Phan Bội Châu sidewalk: roads.json ribbon w 7.5 m + 1.6 m sidewalk); y from roads.json",
+  "dims.base_y/tiers/entrance_x/hotel_sign/roof_sign": "inferred",
+  "dims.slat_h/podium_glass_y": "inferred",
+  "dims.tower_n.base": "osm (north lobe of the outline)",
+  "dims.tower_n.inset/from/fin_step/fin_depth/crown/green": "inferred",
+  "dims.tower_s.plan/from/to": "inferred",
+  "levels.L0": "dem/roads",
+  "levels.market_ftf/n_market/lobby_h/typ_ftf/n_levels": "inferred (L3 = PBC checked against dem/roads)",
+  "plan.corners": "osm (way 525191979, checked within 0.3 m)",
+  "position/rotation_y": "osm (way 525191978 stair foot, edge B-C)"
+ },
+ "exclude": [
+  {
+   "cell": "0_-1",
+   "id": 525191979,
+   "name": "OSM 525191979 Chợ Đà Lạt mới / Dalat Center + Hôtel Colline (replaced by the hero model)",
+   "x": 117.72,
+   "z": -146.08
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 68.87,
+   "z": -212.38
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 78.89,
+   "z": -214.12
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 87.06,
+   "z": -214.07
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 91.98,
+   "z": -213.81
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 97.21,
+   "z": -213.53
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 104.14,
+   "z": -213.08
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 110.53,
+   "z": -212.43
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model",
+   "x": 115.44,
+   "z": -211.55
+  }
+ ],
+ "exclude_ids": [
+  525191979
+ ],
+ "exclude_points": [
+  {
+   "x": 68.87,
+   "z": -212.38
+  },
+  {
+   "x": 78.89,
+   "z": -214.12
+  },
+  {
+   "x": 87.06,
+   "z": -214.07
+  },
+  {
+   "x": 91.98,
+   "z": -213.81
+  },
+  {
+   "x": 97.21,
+   "z": -213.53
+  },
+  {
+   "x": 104.14,
+   "z": -213.08
+  },
+  {
+   "x": 110.53,
+   "z": -212.43
+  },
+  {
+   "x": 115.44,
+   "z": -211.55
+  }
+ ],
+ "footprint_world": [
+  [
+   146.3,
+   -139.9
+  ],
+  [
+   117.09,
+   -119.12
+  ],
+  [
+   80.74,
+   -168.66
+  ],
+  [
+   97.96,
+   -181.53
+  ],
+  [
+   76.5,
+   -209.88
+  ],
+  [
+   111.07,
+   -208.46
+  ],
+  [
+   116.39,
+   -207.32
+  ],
+  [
+   121.18,
+   -204.74
+  ],
+  [
+   125.04,
+   -200.93
+  ],
+  [
+   131.15,
+   -188.25
+  ],
+  [
+   117.75,
+   -178.66
+  ]
+ ],
+ "glb": "colline_dalat_center.glb",
+ "ground": {
+  "floor_y": 1489.7,
+  "footway_osm_local": [
+   [
+    -1.01,
+    41.04
+   ],
+   [
+    -1.66,
+    67.8
+   ]
+  ],
+  "levels": [
+   0.15,
+   3.917,
+   7.684,
+   11.451,
+   15.218,
+   18.985,
+   23.485,
+   26.885,
+   30.285,
+   33.685,
+   37.085,
+   40.485,
+   43.885,
+   47.285,
+   50.685
+  ],
+  "method": "y = 0 at the NTMK street surface at the stair foot (OSM 525191978 first node; DEM 1489.58 + road ribbon 0.1)",
+  "ntmk_at_foot": 0.076,
+  "pbc_at_footway_end": 11.52,
+  "stair_osm_local": [
+   [
+    0.0,
+    -0.0
+   ],
+   [
+    -1.01,
+    41.04
+   ]
+  ]
+ },
+ "id": "colline_dalat_center",
+ "keepout_world": [
+  [
+   [
+    117.09,
+    -119.12
+   ],
+   [
+    94.7,
+    -149.65
+   ],
+   [
+    123.52,
+    -170.8
+   ],
+   [
+    146.3,
+    -139.9
+   ]
+  ],
+  [
+   [
+    90.55,
+    -155.29
+   ],
+   [
+    80.75,
+    -168.66
+   ],
+   [
+    97.96,
+    -181.53
+   ],
+   [
+    76.5,
+    -209.88
+   ],
+   [
+    111.07,
+    -208.46
+   ],
+   [
+    116.39,
+    -207.32
+   ],
+   [
+    121.18,
+    -204.74
+   ],
+   [
+    125.04,
+    -200.93
+   ],
+   [
+    131.15,
+    -188.25
+   ],
+   [
+    117.75,
+    -178.66
+   ],
+   [
+    119.38,
+    -176.44
+   ]
+  ],
+  [
+   [
+    76.5,
+    -209.88
+   ],
+   [
+    111.07,
+    -208.46
+   ],
+   [
+    116.39,
+    -207.32
+   ],
+   [
+    121.18,
+    -204.74
+   ],
+   [
+    125.04,
+    -200.93
+   ],
+   [
+    131.15,
+    -188.25
+   ],
+   [
+    138.26,
+    -193.47
+   ],
+   [
+    131.52,
+    -207.06
+   ],
+   [
+    123.88,
+    -215.1
+   ],
+   [
+    112.75,
+    -218.09
+   ],
+   [
+    85.35,
+    -221.3
+   ],
+   [
+    71.99,
+    -219.56
+   ],
+   [
+    70.23,
+    -214.18
+   ]
+  ]
+ ],
+ "lod1_distance": 260,
+ "lod2_distance": 650,
+ "name": "Dalat Center / Hôtel Colline (Chợ Đà Lạt mới)",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "0_-1",
+   "centre": [
+    112.83,
+    -182.5
+   ],
+   "id": 525191979,
+   "src": "osm"
+  }
+ ],
+ "position": {
+  "x": 89.763,
+  "y": 1489.7,
+  "z": -150.37
+ },
+ "provenance": {
+  "finish": {
+   "confidence": "medium (hue), low (exact shade)",
+   "source": "ref-20 frames hotel_colline_terraces_louvres_cyan_taxi, dalat_center_tower_louvre_green_facade, dalat_center_colline_entrance_pergola (colour only)",
+   "tag": "inferred",
+   "value": "louvres, fins and mullions on the plain timber-tone material, podium/tower shell and floor bands on concrete in bronze-brown (#6e5240 / #9c7656), dark frames painted; replaces the first build's metal louvres that rendered near-black; podium louvre slats 0.13 m at 0.3 m pitch over a lighter bronze shell (#8a6a50), glazing strip 1.3-2.75 m per market floor (louvres dominate, as in the frames)"
+  },
+  "footprint": {
+   "confidence": "high",
+   "source": "osm:way/525191979 (public/assets/geo/bld/c_0_-1.json; corners checked at build within 0.3 m)",
+   "tag": "osm",
+   "value": "OSM outline, 11 vertices A..K: south lobe 48 x 36 m along NTMK, north lobe with a rounded corner on Phan Bội Châu; building area ~4,700 m2 (listing: 4,759 m2)"
+  },
+  "frame": {
+   "confidence": "high",
+   "source": "osm:way/525191978, osm:way/525191979 (public/assets/geo/bld/c_0_-1.json; corners checked at build within 0.3 m)",
+   "tag": "osm",
+   "value": "pivot = foot of the covered steps OSM 525191978 on Nguyễn Thị Minh Khai; local +x along the NTMK face (footprint edge B-C), +z up the stair towards Phan Bội Châu"
+  },
+  "hotel_sign": {
+   "confidence": "medium (position), low (size)",
+   "source": "frame hotel_colline_terraces_louvres_cyan_taxi",
+   "tag": "inferred",
+   "value": "\"HÔTEL COLLINE\" letters on the lobby louvre band round the PBC corner"
+  },
+  "identity": {
+   "confidence": "high",
+   "source": "OSM POIs 13799888704 Colline Dalat / 13799893301 Dalat Center Residence; epicureasia.com, mia.vn (150 rooms, address); ref-20 §1f",
+   "tag": "text x2+ (names; OSM POIs + listings)",
+   "value": "\"Hôtel Colline\" (150 rooms, 10 Phan Bội Châu) + \"Chợ mới Dalat Center\" market floors; names shown as plain lit letters (real building identity, no logo)"
+  },
+  "levels": {
+   "confidence": "medium (level count: one listing source + vlog), floor heights inferred",
+   "source": "DEM + roads.json surfaces (NTMK 1489.7, PBC 1501.1 / ~1508 at the hotel corner); listing figures \"14 tầng ... 3 khối\", \"4 tầng hầm và 10 tầng nổi\", site 5,032 m2, building area 4,759 m2, GFA 43,140 m2 (batdongsan.com.vn Đà Lạt Center project pages, via search snippets; page itself refused automated fetch); ref-19 vlog \"8-9 storey\" dark hotel blocks",
+   "tag": "dem (L0 = NTMK, L3 = Phan Bội Châu at the footway end, checked at build within 0.35 m); inferred (level count and floor heights: listing figures conflict: \"14 tầng, 3 khối\" / \"4 tầng hầm và 10 tầng nổi\" (batdongsan.com.vn Đà Lạt Center pages, one site) vs \"1 tầng hầm, chợ đêm, 3 tầng chợ mới + 7 tầng khách sạn\" (another listing) vs \"10 floors, rooms on floors 4-10\" (trip.com / hotels.com Colline Dalat))",
+   "value": "L0 0.15 (NTMK) .. 5 market/parking levels at 3.77 m .. L3 = 11.45 = Phan Bội Châu at the footway end .. L5 18.98 = hotel lobby at the PBC corner, 4.5 m lobby, 3.4 m typical floors; 14 levels in all, roof +50.7 m above NTMK (1540.4 m)"
+  },
+  "ntmk_ground_floor": {
+   "confidence": "low",
+   "source": "inferred (market use: listing \"chợ truyền thống 3 tầng\")",
+   "tag": "inferred",
+   "value": "market shopfronts with lit interiors and a concrete canopy along NTMK"
+  },
+  "pbc_frontage": {
+   "confidence": "medium-high",
+   "source": "osm:way/525191979 + osm:way/620575669 (strip 10-15 m wide, no OSM/MS footprint in it); ref-20 frame hotel_colline_terraces_louvres_cyan_taxi (hotel front on the street, taxi at the kerb); 10 Phan Bội Châu address (OSM POI 13799888704, mia.vn)",
+   "tag": "osm (strip); inferred (kerb offset)",
+   "value": "the hotel corner (outline E..J) fronts Phan Bội Châu directly: the strip between the outline and the PBC kerb is a keep-out, so the 7 inferred infill tube-house lots generated there (4000000522..528) are excluded from the city build; a paved forecourt slab at sidewalk height fills the strip (the DEM dips ~4 m there), walkable, inferred finish"
+  },
+  "plaza_face": {
+   "confidence": "medium",
+   "source": "frame dalat_center_colline_entrance_pergola (proportions)",
+   "tag": "inferred",
+   "value": "K-A face to the Phan Bội Châu plaza: shop glazing at L3, two-storey curtain wall, dark fascia over the entrance"
+  },
+  "podium": {
+   "confidence": "medium (form), low (dimensions)",
+   "source": "ref-20 §1f + frames hotel_colline_terraces_louvres_cyan_taxi, dalat_center_colline_entrance_pergola (form/colour); step depths and heights inferred",
+   "tag": "inferred",
+   "value": "stepped terraces towards NTMK (4 m steps at L3/L4/L5/L6) clad in bronze-brown horizontal louvres with glazing strips, planters and hanging greenery on every step"
+  },
+  "tower_n": {
+   "confidence": "medium (form), low (dimensions)",
+   "source": "coordinator brief + ref-20 §1f/§1e (\"COLLINE\" on top), ref-19 vlog 01:11/02:21 (dark grid blocks, rooftop gardens, gold rooftop names); fin pitch, letter size and height inferred",
+   "tag": "inferred",
+   "value": "Colline tower on the north lobe: dark glass behind a grid of bronze vertical fins (1.4 m pitch, 0.65 m deep) with climbing plants, 8 floors over the podium to +50.7 m, roof garden, steel roof frame with warm-lit COLLINE letters facing the market"
+  },
+  "tower_s": {
+   "confidence": "low",
+   "source": "frame dalat_center_colline_entrance_pergola (left block with horizontal louvres), listing \"3 khối\"; height inferred",
+   "tag": "inferred",
+   "value": "second block on the south lobe (Dalat Center Residence side): horizontal bronze louvres + glass, 7 floors to +47.3 m, roof planting"
+  }
+ },
+ "provenance_rule": "tag per entry: \"text x2+\" = at least two text sources state it; \"osm\" / \"dem\" = measured from OSM geometry / the terrain + road surfaces; \"inferred\" = everything else, including any size or form read off a social-media frame (frames give form and colour only). See dims_basis for every dims key.",
+ "ramps": [
+  {
+   "cx": 60.668,
+   "cz": 24.457,
+   "hx": 6.284,
+   "hz": 2.883,
+   "name": "apron0",
+   "rot": -0.376,
+   "y_minus_z": 17.7,
+   "y_plus_z": 18.615
+  },
+  {
+   "cx": 55.31,
+   "cz": 32.752,
+   "hx": 4.988,
+   "hz": 7.66,
+   "name": "apron1",
+   "rot": -0.642,
+   "y_minus_z": 18.615,
+   "y_plus_z": 19.39
+  },
+  {
+   "cx": 44.183,
+   "cz": 46.555,
+   "hx": 4.988,
+   "hz": 10.678,
+   "name": "apron2",
+   "rot": -0.704,
+   "y_minus_z": 19.39,
+   "y_plus_z": 19.057
+  },
+  {
+   "cx": 31.59,
+   "cz": 58.0,
+   "hx": 4.361,
+   "hz": 7.157,
+   "name": "apron3",
+   "rot": -1.029,
+   "y_minus_z": 19.057,
+   "y_plus_z": 16.82
+  },
+  {
+   "cx": 22.513,
+   "cz": 61.777,
+   "hx": 4.072,
+   "hz": 3.512,
+   "name": "apron4",
+   "rot": -1.495,
+   "y_minus_z": 16.82,
+   "y_plus_z": 15.077
+  }
+ ],
+ "rotation_y": 2.203816,
+ "source": "OSM way 525191979 footprint; levels from DEM/road surfaces + listing figures; facade language from ref-20 frames (proportions/colours only); tower heights inferred",
+ "spec_version": 2,
+ "tris": {
+  "lod0": 18798,
+  "lod1": 8530,
+  "lod2": 1009
+ },
+ "v": "e0a8af2b4e",
+ "veg_clear": [
+  {
+   "lx": -10,
+   "lz": 25,
+   "r": 36
+  },
+  {
+   "lx": 30,
+   "lz": 38,
+   "r": 26
+  }
+ ],
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    -14.0,
+    -16.0
+   ],
+   "fly": false,
+   "look": [
+    0,
+    22,
+    20
+   ],
+   "name": "street (NTMK, stair portal + stepped terraces)"
+  },
+  {
+   "at": [
+    -45.0,
+    -95.0
+   ],
+   "fly": true,
+   "look": [
+    5,
+    25,
+    30
+   ],
+   "name": "aerial (from the market side)",
+   "y": 65
+  },
+  {
+   "at": [
+    45.5,
+    65.5
+   ],
+   "fly": false,
+   "look": [
+    24,
+    20,
+    48
+   ],
+   "name": "street (Phan Bội Châu, across from the hotel corner)"
+  }
+ ]
+}

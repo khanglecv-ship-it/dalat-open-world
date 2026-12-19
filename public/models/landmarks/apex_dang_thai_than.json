@@ -1,0 +1,824 @@
+{
+ "builder": "apex_factory",
+ "bytes": 163200,
+ "checks": [],
+ "city_cells": [
+  "5_5"
+ ],
+ "colliders": [
+  {
+   "cx": 19.65,
+   "cz": 23.31,
+   "hx": 7.02,
+   "hz": 0.3,
+   "name": "blockA_0",
+   "rot": 1.574,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 19.065,
+   "cz": 16.385,
+   "hx": 0.665,
+   "hz": 0.3,
+   "name": "blockA_1",
+   "rot": 3.133,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 18.49,
+   "cz": 11.58,
+   "hx": 4.9,
+   "hz": 0.3,
+   "name": "blockA_2",
+   "rot": 1.573,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 16.775,
+   "cz": 6.78,
+   "hx": 1.805,
+   "hz": 0.3,
+   "name": "blockA_3",
+   "rot": -3.142,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 15.06,
+   "cz": 3.39,
+   "hx": 3.49,
+   "hz": 0.3,
+   "name": "blockA_4",
+   "rot": 1.574,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 7.525,
+   "cz": 0.0,
+   "hx": 7.625,
+   "hz": 0.3,
+   "name": "blockA_5",
+   "rot": -3.142,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 0.01,
+   "cz": 5.0,
+   "hx": 5.1,
+   "hz": 0.3,
+   "name": "blockA_6",
+   "rot": -1.569,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": -0.265,
+   "cz": 10.005,
+   "hx": 0.385,
+   "hz": 0.3,
+   "name": "blockA_7",
+   "rot": -3.124,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": -0.535,
+   "cz": 14.885,
+   "hx": 4.975,
+   "hz": 0.3,
+   "name": "blockA_8",
+   "rot": -1.568,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 0.045,
+   "cz": 19.76,
+   "hx": 0.665,
+   "hz": 0.3,
+   "name": "blockA_9",
+   "rot": -0.0,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 0.62,
+   "cz": 23.295,
+   "hx": 3.635,
+   "hz": 0.3,
+   "name": "blockA_10",
+   "rot": -1.568,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 4.685,
+   "cz": 26.83,
+   "hx": 4.155,
+   "hz": 0.3,
+   "name": "blockA_11",
+   "rot": -0.0,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 8.75,
+   "cz": 28.525,
+   "hx": 1.795,
+   "hz": 0.3,
+   "name": "blockA_12",
+   "rot": -1.565,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 14.215,
+   "cz": 30.225,
+   "hx": 5.555,
+   "hz": 0.3,
+   "name": "blockA_13",
+   "rot": -0.001,
+   "y0": -1.77,
+   "y1": 7.6
+  },
+  {
+   "cx": 29.0,
+   "cz": 6.0,
+   "hx": 6.5,
+   "hz": 14.5,
+   "name": "blockB",
+   "rot": 0.0,
+   "y0": -0.43,
+   "y1": 13.9
+  },
+  {
+   "cx": 40.3,
+   "cz": 27.6,
+   "hx": 7.3,
+   "hz": 4.6,
+   "name": "hall",
+   "rot": 0.0,
+   "y0": 2.48,
+   "y1": 11.2
+  },
+  {
+   "cx": 1.2,
+   "cz": -6.208,
+   "hx": 0.25,
+   "hz": 0.25,
+   "name": "pillar1.2",
+   "rot": 0.0,
+   "y0": -3.093,
+   "y1": 0.107
+  },
+  {
+   "cx": 11.4,
+   "cz": -7.126,
+   "hx": 0.25,
+   "hz": 0.25,
+   "name": "pillar11.4",
+   "rot": 0.0,
+   "y0": -1.886,
+   "y1": 1.314
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    1327.52,
+    1441.27
+   ],
+   [
+    1324.36,
+    1427.8
+   ],
+   [
+    1323.25,
+    1428.05
+   ],
+   [
+    1321.06,
+    1418.7
+   ],
+   [
+    1317.74,
+    1419.47
+   ],
+   [
+    1316.19,
+    1412.87
+   ],
+   [
+    1301.53,
+    1416.27
+   ],
+   [
+    1303.81,
+    1426.01
+   ],
+   [
+    1303.26,
+    1426.14
+   ],
+   [
+    1305.49,
+    1435.64
+   ],
+   [
+    1306.59,
+    1435.38
+   ],
+   [
+    1308.21,
+    1442.26
+   ],
+   [
+    1316.11,
+    1440.43
+   ],
+   [
+    1316.89,
+    1443.73
+   ]
+  ],
+  [
+   [
+    1340.89,
+    1440.18
+   ],
+   [
+    1354.92,
+    1438.21
+   ],
+   [
+    1353.5,
+    1428.25
+   ],
+   [
+    1346.92,
+    1429.18
+   ],
+   [
+    1346.1,
+    1423.49
+   ],
+   [
+    1340.09,
+    1424.34
+   ],
+   [
+    1337.82,
+    1408.41
+   ],
+   [
+    1334.1,
+    1408.93
+   ],
+   [
+    1332.85,
+    1400.12
+   ],
+   [
+    1322.54,
+    1401.57
+   ],
+   [
+    1326.74,
+    1430.98
+   ],
+   [
+    1339.33,
+    1429.21
+   ]
+  ],
+  [
+   [
+    1327.52,
+    1441.27
+   ],
+   [
+    1324.36,
+    1427.8
+   ],
+   [
+    1323.25,
+    1428.05
+   ],
+   [
+    1321.06,
+    1418.7
+   ],
+   [
+    1317.74,
+    1419.47
+   ],
+   [
+    1316.19,
+    1412.87
+   ],
+   [
+    1301.53,
+    1416.27
+   ],
+   [
+    1303.81,
+    1426.01
+   ],
+   [
+    1303.26,
+    1426.14
+   ],
+   [
+    1305.49,
+    1435.64
+   ],
+   [
+    1306.59,
+    1435.38
+   ],
+   [
+    1308.21,
+    1442.26
+   ],
+   [
+    1316.11,
+    1440.43
+   ],
+   [
+    1316.89,
+    1443.73
+   ]
+  ],
+  [
+   [
+    1340.89,
+    1440.18
+   ],
+   [
+    1354.92,
+    1438.21
+   ],
+   [
+    1353.5,
+    1428.25
+   ],
+   [
+    1346.92,
+    1429.18
+   ],
+   [
+    1346.1,
+    1423.49
+   ],
+   [
+    1340.09,
+    1424.34
+   ],
+   [
+    1337.82,
+    1408.41
+   ],
+   [
+    1334.1,
+    1408.93
+   ],
+   [
+    1332.85,
+    1400.12
+   ],
+   [
+    1322.54,
+    1401.57
+   ],
+   [
+    1326.74,
+    1430.98
+   ],
+   [
+    1339.33,
+    1429.21
+   ]
+  ]
+ ],
+ "dims_basis": {
+  "dims.*.floor/ftf/storeys/pitch/eave": "inferred (storey counts from the photo + MS height classes)",
+  "dims.A.plan": "ms-ml (523 m2 outline in the local frame)",
+  "dims.B.x0..z1 / dims.hall.x0..z1": "ms-ml (566 m2 outline, simplified to its north arm and south-east wing)",
+  "dims.canopy": "inferred (gap between the two outlines)",
+  "dims.forecourt": "ms-ml (outline street edge) + roads.json (OSM 473762518, 6 m ribbon + 1.6 m roads.js sidewalk) for the street edge",
+  "dims.gate / dims.A.sign / dims.A.bay / windows": "inferred",
+  "palette": "inferred (photo colours: white render, dark-green trim, light-grey hall roof)",
+  "position/rotation_y": "ms-ml (pivot = NW vertex of the 523 m2 outline; x along its street edge, which is parallel to OSM 473762518 within 1 deg)"
+ },
+ "exclude": [
+  {
+   "cell": "5_5",
+   "id": null,
+   "name": "Microsoft ML footprint 523 m2 (block A of the Đà Lạt Apex model)",
+   "x": 1311.58,
+   "z": 1424.2
+  },
+  {
+   "cell": "5_5",
+   "id": null,
+   "name": "Microsoft ML footprint 566 m2 (block B + hall of the Đà Lạt Apex model)",
+   "x": 1330.91,
+   "z": 1414.53
+  },
+  {
+   "auto": "bld",
+   "cell": "5_5",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the Công ty TNHH Đà Lạt Apex (21 Đặng Thái Thân) model)",
+   "x": 1313.71,
+   "z": 1429.57
+  },
+  {
+   "auto": "bld",
+   "cell": "5_5",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the Công ty TNHH Đà Lạt Apex (21 Đặng Thái Thân) model)",
+   "x": 1339.65,
+   "z": 1421.91
+  }
+ ],
+ "exclude_ids": [],
+ "exclude_points": [
+  {
+   "x": 1311.58,
+   "z": 1424.2
+  },
+  {
+   "x": 1330.91,
+   "z": 1414.53
+  },
+  {
+   "x": 1313.71,
+   "z": 1429.57
+  },
+  {
+   "x": 1339.65,
+   "z": 1421.91
+  }
+ ],
+ "footprint_world": [
+  [
+   1299.0,
+   1408.03
+  ],
+  [
+   1334.38,
+   1398.59
+  ],
+  [
+   1341.8,
+   1430.54
+  ],
+  [
+   1353.49,
+   1427.83
+  ],
+  [
+   1355.88,
+   1438.15
+  ],
+  [
+   1307.82,
+   1446.02
+  ]
+ ],
+ "glb": "apex_dang_thai_than.glb",
+ "ground": {
+  "base_A": -1.77,
+  "base_B": -0.43,
+  "base_hall": 2.48,
+  "floor_y": 1498.4,
+  "method": "y = 0 = ground floor of the 2-storey block (block A); fixed at 1498.40 m = mid-way between the DEM at its street corners (1497.23 NW .. 1499.62 NE); the other blocks step up the slope (dims.*.floor)",
+  "street_at_front": [
+   null,
+   null,
+   null
+  ],
+  "terrain_A": [
+   1.87,
+   2.72,
+   2.56,
+   2.48,
+   1.95,
+   1.22,
+   -1.17,
+   -0.3,
+   -0.38,
+   -0.11,
+   0.03,
+   -0.15,
+   0.87,
+   0.57
+  ],
+  "terrain_B": [
+   0.17,
+   1.39,
+   4.18,
+   2.95
+  ],
+  "terrain_hall": [
+   3.87,
+   4.71,
+   4.14,
+   3.08
+  ]
+ },
+ "id": "apex_dang_thai_than",
+ "keepout_world": [
+  [
+   [
+    1327.52,
+    1441.27
+   ],
+   [
+    1324.36,
+    1427.8
+   ],
+   [
+    1323.25,
+    1428.04
+   ],
+   [
+    1321.06,
+    1418.7
+   ],
+   [
+    1317.74,
+    1419.47
+   ],
+   [
+    1316.19,
+    1412.87
+   ],
+   [
+    1301.53,
+    1416.27
+   ],
+   [
+    1303.81,
+    1426.01
+   ],
+   [
+    1303.26,
+    1426.15
+   ],
+   [
+    1305.49,
+    1435.64
+   ],
+   [
+    1306.59,
+    1435.38
+   ],
+   [
+    1308.21,
+    1442.26
+   ],
+   [
+    1316.11,
+    1440.43
+   ],
+   [
+    1316.89,
+    1443.73
+   ]
+  ],
+  [
+   [
+    1321.53,
+    1402.9
+   ],
+   [
+    1334.19,
+    1399.97
+   ],
+   [
+    1340.74,
+    1428.22
+   ],
+   [
+    1328.08,
+    1431.15
+   ]
+  ],
+  [
+   [
+    1338.87,
+    1431.22
+   ],
+   [
+    1353.1,
+    1427.92
+   ],
+   [
+    1355.18,
+    1436.88
+   ],
+   [
+    1340.95,
+    1440.18
+   ]
+  ],
+  [
+   [
+    1320.99,
+    1412.78
+   ],
+   [
+    1323.67,
+    1412.16
+   ],
+   [
+    1327.06,
+    1426.77
+   ],
+   [
+    1324.39,
+    1427.39
+   ]
+  ]
+ ],
+ "lod1_distance": 170,
+ "name": "Công ty TNHH Đà Lạt Apex (21 Đặng Thái Thân)",
+ "night_distance": 300,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "5_5",
+   "centre": [
+    1339.65,
+    1421.91
+   ],
+   "id": null,
+   "src": "ms"
+  },
+  {
+   "cell": "5_5",
+   "centre": [
+    1313.71,
+    1429.57
+   ],
+   "id": null,
+   "src": "ms"
+  }
+ ],
+ "position": {
+  "x": 1301.53,
+  "y": 1498.4,
+  "z": 1416.27
+ },
+ "provenance": {
+  "address": {
+   "confidence": "high (address), see location for the lot",
+   "source": "https://www.uniformsvietnam.com/contact ('21 Dang Thai Than, Dalat City'); yellowpages.vn listing above; an older Trang Vàng entry gives 60B Hùng Vương (not used: listing marked as not updated)",
+   "tag": "text x2+",
+   "value": "Số 21 Đặng Thái Thân, Phường Xuân Hương (former Phường 3), Đà Lạt, Lâm Đồng"
+  },
+  "arrangement": {
+   "confidence": "low",
+   "source": "inferred",
+   "tag": "inferred",
+   "value": "2-storey block on the 523 m2 outline (west), 3-storey gable block on the north arm of the 566 m2 outline with its balcony gable facing the street (east), hall on the south-east wing; the photo's viewpoint is unknown, so this assignment (and which gable faces the street) is a guess guided only by the ML height classes"
+  },
+  "factory_size": {
+   "confidence": "medium (figures), unknown (what they measure)",
+   "source": "https://www.uniformsvietnam.com/",
+   "tag": "text x1",
+   "value": "company figures: factory 4,925 m2, ~150 Shima Seiki knitting machines (site area vs floor area not stated); the model's three blocks cover ~1,300 m2 of footprint"
+  },
+  "footprints": {
+   "confidence": "medium (outline), low (ML)",
+   "source": "public/assets/geo/bld/c_5_5.json (s = 'ms')",
+   "tag": "ms-ml",
+   "value": "block A = Microsoft ML outline 523 m2 (MS height class 2 storeys); block B + rear hall = Microsoft ML outline 566 m2 (MS height class 3 storeys); no OSM building exists there"
+  },
+  "forecourt_gate": {
+   "confidence": "low",
+   "source": "inferred (the photo shows a paved yard with a parked car; gate not visible)",
+   "tag": "inferred",
+   "value": "paved yard between block A and the street with two gate pillars, a sliding gate, the blue house-number plate '21' and a small name plate"
+  },
+  "identity": {
+   "confidence": "high",
+   "source": "https://www.uniformsvietnam.com/ (company site, 'Apex Dalat Ltd.'); https://yellowpages.vn/lgs/661650/det-len-da-lat-apex-cong-ty-trach-nhiem-huu-han-da-lat-apex.html (Trang Vàng, company-confirmed listing, MST 5800001065)",
+   "tag": "text x2+",
+   "value": "CÔNG TY TNHH ĐÀ LẠT APEX / Apex Dalat Ltd., knitwear (uniform sweaters) maker, founded 1994; shown as plain sign text only (no logo)"
+  },
+  "levels": {
+   "confidence": "low",
+   "source": "DEM (public/assets/geo/ground.bin) for the slope; heights inferred",
+   "tag": "dem + inferred",
+   "value": "block A floor 1498.40 m, 3.5 m storeys; block B floor +1.0 m, 3.3 m storeys, 27 deg gable; hall floor +3.5 m, 6.2 m eaves, 12 deg roof (steps up the DEM slope, ~6 m across the lot)"
+  },
+  "location": {
+   "confidence": "medium (block), low (exact outline: Microsoft ML footprints, which buildings belong to the company is inferred)",
+   "source": "osm POIs in data/raw/osm_pois.json; roads.json; public/assets/geo/bld/c_5_5.json",
+   "tag": "osm + inferred",
+   "value": "lot on the south side of Đặng Thái Thân = OSM way 473762518 (unnamed in OSM; only its alley 'Hẻm 1 Đặng Thái Thân', way 473762517, carries the name) between the OSM address POIs 19 (node 11920969536), 21a/2 (node 10925751839) and 23 (nodes 5269212221, 5309536621); the two largest outlines in that block were taken as the factory; Google Maps was used only to confirm which street is Đặng Thái Thân and that the company label sits in this block (no coordinates, imagery or geometry taken from it)"
+  },
+  "massing": {
+   "confidence": "medium (form), low (sizes)",
+   "source": "https://www.uniformsvietnam.com/assets/images/factory/b1.jpg (company photo; form and colour only, not traced, not a texture)",
+   "tag": "inferred (photo)",
+   "value": "two white rendered blocks with a paved yard: a long 2-storey block with a shallow roof and dark-green eave band, a 2-storey green-glazed bay and dark window frames; a 3-storey block with a dark-green-edged gable end, stacked centre balconies with pierced balustrades and a central entrance; a one-storey covered loading bay between them and a large light-grey metal-roofed hall behind"
+  },
+  "sign": {
+   "confidence": "low",
+   "source": "inferred",
+   "tag": "inferred",
+   "value": "'CÔNG TY TNHH ĐÀ LẠT APEX' in dark-green letters on a white panel on block A's street wall; position and size inferred; no logo (the photo's round emblem is left out)"
+  }
+ },
+ "provenance_rule": "tag per entry: \"text x2+\" = at least two text sources; \"osm\" / \"dem\" / \"ms-ml\" = measured from OSM / the terrain / Microsoft ML footprints in the repo; \"inferred\" = everything else, including any form or colour read off the single company photo (form and colour only, never traced or used as a texture).",
+ "ramps": [],
+ "rotation_y": 0.228,
+ "source": "Address 21 Đặng Thái Thân (company website uniformsvietnam.com + Trang Vàng listing, tax code 5800001065); lot chosen by house-number order of OSM address POIs (19, 21a/2, 23 Đặng Thái Thân) on the unnamed OSM street way 473762518; footprints = 2 Microsoft ML outlines (no OSM building there); massing/colours from ONE public company photo (factory/b1.jpg, form + colour only). Arrangement of the blocks on the lot, storey heights, roof forms and every size not on a footprint are INFERRED.",
+ "spec_version": 1,
+ "tris": {
+  "lod0": 10198,
+  "lod1": 3124
+ },
+ "v": "56abf0be33",
+ "veg_clear": [
+  {
+   "lx": 10,
+   "lz": 12,
+   "r": 19
+  },
+  {
+   "lx": 30,
+   "lz": 8,
+   "r": 17
+  },
+  {
+   "lx": 41,
+   "lz": 25,
+   "r": 12
+  }
+ ],
+ "verified": false,
+ "views": [
+  {
+   "at": [
+    7.0,
+    -15.4
+   ],
+   "fly": false,
+   "look": [
+    9.0,
+    4.5,
+    0.0
+   ],
+   "name": "street (Đặng Thái Thân, across from the gate)"
+  },
+  {
+   "at": [
+    -13.0,
+    -10.2
+   ],
+   "fly": false,
+   "look": [
+    14.0,
+    4.0,
+    -3.0
+   ],
+   "name": "street (Đặng Thái Thân, from the west, looking east along the frontage)"
+  },
+  {
+   "at": [
+    52.0,
+    -14.6
+   ],
+   "fly": false,
+   "look": [
+    12.0,
+    4.0,
+    -1.0
+   ],
+   "name": "street (Đặng Thái Thân, from the east, looking west)"
+  },
+  {
+   "at": [
+    -55.0,
+    -75.0
+   ],
+   "fly": true,
+   "look": [
+    22.0,
+    2.0,
+    14.0
+   ],
+   "name": "aerial (north-west, wide)",
+   "y": 60.0
+  }
+ ]
+}

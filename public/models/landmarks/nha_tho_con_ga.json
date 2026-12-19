@@ -1,0 +1,767 @@
+{
+ "builder": "cathedral",
+ "bytes": 206164,
+ "checks": [
+  {
+   "cell": "0_2",
+   "footprint": 452519411,
+   "offset_m": 0.0,
+   "ok": true,
+   "vertex_mean": [
+    68.91,
+    706.07
+   ]
+  },
+  {
+   "game": [
+    69.68,
+    704.7
+   ],
+   "offset_m": 1.567,
+   "ok": true,
+   "osm_anchor": "OSM way 452519411 centre (osm_pois.json)"
+  }
+ ],
+ "city_cells": [
+  "0_2"
+ ],
+ "colliders": [
+  {
+   "cx": 0.0,
+   "cz": -26.2,
+   "hx": 4.1,
+   "hz": 3.75,
+   "name": "tower",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 44.55
+  },
+  {
+   "cx": 0.0,
+   "cz": -9.825,
+   "hx": 8.15,
+   "hz": 12.625,
+   "name": "nave",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 18.0
+  },
+  {
+   "cx": 0.0,
+   "cz": 6.85,
+   "hx": 15.98,
+   "hz": 4.05,
+   "name": "transept",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 18.0
+  },
+  {
+   "cx": 0.0,
+   "cz": 16.2,
+   "hx": 12.9,
+   "hz": 5.3,
+   "name": "east",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 14.0
+  },
+  {
+   "cx": 0.0,
+   "cz": 24.34,
+   "hx": 7.0,
+   "hz": 2.84,
+   "name": "apse",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 14.0
+  },
+  {
+   "cx": 14.925,
+   "cz": -9.825,
+   "hx": 0.125,
+   "hz": 12.625,
+   "name": "side_terrace_out",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 1.4
+  },
+  {
+   "cx": 10.175,
+   "cz": -22.325,
+   "hx": 2.025,
+   "hz": 0.125,
+   "name": "side_terrace_front",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 1.4
+  },
+  {
+   "cx": 12.075,
+   "cz": -27.59,
+   "hx": 0.125,
+   "hz": 5.14,
+   "name": "side_cheek_in",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 1.4
+  },
+  {
+   "cx": 14.925,
+   "cz": -27.59,
+   "hx": 0.125,
+   "hz": 5.14,
+   "name": "side_cheek_out",
+   "rot": 0.0,
+   "y0": -4.229,
+   "y1": 1.4
+  },
+  {
+   "cx": 0.6,
+   "cz": -67.445,
+   "hx": 1.302,
+   "hz": 1.302,
+   "name": "statue_fence",
+   "rot": 0.0,
+   "y0": -4.516,
+   "y1": -2.816
+  },
+  {
+   "cx": 0.6,
+   "cz": -67.445,
+   "hx": 0.4,
+   "hz": 0.4,
+   "name": "statue",
+   "rot": 0.0,
+   "y0": -4.516,
+   "y1": 0.484
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    58.99,
+    684.47
+   ],
+   [
+    61.3,
+    709.05
+   ],
+   [
+    53.61,
+    711.43
+   ],
+   [
+    54.24,
+    718.31
+   ],
+   [
+    57.35,
+    719.1
+   ],
+   [
+    58.28,
+    726.94
+   ],
+   [
+    67.69,
+    733.5
+   ],
+   [
+    75.87,
+    732.59
+   ],
+   [
+    83.47,
+    724.1
+   ],
+   [
+    82.63,
+    716.55
+   ],
+   [
+    85.59,
+    714.57
+   ],
+   [
+    84.94,
+    708.31
+   ],
+   [
+    77.19,
+    707.26
+   ],
+   [
+    74.67,
+    683.02
+   ],
+   [
+    70.52,
+    683.36
+   ],
+   [
+    69.91,
+    675.88
+   ],
+   [
+    61.72,
+    676.66
+   ],
+   [
+    62.44,
+    684.13
+   ]
+  ]
+ ],
+ "dims_basis": {
+  "choir.eave": "inferred",
+  "choir.hw/z0/z1": "osm (chevet of the outline)",
+  "east_block.eave/ridge": "inferred",
+  "east_block.poly": "osm",
+  "nave.clerestory_hw/aisle_eave/aisle_roof_top/eave/pitch/bays/windows/buttress": "inferred",
+  "nave.z0/z1/hw": "osm",
+  "plinth": "inferred",
+  "side_stair": "inferred (rise from the DEM)",
+  "statue.world": "osm (node 12869705006)",
+  "statue.yaw/base_r/fence_r/fence_h/pedestal/figure_h/bar_step": "inferred",
+  "steps.hw/landing/riser/tread": "inferred (rise from the DEM)",
+  "tower.cross.arm/bar": "inferred",
+  "tower.hw/z0/z1": "osm (tower block of the footprint)",
+  "tower.portal_hw/portal_spring/oculus_r/belfry_hw/belfry_du/belfry_n/pinnacle_h/front": "inferred (form from ref-20 frames)",
+  "tower.rooster.l/h": "text x2+ (0.66 x 0.58 m)",
+  "tower.rooster.t/yaw": "inferred",
+  "tower.spire.apex_y + cross.h + rooster.h": "text x2+ (rooster top = 47.3 m above the floor; 47 m published)",
+  "tower.spire.base_r/drum_h": "inferred",
+  "tower.stage1_top/stage2_top/stage3_top/inset2/inset3": "inferred",
+  "transept.eave/pitch/rose_y/rose_r": "inferred",
+  "transept.hw/z0/z1": "osm",
+  "turrets": "inferred (existence: text, vi.wikipedia \"2 tháp chuông phụ\")"
+ },
+ "exclude": [
+  {
+   "cell": "0_2",
+   "id": 452519411,
+   "name": "Nhà thờ Chánh tòa (generic city block replaced by the Blender cathedral)",
+   "x": 68.91,
+   "z": 706.07
+  }
+ ],
+ "exclude_ids": [
+  452519411
+ ],
+ "exclude_points": [],
+ "footprint_world": [
+  [
+   58.99,
+   684.47
+  ],
+  [
+   61.3,
+   709.05
+  ],
+  [
+   53.61,
+   711.43
+  ],
+  [
+   54.24,
+   718.31
+  ],
+  [
+   57.35,
+   719.1
+  ],
+  [
+   58.28,
+   726.94
+  ],
+  [
+   67.69,
+   733.5
+  ],
+  [
+   75.87,
+   732.59
+  ],
+  [
+   83.47,
+   724.1
+  ],
+  [
+   82.63,
+   716.55
+  ],
+  [
+   85.59,
+   714.57
+  ],
+  [
+   84.94,
+   708.31
+  ],
+  [
+   77.19,
+   707.26
+  ],
+  [
+   74.67,
+   683.02
+  ],
+  [
+   70.52,
+   683.36
+  ],
+  [
+   69.91,
+   675.88
+  ],
+  [
+   61.72,
+   676.66
+  ],
+  [
+   62.44,
+   684.13
+  ]
+ ],
+ "glb": "nha_tho_con_ga.glb",
+ "ground": {
+  "floor_note": "floor = highest footprint ground (same as the city build's floor0 = b + g); the north side stands on a plinth reached by steps",
+  "floor_y": 1492.8,
+  "method": "bilinear ground.bin at the 18 footprint vertices (= landmarks.js Math.min(hf.height(...)))",
+  "plinth_bottom": -4.229,
+  "sampled_max": 1492.78,
+  "sampled_min": 1489.91,
+  "side": {
+   "foot_y": -3.442,
+   "n": 24,
+   "per": [
+    8,
+    8,
+    8
+   ],
+   "rr": 0.1643,
+   "z_foot": -32.73
+  },
+  "statue_ground": -4.016,
+  "statue_local": [
+   0.6,
+   -67.445
+  ],
+  "steps_ground": 1488.971,
+  "steps_rise": 4.329
+ },
+ "id": "nha_tho_con_ga",
+ "keepout_world": [
+  [
+   [
+    60.45,
+    666.28
+   ],
+   [
+    69.41,
+    665.39
+   ],
+   [
+    70.44,
+    675.82
+   ],
+   [
+    61.49,
+    676.71
+   ]
+  ],
+  [
+   [
+    73.76,
+    672.3
+   ],
+   [
+    80.78,
+    671.6
+   ],
+   [
+    84.31,
+    707.36
+   ],
+   [
+    77.3,
+    708.05
+   ]
+  ],
+  [
+   [
+    64.76,
+    638.7
+   ],
+   [
+    63.98,
+    640.44
+   ],
+   [
+    62.09,
+    640.62
+   ],
+   [
+    60.98,
+    639.08
+   ],
+   [
+    61.76,
+    637.35
+   ],
+   [
+    63.65,
+    637.16
+   ]
+  ]
+ ],
+ "lod1_distance": 260,
+ "name": "Nhà thờ Chính tòa Đà Lạt (Nhà thờ Con Gà)",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [
+  {
+   "cell": "0_2",
+   "centre": [
+    68.91,
+    706.07
+   ],
+   "id": 452519411,
+   "src": "osm"
+  }
+ ],
+ "position": {
+  "x": 68.912,
+  "y": 1492.8,
+  "z": 706.068
+ },
+ "provenance": {
+  "belfry_openings": {
+   "confidence": "medium (count), low (size)",
+   "source": "ref-20 frames cathedral_con_ga_front_forecourt_statue / _aerial_ramps_roofs (count and form); sizes inferred",
+   "tag": "inferred",
+   "value": "3 louvred round-arched openings per belfry face (was 2); opening half-width 0.6 m at 1.85 m centres"
+  },
+  "buttresses": {
+   "confidence": "low",
+   "source": "inferred (not mentioned by sources)",
+   "tag": "inferred",
+   "value": "stepped buttresses between the 6 aisle bays and at the transept corners"
+  },
+  "christ_statue": {
+   "confidence": "high (position, identity, material)",
+   "source": "osm:node/12869705006 (tourism=artwork, artwork_type=statue, material=marble, name Tượng Chúa Kito); references/17_key_places_audit/NOTES.md (POI (63, 639))",
+   "tag": "osm",
+   "value": "Tượng Chúa Kitô on the island between Trần Phú and Lê Đại Hành, on the cathedral axis 67 m north of the pivot; white marble figure"
+  },
+  "christ_statue_form": {
+   "confidence": "low (inferred)",
+   "source": "inferred: proportions read off the ref-20 frame tiktok/cathedral_con_ga_front_forecourt_statue.jpg (no text source gives any dimension; web search found none)",
+   "tag": "inferred",
+   "value": "hexagonal white openwork railing ~1.1 m (r 1.4 m: bars, top and mid rails), grey masonry pedestal 1.15 m + white cap 0.2 m, slender white robed figure 2.6 m facing the cathedral; total ~4.1 m"
+  },
+  "eave_heights": {
+   "confidence": "low",
+   "source": "inferred (NOTES suggested ~12 m eaves)",
+   "tag": "inferred",
+   "value": "aisles 7.0 m, nave/transept 13.0 m, ridge ~17.9 m"
+  },
+  "floor_level": {
+   "confidence": "medium (30 m DEM)",
+   "source": "ground.bin sampled at the footprint (max)",
+   "tag": "dem",
+   "value": "1492.8 m"
+  },
+  "length": {
+   "confidence": "high (published length agrees with outline + steps)",
+   "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t (\"chiều dài 65m\"); https://toplist.vn/top-list/nha-tho-dep-nhat-o-da-lat-5945.htm (\"chiều dài 65m\"); https://mytour.vn/vi/blog/bai-viet/dau-an-kien-truc-chau-au-co-kinh-tai-da-lat-kham-pha-nha-tho-con-ga.html (\"chiều dài 65m\"); osm:way/452519411",
+   "tag": "text x2+ (and osm)",
+   "value": "65 m published (3 text sources) = the 57.1 m OSM outline + ~8 m of front steps; the model follows the OSM outline"
+  },
+  "location": {
+   "confidence": "high",
+   "source": "osm:way/452519411 (data/raw/osm_pois.json, public/assets/geo/bld/c_0_2.json)",
+   "tag": "osm",
+   "value": "OSM way 452519411 (building=church, name Nhà thờ Chánh tòa), centre 11.9361571 N 108.4377041 E -> game (69.7, 704.7)"
+  },
+  "orientation": {
+   "confidence": "high",
+   "source": "osm footprint (tower block at the north end) + 'cửa chính hướng về núi Langbiang' (mia.vn, vi.wikipedia)",
+   "tag": "osm",
+   "value": "tower + main door at the north end, facing Trần Phú; rotation 0.0986 rad from the footprint's long edges"
+  },
+  "plan_outline": {
+   "confidence": "high (OSM trace)",
+   "source": "osm:way/452519411 footprint, measured in the rotated local frame",
+   "tag": "osm",
+   "value": "nave 15.9 x 24.5 m, transept 31.6 x 8.1 m, east block 25.4 m wide ending in a 3-sided chevet, tower 8.2 x 7.5 m; overall 57.1 m"
+  },
+  "roof": {
+   "confidence": "medium (colour, from 2025 frames), low (pitch)",
+   "source": "ref-20 frames cathedral_con_ga_aerial_ramps_roofs / _front_forecourt_statue (red tile on the nave, colour only); https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t says \"mái lợp ngói thạch bản\" (slate-type tile), colour not stated: conflict kept open",
+   "tag": "inferred",
+   "value": "nave/transept/apse roofs red-brown tile, steep (47 deg) gables; spire, lucarnes and turret cones slate grey-blue (see spire_colour)"
+  },
+  "rooster": {
+   "confidence": "high (size), medium (colour), low (outline)",
+   "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t (\"dài 0,66m, cao 0,58m\"); https://mytour.vn/vi/blog/bai-viet/dau-an-kien-truc-chau-au-co-kinh-tai-da-lat-kham-pha-nha-tho-con-ga.html (\"chiều dài 66cm và cao 58cm\", \"hợp kim nhôm nhẹ\"); https://en.wikipedia.org/wiki/St._Nicholas_Cathedral,_Da_Lat",
+   "tag": "text x2+ (size); inferred (outline, thickness, yaw)",
+   "value": "0.66 m long x 0.58 m high on the cross atop the spire (text x2+); gilded/brass colour (material sources conflict: bronze vs hollow light aluminium alloy); side outline (breast, comb, sickle tail, legs on the rod), 0.1 m thickness and the 0.5 rad vane yaw are inferred"
+  },
+  "secondary_towers": {
+   "confidence": "low (position)",
+   "source": "vi.wikipedia ('tháp chuông chính, 2 tháp chuông phụ'); position and size inferred",
+   "tag": "inferred",
+   "value": "2 small corner turrets on the facade, 13.6 m + spirelets to 17.6 m"
+  },
+  "side_stair": {
+   "confidence": "low (inferred)",
+   "source": "existence/position: ref-20 frames (cathedral_con_ga_front_forecourt_statue, cathedral_con_ga_aerial_ramps_roofs: stair on the left flank, smooth driveway on the right = OSM service way 1513535573); rise from the DEM; every dimension inferred (no OSM way, no text source)",
+   "tag": "inferred",
+   "value": "straight stair along the east flank (left side seen from Trần Phú) from the forecourt up to a paved side terrace at plinth level; 2.6 m wide, flights of <= 9 risers (<= 0.165 m, tread 0.32) with 1.3 m landings; terrace 6.9 m wide with a 0.9 m parapet"
+  },
+  "spire_colour": {
+   "confidence": "medium-high (colour from frames, no text source)",
+   "source": "references/20_social_refs/NOTES.md (cathedral section, (H)); tiktok cathedral_con_ga_front_forecourt_statue / _aerial_ramps_roofs frames (colour only); coordinator fact-check",
+   "tag": "inferred",
+   "value": "tower spire (plain stucco-smooth panels with thin lighter standing seams), its lucarne roofs and the two turret cones slate grey-blue (zinc/slate), not pink plaster; nave roofs stay red tile"
+  },
+  "stained_glass": {
+   "confidence": "high (existence), pattern not modelled",
+   "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t (\"70 tấm kính màu\"); https://toplist.vn/top-list/nha-tho-dep-nhat-o-da-lat-5945.htm (\"70 tấm kính màu\"); https://mia.vn/cam-nang-du-lich/nha-tho-con-ga-dam-say-truoc-ve-dep-chau-au-co-kinh-giua-long-da-lat-1303",
+   "tag": "text x2+ (count; not modelled as images)",
+   "value": "70 panels (Louis Balmet, Grenoble); modelled as tinted glass that is lit at night, no images"
+  },
+  "steps": {
+   "confidence": "low",
+   "source": "terrain data (DEM) + inferred layout",
+   "tag": "inferred",
+   "value": "front steps from the forecourt up to the plinth (rise from the DEM)"
+  },
+  "style_and_windows": {
+   "confidence": "high",
+   "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t (\"kiến trúc Roman\", \"Cửa sổ có vòm cung tròn\"); https://en.wikipedia.org/wiki/St._Nicholas_Cathedral,_Da_Lat",
+   "tag": "text x2+",
+   "value": "Romanesque; round-arched windows (NOT pointed Gothic)"
+  },
+  "three_aisles": {
+   "confidence": "medium",
+   "source": "mia.vn ('1 gian lớn ở chính giữa và 2 gian nhỏ nằm 2 bên'); exterior heights inferred",
+   "tag": "inferred",
+   "value": "basilica section: clerestory nave 9.1 m wide with lower side aisles"
+  },
+  "tower_front": {
+   "confidence": "medium (form), low (size)",
+   "source": "ref-20 frames cathedral_con_ga_front_forecourt_statue / _aerial_ramps_roofs (form); every size inferred; roundels on E/W/S inferred",
+   "tag": "inferred",
+   "value": "north face of the tower: portal, two tall slit windows either side of a white shaft that rises into a relief cross-in-circle under the belfry (replaces the earlier large window and glazed oculus, which read as a clock); same roundel without the shaft on the other faces"
+  },
+  "tower_height": {
+   "confidence": "medium-high",
+   "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t (\"tháp chuông cao 47m\", infobox \"Cao 47m (đỉnh tháp chuông)\"); https://toplist.vn/top-list/nha-tho-dep-nhat-o-da-lat-5945.htm (\"tháp chuông cao 47m\"); https://mytour.vn/vi/blog/bai-viet/dau-an-kien-truc-chau-au-co-kinh-tai-da-lat-kham-pha-nha-tho-con-ga.html (\"tháp chuông cao 47m\"); https://mia.vn/cam-nang-du-lich/nha-tho-con-ga-dam-say-truoc-ve-dep-chau-au-co-kinh-giua-long-da-lat-1303. vi.wikipedia also says the rooster is \"cách mặt đất 27m\" (conflict, 47 m used)",
+   "tag": "text x2+",
+   "value": "47 m to the top of the rooster, measured from the church floor/terrace (plinth top); street side is ~3 m lower on the DEM"
+  },
+  "tower_stages": {
+   "confidence": "low",
+   "source": "inferred",
+   "tag": "inferred",
+   "value": "3 stages (15 / 21.5 / 29 m), oculus on stage 2, paired louvred belfry arches, octagonal spire to 44.6 m + cross + rooster"
+  },
+  "trim_colour": {
+   "confidence": "low",
+   "source": "inferred",
+   "tag": "inferred",
+   "value": "cream mouldings, cornices and arch surrounds"
+  },
+  "wall_colour": {
+   "confidence": "high (hue), exact shade inferred",
+   "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t (\"quét sơn màu hồng\"); https://mytour.vn/vi/blog/bai-viet/dau-an-kien-truc-chau-au-co-kinh-tai-da-lat-kham-pha-nha-tho-con-ga.html (\"màu hồng\"); https://mia.vn/cam-nang-du-lich/nha-tho-con-ga-dam-say-truoc-ve-dep-chau-au-co-kinh-giua-long-da-lat-1303 (\"hường\")",
+   "tag": "text x2+ (hue); inferred (exact shade)",
+   "value": "pink render (linear 0.86/0.50/0.44)"
+  },
+  "width": {
+   "confidence": "high",
+   "source": "https://vi.wikipedia.org/wiki/Nh%C3%A0_th%E1%BB%9D_ch%C3%ADnh_t%C3%B2a_%C4%90%C3%A0_L%E1%BA%A1t (\"rộng 14m\"); https://toplist.vn/top-list/nha-tho-dep-nhat-o-da-lat-5945.htm; https://mytour.vn/vi/blog/bai-viet/dau-an-kien-truc-chau-au-co-kinh-tai-da-lat-kham-pha-nha-tho-con-ga.html; osm:way/452519411",
+   "tag": "text x2+ (and osm)",
+   "value": "14 m published (3 text sources); nave 15.9 m in the OSM outline (incl. wall/buttress line)"
+  }
+ },
+ "provenance_rule": "tag per entry: \"text x2+\" = at least two text sources state it (listed; travel sites may copy each other); \"osm\" / \"dem\" = measured from OSM geometry / the terrain data; \"inferred\" = everything else, including any size or form read off a social-media frame (frames are used for form and colour only). See dims_basis for every dims key.",
+ "ramps": [
+  {
+   "cx": 0.0,
+   "cz": -35.84,
+   "hx": 4.0,
+   "hz": 4.29,
+   "name": "steps",
+   "rot": 0.0,
+   "y_minus_z": -4.329,
+   "y_plus_z": 0.5
+  },
+  {
+   "cx": 0.0,
+   "cz": -30.75,
+   "hx": 4.0,
+   "hz": 0.8,
+   "name": "landing",
+   "rot": 0.0,
+   "y_minus_z": 0.5,
+   "y_plus_z": 0.5
+  },
+  {
+   "cx": 13.5,
+   "cz": -31.45,
+   "hx": 1.3,
+   "hz": 1.28,
+   "name": "side_flight0",
+   "rot": 0.0,
+   "y_minus_z": -3.442,
+   "y_plus_z": -2.128
+  },
+  {
+   "cx": 13.5,
+   "cz": -29.52,
+   "hx": 1.3,
+   "hz": 0.65,
+   "name": "side_landing0",
+   "rot": 0.0,
+   "y_minus_z": -2.128,
+   "y_plus_z": -2.128
+  },
+  {
+   "cx": 13.5,
+   "cz": -27.59,
+   "hx": 1.3,
+   "hz": 1.28,
+   "name": "side_flight1",
+   "rot": 0.0,
+   "y_minus_z": -2.128,
+   "y_plus_z": -0.813
+  },
+  {
+   "cx": 13.5,
+   "cz": -25.66,
+   "hx": 1.3,
+   "hz": 0.65,
+   "name": "side_landing1",
+   "rot": 0.0,
+   "y_minus_z": -0.813,
+   "y_plus_z": -0.813
+  },
+  {
+   "cx": 13.5,
+   "cz": -23.73,
+   "hx": 1.3,
+   "hz": 1.28,
+   "name": "side_flight2",
+   "rot": 0.0,
+   "y_minus_z": -0.813,
+   "y_plus_z": 0.501
+  },
+  {
+   "cx": 11.475,
+   "cz": -9.825,
+   "hx": 3.325,
+   "hz": 12.625,
+   "name": "side_terrace",
+   "rot": 0.0,
+   "y_minus_z": 0.5,
+   "y_plus_z": 0.5
+  }
+ ],
+ "rotation_y": 0.098614,
+ "source": "OSM way 452519411 footprint + published dimensions; elevations partly inferred (see provenance)",
+ "spec_version": 3,
+ "tris": {
+  "lod0": 11808,
+  "lod1": 2024
+ },
+ "v": "28461416c7",
+ "veg_clear": [
+  {
+   "lx": 0,
+   "lz": -5,
+   "r": 34
+  },
+  {
+   "lx": 0,
+   "lz": -40,
+   "r": 10
+  },
+  {
+   "lx": 0.6,
+   "lz": -67.4,
+   "r": 3.5
+  }
+ ],
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    -10.0,
+    -74.0
+   ],
+   "fly": false,
+   "look": [
+    0,
+    21,
+    -26
+   ],
+   "name": "street (Trần Phú forecourt, facade + tower)"
+  },
+  {
+   "at": [
+    -95.0,
+    -85.0
+   ],
+   "fly": true,
+   "look": [
+    0,
+    12,
+    -2
+   ],
+   "name": "aerial (north-west, 3/4)",
+   "y": 70
+  },
+  {
+   "at": [
+    -48.0,
+    -34.0
+   ],
+   "fly": false,
+   "look": [
+    0,
+    15,
+    -8
+   ],
+   "name": "street (side, west)"
+  },
+  {
+   "at": [
+    -4.0,
+    -84.0
+   ],
+   "fly": false,
+   "look": [
+    0,
+    12,
+    -30
+   ],
+   "name": "street (across Trần Phú: Christ statue + facade)"
+  },
+  {
+   "at": [
+    26.0,
+    -40.0
+   ],
+   "fly": false,
+   "look": [
+    12.5,
+    0.0,
+    -20.0
+   ],
+   "name": "street (east side stair + terrace)"
+  }
+ ]
+}

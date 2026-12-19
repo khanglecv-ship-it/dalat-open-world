@@ -1,0 +1,292 @@
+{
+ "exclude": [
+  {
+   "id": null,
+   "x": 1311.58,
+   "z": 1424.2,
+   "name": "Microsoft ML footprint 523 m2 (block A of the Đà Lạt Apex model)"
+  },
+  {
+   "id": null,
+   "x": 1330.91,
+   "z": 1414.53,
+   "name": "Microsoft ML footprint 566 m2 (block B + hall of the Đà Lạt Apex model)"
+  },
+  {
+   "id": null,
+   "x": 1313.71,
+   "z": 1429.57,
+   "name": "Microsoft ML footprint (overlaps the Công ty TNHH Đà Lạt Apex (21 Đặng Thái Thân) model)"
+  },
+  {
+   "id": null,
+   "x": 1339.65,
+   "z": 1421.91,
+   "name": "Microsoft ML footprint (overlaps the Công ty TNHH Đà Lạt Apex (21 Đặng Thái Thân) model)"
+  },
+  {
+   "id": 1445968075,
+   "x": -27.65,
+   "z": -103.29,
+   "name": "OSM 1445968075, row of houses under the market bridge (rebuilt in the market model)"
+  },
+  {
+   "id": null,
+   "x": -2.41,
+   "z": -80.3,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)"
+  },
+  {
+   "id": null,
+   "x": -57.05,
+   "z": -11.39,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)"
+  },
+  {
+   "id": null,
+   "x": -71.35,
+   "z": -7.15,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)"
+  },
+  {
+   "id": null,
+   "x": -42.72,
+   "z": 10.52,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)"
+  },
+  {
+   "id": null,
+   "x": -32.7,
+   "z": 2.96,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model"
+  },
+  {
+   "id": 525191979,
+   "x": 117.72,
+   "z": -146.08,
+   "name": "OSM 525191979 Chợ Đà Lạt mới / Dalat Center + Hôtel Colline (replaced by the hero model)"
+  },
+  {
+   "id": null,
+   "x": 68.87,
+   "z": -212.38,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 78.89,
+   "z": -214.12,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 87.06,
+   "z": -214.07,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 91.98,
+   "z": -213.81,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 97.21,
+   "z": -213.53,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 104.14,
+   "z": -213.08,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 110.53,
+   "z": -212.43,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 115.44,
+   "z": -211.55,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Dalat Center / Hôtel Colline (Chợ Đà Lạt mới) model"
+  },
+  {
+   "id": null,
+   "x": 137.44,
+   "z": -178.51,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model"
+  },
+  {
+   "id": null,
+   "x": 137.62,
+   "z": -173.74,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model"
+  },
+  {
+   "id": null,
+   "x": 139.3,
+   "z": -169.88,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model"
+  },
+  {
+   "id": null,
+   "x": 142.12,
+   "z": -166.0,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model"
+  },
+  {
+   "id": null,
+   "x": 143.37,
+   "z": -160.77,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model"
+  },
+  {
+   "id": 452519411,
+   "x": 68.91,
+   "z": 706.07,
+   "name": "Nhà thờ Chánh tòa (generic city block replaced by the Blender cathedral)"
+  },
+  {
+   "id": 308446691,
+   "x": -111.85,
+   "z": -112.88,
+   "name": "OSM 308446691, Rạp Hòa Bình (replaced by the hero model)"
+  },
+  {
+   "id": null,
+   "x": -88.97,
+   "z": -157.13,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model"
+  },
+  {
+   "id": null,
+   "x": -92.81,
+   "z": -159.12,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model"
+  },
+  {
+   "id": null,
+   "x": -96.89,
+   "z": -161.2,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model"
+  },
+  {
+   "id": null,
+   "x": -101.94,
+   "z": -163.87,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model"
+  },
+  {
+   "id": null,
+   "x": -106.43,
+   "z": -166.43,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model"
+  },
+  {
+   "id": null,
+   "x": -62.63,
+   "z": -138.24,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model"
+  },
+  {
+   "id": null,
+   "x": -67.19,
+   "z": -126.08,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Rạp Hòa Bình (Rạp 3/4, nay cà phê Độc Lập) + ki ốt quanh rạp + tiền sảnh, trạng thái giữa tháng 12/2026 model"
+  },
+  {
+   "id": 525191980,
+   "x": -67.6,
+   "z": -28.4,
+   "name": "OSM 525191980 Galaxy Tulip (replaced by the ring landmark; the market spec keeps it in keep_ids)"
+  },
+  {
+   "id": null,
+   "x": -57.05,
+   "z": -11.39,
+   "name": "Microsoft ML footprint (overlaps the Galaxy Tulip (05 Nguyễn Thị Minh Khai, north side of the big stair) model)"
+  },
+  {
+   "id": null,
+   "x": -71.35,
+   "z": -7.15,
+   "name": "Microsoft ML footprint (overlaps the Galaxy Tulip (05 Nguyễn Thị Minh Khai, north side of the big stair) model)"
+  },
+  {
+   "id": 525191981,
+   "x": -25.9,
+   "z": 45.2,
+   "name": "OSM 525191981 Nice Dream Hotel, small piece north of the service road (replaced by the ring landmark)"
+  },
+  {
+   "id": null,
+   "x": -18.7,
+   "z": 55.0,
+   "name": "OSM 525191981 Nice Dream Hotel, main piece (same id; point entry so its outline is culled too)"
+  },
+  {
+   "id": 1534441231,
+   "x": -13.0,
+   "z": 78.9,
+   "name": "OSM 1534441231 McDonald's (replaced by the ring landmark)"
+  },
+  {
+   "id": 1445968077,
+   "x": 44.3,
+   "z": -47.0,
+   "name": "OSM 1445968077 (replaced by the Sandals Flora landmark)"
+  },
+  {
+   "id": null,
+   "x": 25.63,
+   "z": -26.86,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model"
+  },
+  {
+   "id": null,
+   "x": 23.73,
+   "z": -30.79,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model"
+  },
+  {
+   "id": null,
+   "x": 19.39,
+   "z": -37.02,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model"
+  },
+  {
+   "id": null,
+   "x": 76.97,
+   "z": -62.16,
+   "name": "Microsoft ML footprint (overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model)"
+  },
+  {
+   "id": null,
+   "x": 26.86,
+   "z": -19.5,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Sandals Flora Hotel (37–40 Nguyễn Thị Minh Khai, east of the market roundabout) model"
+  },
+  {
+   "id": 308445218,
+   "x": 72.9,
+   "z": 69.4,
+   "name": "OSM 308445218 Golf 3 / TTC Hotel (replaced by the ring landmark)"
+  },
+  {
+   "id": 1303227328,
+   "x": 57.0,
+   "z": 5.0,
+   "name": "OSM 1303227328 (replaced by the ring landmark)"
+  },
+  {
+   "id": null,
+   "x": 54.35,
+   "z": -24.3,
+   "name": "Microsoft ML footprint (overlaps the White classical block east of the roundabout (OSM 1303227328, name not identified) model)"
+  }
+ ]
+}

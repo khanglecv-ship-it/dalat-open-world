@@ -1,0 +1,2136 @@
+{
+ "builder": "market_dl",
+ "bytes": 1725520,
+ "checks": [],
+ "city_cells": [
+  "-1_-1",
+  "-1_0"
+ ],
+ "colliders": [
+  {
+   "cx": 83.763,
+   "cz": 23.183,
+   "hx": 3.456,
+   "hz": 0.35,
+   "name": "khu_a0",
+   "rot": 1.606,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 83.564,
+   "cz": 17.535,
+   "hx": 2.395,
+   "hz": 0.35,
+   "name": "khu_a1",
+   "rot": 1.605,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 83.37,
+   "cz": 11.892,
+   "hx": 3.452,
+   "hz": 0.35,
+   "name": "khu_a2",
+   "rot": 1.605,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 83.151,
+   "cz": 6.28,
+   "hx": 2.365,
+   "hz": 0.35,
+   "name": "khu_a3",
+   "rot": 1.616,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 83.0,
+   "cz": 2.006,
+   "hx": 2.112,
+   "hz": 0.35,
+   "name": "khu_a4",
+   "rot": 1.595,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 33.587,
+   "cz": 0.059,
+   "hx": 2.795,
+   "hz": 0.35,
+   "name": "khu_a6",
+   "rot": -3.141,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 28.658,
+   "cz": 0.052,
+   "hx": 2.334,
+   "hz": 0.35,
+   "name": "khu_a7",
+   "rot": 3.138,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 13.211,
+   "cz": 0.024,
+   "hx": 13.313,
+   "hz": 0.35,
+   "name": "khu_a8",
+   "rot": 3.14,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 0.176,
+   "cz": 7.459,
+   "hx": 7.558,
+   "hz": 0.35,
+   "name": "khu_a9",
+   "rot": -1.547,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 2.403,
+   "cz": 15.566,
+   "hx": 2.251,
+   "hz": 0.35,
+   "name": "khu_a10",
+   "rot": -0.307,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 6.546,
+   "cz": 16.96,
+   "hx": 2.32,
+   "hz": 0.35,
+   "name": "khu_a11",
+   "rot": -0.342,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 10.683,
+   "cz": 18.608,
+   "hx": 2.337,
+   "hz": 0.35,
+   "name": "khu_a12",
+   "rot": -0.416,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 14.553,
+   "cz": 20.403,
+   "hx": 2.129,
+   "hz": 0.35,
+   "name": "khu_a13",
+   "rot": -0.454,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 18.59,
+   "cz": 22.617,
+   "hx": 2.68,
+   "hz": 0.35,
+   "name": "khu_a14",
+   "rot": -0.539,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 22.661,
+   "cz": 25.196,
+   "hx": 2.341,
+   "hz": 0.35,
+   "name": "khu_a15",
+   "rot": -0.595,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 26.483,
+   "cz": 27.931,
+   "hx": 2.56,
+   "hz": 0.35,
+   "name": "khu_a16",
+   "rot": -0.645,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 29.904,
+   "cz": 30.647,
+   "hx": 2.01,
+   "hz": 0.35,
+   "name": "khu_a17",
+   "rot": -0.704,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 32.436,
+   "cz": 32.749,
+   "hx": 1.482,
+   "hz": 0.35,
+   "name": "khu_a18",
+   "rot": -0.679,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 34.704,
+   "cz": 34.21,
+   "hx": 1.431,
+   "hz": 0.35,
+   "name": "khu_a19",
+   "rot": -0.462,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 37.318,
+   "cz": 34.373,
+   "hx": 1.587,
+   "hz": 0.35,
+   "name": "khu_a20",
+   "rot": 0.294,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 43.788,
+   "cz": 29.912,
+   "hx": 6.558,
+   "hz": 0.35,
+   "name": "khu_a21",
+   "rot": 0.674,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 66.359,
+   "cz": 26.209,
+   "hx": 17.627,
+   "hz": 0.35,
+   "name": "khu_a22",
+   "rot": -0.019,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 40.79,
+   "cz": 0.026,
+   "hx": 4.51,
+   "hz": 0.35,
+   "name": "khu_a_nw_36",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 46.4,
+   "cz": 0.026,
+   "hx": 1.1,
+   "hz": 0.35,
+   "name": "khu_a_nw_45",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 12.9
+  },
+  {
+   "cx": 65.225,
+   "cz": 0.026,
+   "hx": 17.725,
+   "hz": 0.35,
+   "name": "khu_a_nw_48",
+   "rot": 0.0,
+   "y0": -3.0,
+   "y1": 14.1
+  },
+  {
+   "cx": 117.505,
+   "cz": 0.904,
+   "hx": 34.696,
+   "hz": 0.35,
+   "name": "khu_b0",
+   "rot": 0.09,
+   "y0": -3.0,
+   "y1": 13.6
+  },
+  {
+   "cx": 152.323,
+   "cz": 10.561,
+   "hx": 12.877,
+   "hz": 0.35,
+   "name": "khu_b1",
+   "rot": -1.542,
+   "y0": -3.0,
+   "y1": 13.6
+  },
+  {
+   "cx": 118.165,
+   "cz": 21.581,
+   "hx": 34.666,
+   "hz": 0.35,
+   "name": "khu_b2",
+   "rot": 3.091,
+   "y0": -3.0,
+   "y1": 13.6
+  },
+  {
+   "cx": 83.346,
+   "cz": 11.923,
+   "hx": 8.012,
+   "hz": 0.35,
+   "name": "khu_b3",
+   "rot": 1.608,
+   "y0": -3.0,
+   "y1": 13.6
+  },
+  {
+   "cx": 89.204,
+   "cz": 2.286,
+   "hx": 6.494,
+   "hz": 0.35,
+   "name": "link0_0",
+   "rot": -2.867,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 83.151,
+   "cz": 6.28,
+   "hx": 2.365,
+   "hz": 0.35,
+   "name": "link0_1",
+   "rot": -1.526,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 89.456,
+   "cz": 6.84,
+   "hx": 6.531,
+   "hz": 0.35,
+   "name": "link0_2",
+   "rot": 0.268,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 95.509,
+   "cz": 2.846,
+   "hx": 2.396,
+   "hz": 0.35,
+   "name": "link0_3",
+   "rot": 1.636,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 89.975,
+   "cz": 16.338,
+   "hx": 6.682,
+   "hz": 0.35,
+   "name": "link1_0",
+   "rot": 2.974,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 83.564,
+   "cz": 17.535,
+   "hx": 2.395,
+   "hz": 0.35,
+   "name": "link1_1",
+   "rot": -1.536,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 90.149,
+   "cz": 21.091,
+   "hx": 6.727,
+   "hz": 0.35,
+   "name": "link1_2",
+   "rot": -0.192,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 96.56,
+   "cz": 19.895,
+   "hx": 2.561,
+   "hz": 0.35,
+   "name": "link1_3",
+   "rot": 1.609,
+   "y0": 4.4,
+   "y1": 12.6
+  },
+  {
+   "cx": 46.138,
+   "cz": -34.887,
+   "hx": 35.259,
+   "hz": 0.35,
+   "name": "row0",
+   "rot": 0.027,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": 81.48,
+   "cz": -25.362,
+   "hx": 10.561,
+   "hz": 0.35,
+   "name": "row1",
+   "rot": -1.552,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": 44.038,
+   "cz": -14.294,
+   "hx": 37.742,
+   "hz": 0.35,
+   "name": "row2",
+   "rot": -3.125,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": 2.513,
+   "cz": -13.335,
+   "hx": 4.004,
+   "hz": 0.35,
+   "name": "row3",
+   "rot": -3.052,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": -6.321,
+   "cz": -10.654,
+   "hx": 5.568,
+   "hz": 0.35,
+   "name": "row4",
+   "rot": -2.701,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": -13.117,
+   "cz": -11.434,
+   "hx": 3.72,
+   "hz": 0.35,
+   "name": "row5",
+   "rot": 2.107,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": -8.623,
+   "cz": -19.629,
+   "hx": 8.23,
+   "hz": 0.35,
+   "name": "row6",
+   "rot": 0.675,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": 0.238,
+   "cz": -26.922,
+   "hx": 3.448,
+   "hz": 0.35,
+   "name": "row7",
+   "rot": 0.721,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": 6.872,
+   "cz": -31.542,
+   "hx": 4.872,
+   "hz": 0.35,
+   "name": "row8",
+   "rot": 0.53,
+   "y0": -2.5,
+   "y1": 16.0
+  },
+  {
+   "cx": 25.806,
+   "cz": -28.734,
+   "hx": 0.15,
+   "hz": 28.884,
+   "name": "parapet-1_6",
+   "rot": 0.019,
+   "y0": 8.22,
+   "y1": 9.92
+  },
+  {
+   "cx": 34.844,
+   "cz": -32.136,
+   "hx": 0.15,
+   "hz": 25.65,
+   "name": "parapet1_6",
+   "rot": 0.019,
+   "y0": 8.22,
+   "y1": 9.92
+  },
+  {
+   "cx": 35.382,
+   "cz": -3.208,
+   "hx": 0.15,
+   "hz": 0.484,
+   "name": "parapet1_60",
+   "rot": 0.019,
+   "y0": 8.22,
+   "y1": 9.92
+  },
+  {
+   "cx": 21.403,
+   "cz": -53.55,
+   "hx": 3.403,
+   "hz": 0.45,
+   "name": "balcony_wall18",
+   "rot": 0.0,
+   "y0": -6.0,
+   "y1": 9.87
+  },
+  {
+   "cx": 39.303,
+   "cz": -53.55,
+   "hx": 4.697,
+   "hz": 0.45,
+   "name": "balcony_wall35",
+   "rot": 0.0,
+   "y0": -6.0,
+   "y1": 9.87
+  },
+  {
+   "cx": 17.7,
+   "cz": -55.5,
+   "hx": 0.3,
+   "hz": 2.5,
+   "name": "terrace_side18",
+   "rot": 0.0,
+   "y0": -6.0,
+   "y1": 9.07
+  },
+  {
+   "cx": 44.3,
+   "cz": -55.5,
+   "hx": 0.3,
+   "hz": 2.5,
+   "name": "terrace_side44",
+   "rot": 0.0,
+   "y0": -6.0,
+   "y1": 9.07
+  },
+  {
+   "cx": 29.706,
+   "cz": -57.775,
+   "hx": 4.9,
+   "hz": 4.725,
+   "name": "bridge_abutment",
+   "rot": 0.0,
+   "y0": -6.0,
+   "y1": 8.12
+  },
+  {
+   "cx": 41.7,
+   "cz": -52.9,
+   "hx": 5.4,
+   "hz": 0.35,
+   "name": "ne_house0_0",
+   "rot": -0.0,
+   "y0": -3.0,
+   "y1": 9.4
+  },
+  {
+   "cx": 47.0,
+   "cz": -49.904,
+   "hx": 3.096,
+   "hz": 0.35,
+   "name": "ne_house0_1",
+   "rot": -1.571,
+   "y0": -3.0,
+   "y1": 9.4
+  },
+  {
+   "cx": 41.7,
+   "cz": -46.909,
+   "hx": 5.4,
+   "hz": 0.35,
+   "name": "ne_house0_2",
+   "rot": -3.142,
+   "y0": -3.0,
+   "y1": 9.4
+  },
+  {
+   "cx": 36.4,
+   "cz": -49.904,
+   "hx": 3.096,
+   "hz": 0.35,
+   "name": "ne_house0_3",
+   "rot": 1.571,
+   "y0": -3.0,
+   "y1": 9.4
+  },
+  {
+   "cx": 41.7,
+   "cz": -46.909,
+   "hx": 5.4,
+   "hz": 0.35,
+   "name": "ne_house1_0",
+   "rot": -0.0,
+   "y0": -3.0,
+   "y1": 8.6
+  },
+  {
+   "cx": 47.0,
+   "cz": -43.913,
+   "hx": 3.096,
+   "hz": 0.35,
+   "name": "ne_house1_1",
+   "rot": -1.571,
+   "y0": -3.0,
+   "y1": 8.6
+  },
+  {
+   "cx": 41.7,
+   "cz": -40.917,
+   "hx": 5.4,
+   "hz": 0.35,
+   "name": "ne_house1_2",
+   "rot": -3.142,
+   "y0": -3.0,
+   "y1": 8.6
+  },
+  {
+   "cx": 36.4,
+   "cz": -43.913,
+   "hx": 3.096,
+   "hz": 0.35,
+   "name": "ne_house1_3",
+   "rot": 1.571,
+   "y0": -3.0,
+   "y1": 8.6
+  },
+  {
+   "cx": 41.7,
+   "cz": -40.917,
+   "hx": 5.4,
+   "hz": 0.35,
+   "name": "ne_house2_0",
+   "rot": -0.0,
+   "y0": -3.0,
+   "y1": 7.8
+  },
+  {
+   "cx": 47.0,
+   "cz": -38.062,
+   "hx": 2.955,
+   "hz": 0.35,
+   "name": "ne_house2_1",
+   "rot": -1.571,
+   "y0": -3.0,
+   "y1": 7.8
+  },
+  {
+   "cx": 41.7,
+   "cz": -35.067,
+   "hx": 5.402,
+   "hz": 0.35,
+   "name": "ne_house2_2",
+   "rot": -3.115,
+   "y0": -3.0,
+   "y1": 7.8
+  },
+  {
+   "cx": 36.4,
+   "cz": -37.921,
+   "hx": 3.096,
+   "hz": 0.35,
+   "name": "ne_house2_3",
+   "rot": 1.571,
+   "y0": -3.0,
+   "y1": 7.8
+  },
+  {
+   "cx": -50.438,
+   "cz": 42.683,
+   "hx": 0.2,
+   "hz": 27.33,
+   "name": "stair_cheek-1",
+   "rot": 1.069,
+   "y0": -6.0,
+   "y1": 8.258
+  },
+  {
+   "cx": -42.644,
+   "cz": 28.481,
+   "hx": 0.2,
+   "hz": 27.33,
+   "name": "stair_cheek1",
+   "rot": 1.069,
+   "y0": -6.0,
+   "y1": 8.258
+  },
+  {
+   "cx": 4.879,
+   "cz": 57.571,
+   "hx": 2.6,
+   "hz": 2.6,
+   "name": "sculpture",
+   "rot": 0.0,
+   "y0": -6.0,
+   "y1": 8.0
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    -56.16,
+    -92.88
+   ],
+   [
+    -1.3,
+    -136.87
+   ],
+   [
+    11.65,
+    -120.44
+   ],
+   [
+    -47.57,
+    -73.96
+   ],
+   [
+    -53.34,
+    -68.7
+   ],
+   [
+    -58.4,
+    -59.01
+   ],
+   [
+    -65.11,
+    -61.73
+   ],
+   [
+    -61.15,
+    -77.5
+   ],
+   [
+    -59.81,
+    -84.06
+   ]
+  ],
+  [
+   [
+    -14.0,
+    -100.79
+   ],
+   [
+    -13.26,
+    -91.81
+   ],
+   [
+    -6.69,
+    -92.34
+   ],
+   [
+    -6.53,
+    -90.34
+   ],
+   [
+    -1.77,
+    -87.58
+   ],
+   [
+    -20.08,
+    -77.68
+   ],
+   [
+    -13.27,
+    -89.28
+   ],
+   [
+    -17.14,
+    -91.52
+   ],
+   [
+    -22.3,
+    -82.72
+   ],
+   [
+    -20.27,
+    -79.02
+   ],
+   [
+    -36.32,
+    -70.33
+   ],
+   [
+    -31.4,
+    -78.72
+   ],
+   [
+    -41.9,
+    -77.87
+   ],
+   [
+    -41.16,
+    -68.93
+   ],
+   [
+    -43.15,
+    -68.77
+   ],
+   [
+    -40.79,
+    -64.45
+   ],
+   [
+    -49.31,
+    -59.84
+   ],
+   [
+    -44.44,
+    -50.96
+   ],
+   [
+    -3.83,
+    -54.26
+   ],
+   [
+    1.26,
+    -62.93
+   ],
+   [
+    13.19,
+    -56.03
+   ],
+   [
+    15.29,
+    -59.62
+   ],
+   [
+    25.17,
+    -57.57
+   ],
+   [
+    27.68,
+    -69.53
+   ],
+   [
+    22.99,
+    -72.25
+   ],
+   [
+    25.95,
+    -77.29
+   ],
+   [
+    -4.28,
+    -74.83
+   ],
+   [
+    45.91,
+    -101.97
+   ],
+   [
+    45.73,
+    -101.13
+   ],
+   [
+    93.83,
+    -127.15
+   ],
+   [
+    80.32,
+    -151.8
+   ]
+  ],
+  [
+   [
+    -59.96,
+    -13.66
+   ],
+   [
+    -59.87,
+    -9.01
+   ],
+   [
+    -54.13,
+    -9.12
+   ],
+   [
+    -54.22,
+    -13.77
+   ]
+  ],
+  [
+   [
+    -75.14,
+    -5.17
+   ],
+   [
+    -67.99,
+    -4.52
+   ],
+   [
+    -67.57,
+    -9.13
+   ],
+   [
+    -74.72,
+    -9.78
+   ]
+  ],
+  [
+   [
+    -30.83,
+    17.28
+   ],
+   [
+    -36.19,
+    6.89
+   ],
+   [
+    -46.18,
+    11.98
+   ],
+   [
+    -47.36,
+    9.69
+   ],
+   [
+    -41.37,
+    6.64
+   ],
+   [
+    -44.8,
+    0.0
+   ],
+   [
+    -46.56,
+    0.9
+   ],
+   [
+    -44.43,
+    5.02
+   ],
+   [
+    -50.65,
+    8.19
+   ],
+   [
+    -42.8,
+    23.38
+   ]
+  ],
+  [
+   [
+    -30.34,
+    -1.45
+   ],
+   [
+    -27.7,
+    3.19
+   ],
+   [
+    -35.05,
+    7.36
+   ],
+   [
+    -37.69,
+    2.72
+   ]
+  ]
+ ],
+ "exclude": [
+  {
+   "cell": "-1_-1",
+   "id": 1445968075,
+   "name": "OSM 1445968075, row of houses under the market bridge (rebuilt in the market model)",
+   "x": -27.65,
+   "z": -103.29
+  },
+  {
+   "auto": "bld",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)",
+   "x": -2.41,
+   "z": -80.3
+  },
+  {
+   "auto": "bld",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)",
+   "x": -57.05,
+   "z": -11.39
+  },
+  {
+   "auto": "bld",
+   "cell": "-1_-1",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)",
+   "x": -71.35,
+   "z": -7.15
+  },
+  {
+   "auto": "bld",
+   "cell": "-1_0",
+   "id": null,
+   "name": "Microsoft ML footprint (overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model)",
+   "x": -42.72,
+   "z": 10.52
+  },
+  {
+   "auto": "infill",
+   "cell": "-1_0",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm) model",
+   "x": -32.7,
+   "z": 2.96
+  }
+ ],
+ "exclude_ids": [
+  1445968075
+ ],
+ "exclude_points": [
+  {
+   "x": -2.41,
+   "z": -80.3
+  },
+  {
+   "x": -57.05,
+   "z": -11.39
+  },
+  {
+   "x": -71.35,
+   "z": -7.15
+  },
+  {
+   "x": -42.72,
+   "z": 10.52
+  },
+  {
+   "x": -32.7,
+   "z": 2.96
+  }
+ ],
+ "footprint_world": [],
+ "glb": "cho_da_lat.glb",
+ "ground": {
+  "bridge_head_ground_rel": 8.75,
+  "bridge_len": 63.77,
+  "floor_y": 1489.0,
+  "front_steps_drop": {
+   "20": 0.14,
+   "21": 0.1
+  },
+  "method": "pivot = west corner of OSM way 1303678482; floor = market front ground floor = bridge deck 1497.82 - 8.82 (references/15_cho_da_lat/STRUCTURE_2026.md D3); the forecourt / ring / stair terrain targets are in references/28_slopes/REQUEST_market.md",
+  "ring_centre_local": [
+   4.88,
+   57.57
+  ],
+  "ring_radius": 23.54,
+  "stair_layout": {
+   "end_s": 54.66,
+   "flights": [
+    [
+     14.3,
+     11
+    ],
+    [
+     22.43,
+     8
+    ],
+    [
+     31.67,
+     8
+    ],
+    [
+     39.21,
+     8
+    ],
+    [
+     47.25,
+     9
+    ],
+    [
+     52.02,
+     8
+    ]
+   ],
+   "riser": 0.1574,
+   "top_drape_max": 0.311,
+   "top_y": 7.758
+  },
+  "stair_len": 52.58,
+  "stair_step_count_osm": "52"
+ },
+ "id": "cho_da_lat",
+ "keepout_world": [
+  [
+   [
+    38.47,
+    -88.77
+   ],
+   [
+    34.22,
+    -93.97
+   ],
+   [
+    31.32,
+    -97.53
+   ],
+   [
+    27.09,
+    -102.72
+   ],
+   [
+    24.19,
+    -106.2
+   ],
+   [
+    21.68,
+    -109.35
+   ],
+   [
+    -15.46,
+    -81.08
+   ],
+   [
+    -19.75,
+    -77.82
+   ],
+   [
+    -23.32,
+    -75.13
+   ],
+   [
+    -44.39,
+    -59.19
+   ],
+   [
+    -35.09,
+    -47.52
+   ],
+   [
+    -31.04,
+    -48.97
+   ],
+   [
+    -26.81,
+    -50.31
+   ],
+   [
+    -22.45,
+    -51.34
+   ],
+   [
+    -18.47,
+    -52.13
+   ],
+   [
+    -13.34,
+    -52.7
+   ],
+   [
+    -8.87,
+    -52.94
+   ],
+   [
+    -3.95,
+    -52.96
+   ],
+   [
+    -0.13,
+    -52.76
+   ],
+   [
+    2.63,
+    -52.68
+   ],
+   [
+    5.24,
+    -53.17
+   ],
+   [
+    6.99,
+    -55.58
+   ],
+   [
+    10.16,
+    -68.1
+   ]
+  ],
+  [
+   [
+    -38.73,
+    -48.42
+   ],
+   [
+    6.82,
+    -57.89
+   ],
+   [
+    10.45,
+    -53.11
+   ],
+   [
+    -31.47,
+    -38.86
+   ]
+  ],
+  [
+   [
+    24.19,
+    -106.2
+   ],
+   [
+    75.31,
+    -152.83
+   ],
+   [
+    91.33,
+    -132.92
+   ],
+   [
+    34.22,
+    -93.97
+   ]
+  ],
+  [
+   [
+    31.9,
+    -116.4
+   ],
+   [
+    24.19,
+    -106.2
+   ],
+   [
+    27.09,
+    -102.72
+   ],
+   [
+    34.91,
+    -112.93
+   ]
+  ],
+  [
+   [
+    42.99,
+    -103.63
+   ],
+   [
+    31.32,
+    -97.53
+   ],
+   [
+    34.22,
+    -93.97
+   ],
+   [
+    46.11,
+    -99.82
+   ]
+  ],
+  [
+   [
+    -63.17,
+    -124.79
+   ],
+   [
+    -55.32,
+    -130.98
+   ],
+   [
+    -15.82,
+    -80.92
+   ],
+   [
+    -23.67,
+    -74.72
+   ]
+  ],
+  [
+   [
+    -65.6,
+    -115.91
+   ],
+   [
+    -43.93,
+    -132.35
+   ],
+   [
+    -33.9,
+    -119.13
+   ],
+   [
+    -55.56,
+    -102.69
+   ]
+  ],
+  [
+   [
+    -19.96,
+    -85.89
+   ],
+   [
+    -6.76,
+    -95.92
+   ],
+   [
+    -4.94,
+    -93.53
+   ],
+   [
+    -18.15,
+    -83.5
+   ]
+  ],
+  [
+   [
+    -56.16,
+    -92.88
+   ],
+   [
+    -1.3,
+    -136.87
+   ],
+   [
+    11.66,
+    -120.44
+   ],
+   [
+    -47.57,
+    -73.96
+   ],
+   [
+    -53.34,
+    -68.7
+   ],
+   [
+    -58.4,
+    -59.01
+   ],
+   [
+    -65.11,
+    -61.73
+   ],
+   [
+    -61.15,
+    -77.5
+   ],
+   [
+    -59.81,
+    -84.06
+   ]
+  ],
+  [
+   [
+    -47.38,
+    -123.33
+   ],
+   [
+    -38.94,
+    -129.74
+   ],
+   [
+    -35.32,
+    -124.97
+   ],
+   [
+    -43.76,
+    -118.56
+   ]
+  ],
+  [
+   [
+    -43.76,
+    -118.56
+   ],
+   [
+    -35.32,
+    -124.97
+   ],
+   [
+    -31.69,
+    -120.2
+   ],
+   [
+    -40.14,
+    -113.79
+   ]
+  ],
+  [
+   [
+    -40.14,
+    -113.79
+   ],
+   [
+    -31.69,
+    -120.2
+   ],
+   [
+    -28.24,
+    -115.65
+   ],
+   [
+    -36.51,
+    -109.02
+   ]
+  ],
+  [
+   [
+    -86.21,
+    9.88
+   ],
+   [
+    -88.74,
+    -7.13
+   ],
+   [
+    -33.68,
+    -15.3
+   ],
+   [
+    -31.16,
+    1.71
+   ]
+  ],
+  [
+   [
+    9.31,
+    -27.67
+   ],
+   [
+    11.75,
+    -23.4
+   ],
+   [
+    13.0,
+    -18.65
+   ],
+   [
+    12.97,
+    -13.73
+   ],
+   [
+    11.67,
+    -8.98
+   ],
+   [
+    9.19,
+    -4.74
+   ],
+   [
+    5.7,
+    -1.28
+   ],
+   [
+    1.42,
+    1.16
+   ],
+   [
+    -3.33,
+    2.41
+   ],
+   [
+    -8.25,
+    2.38
+   ],
+   [
+    -13.0,
+    1.08
+   ],
+   [
+    -17.24,
+    -1.4
+   ],
+   [
+    -20.7,
+    -4.89
+   ],
+   [
+    -23.14,
+    -9.16
+   ],
+   [
+    -24.39,
+    -13.92
+   ],
+   [
+    -24.36,
+    -18.84
+   ],
+   [
+    -23.06,
+    -23.58
+   ],
+   [
+    -20.58,
+    -27.83
+   ],
+   [
+    -17.09,
+    -31.29
+   ],
+   [
+    -12.81,
+    -33.73
+   ],
+   [
+    -8.06,
+    -34.98
+   ],
+   [
+    -3.14,
+    -34.95
+   ],
+   [
+    1.61,
+    -33.65
+   ],
+   [
+    5.85,
+    -31.17
+   ]
+  ],
+  [
+   [
+    2.71,
+    15.68
+   ],
+   [
+    2.87,
+    15.56
+   ],
+   [
+    2.99,
+    15.72
+   ]
+  ]
+ ],
+ "lod1_distance": 260,
+ "name": "Chợ Đà Lạt (Khu A + Khu B, cầu, bậc thang, bùng binh, chợ đêm)",
+ "night_distance": 500,
+ "overlapping_generic_footprints": [],
+ "position": {
+  "x": -44.39,
+  "y": 1489.0,
+  "z": -59.19
+ },
+ "provenance": {
+  "big_stair": {
+   "confidence": "high (route, step count), medium (flight layout)",
+   "source": "osm:way/99661181; fact-check",
+   "value": "52 risers (OSM step_count=52) W-E from Lê Đại Hành down to the roundabout west forecourt, flights + landings fitted over the DEM, grey steps, cheek walls, planters; the motorbike row and the 5-6 m stepped sidewalk on the west side of Lê Đại Hành ((-98,7) to (-44,85)) are a separate structure and are NOT part of this model"
+  },
+  "big_stair_fit": {
+   "confidence": "high (count), low (width)",
+   "source": "OSM 99661181 step_count; STRUCTURE_2026 D10/D11; width: 15 NOTES §4.2 estimate 20-25 m, 19 V6 \"very wide\", clamped by the Galaxy Tulip footprint ~11 m north of the centreline -> 16 m",
+   "value": "52 risers, 16 m wide (± 5), top landing carried 7 m on to the Lê Đại Hành kerb; flights fitted over terrain and the roads.js stair ribbon at build time (riser = (top - foot) / 52: 0.154 once the terrain request is applied)"
+  },
+  "bridge": {
+   "confidence": "high (finish), medium (width); ref 19 ~29 m length conflicts with OSM, OSM kept (medium)",
+   "source": "osm:way/1067653029; fact-check; ref 20 §1d",
+   "value": "OSM length 63.8 m, 9.4 m wide; octagon-and-square tiling (pink-brown centre field with small dark square insets) and 2.2 m ochre bands along both parapets; 1.0 m white-tile parapets WITHOUT a deck handrail; black steel pot frames with potted conifers; side stair with handrails on its walls; three piers"
+  },
+  "bridgehead_terrace": {
+   "confidence": "medium (elements), low (dimensions)",
+   "source": "references/16_khu_hoa_binh/NOTES.md; vlog V8 (grey stone retaining wall); wall height = whatever the terrain leaves (inferred)",
+   "value": "plateau-edge balcony 4 m deep at deck level with flower beds (kiosks removed Sep 2025, beds Oct 2025) on a grey stone retaining wall dropping toward the market; the old 26 x 16 m asphalt terrace + rubble wall removed (keep-out unchanged)"
+  },
+  "east_facade_bands": {
+   "confidence": "high (order, counts), medium (heights)",
+   "source": "fact-check against the saved 2026 frames (supersedes ref 20 §1a band list)",
+   "value": "south front, top to bottom: gold LED fringe + red serif CHỢ ĐÀ LẠT on the parapet band; ONE continuous ribbon of portrait openings at ~1.35 m centres with slim white mullions (~30 across); white horizontal-louvre band 1.5 m, 6 slats, stiles on the mullion lines; deep terracotta band 1.5 m; white beam; 1.2 m white chevron openwork balustrade in front of a dark recessed mezzanine; gallery slab with a white fascia of billboards, a red LED board and a yellow LED ticker on the centre bay; lit shopfronts"
+  },
+  "floor_y": {
+   "confidence": "medium (+0.6/-0.5)",
+   "source": "references/15_cho_da_lat/STRUCTURE_2026.md D3: bridge deck 1497.82 (level, = upper floor) - 8.8 m (façade read ground 4.0 + mezz 3.0 + band to ~9; stair 52 x 0.154 + LĐH ~1 m)",
+   "value": "1489.0 m (front ground floor F)"
+  },
+  "front_plan": {
+   "confidence": "medium",
+   "source": "15 NOTES §2.2 (photos P2/P3/P5 read nearly straight); audit A14",
+   "value": "concave OSM front arc pulled 60 % toward its chord (sagitta ~5 m -> ~2 m)"
+  },
+  "front_steps": {
+   "confidence": "inferred",
+   "source": "adaptive; STRUCTURE_2026 D7",
+   "value": "1.6 m threshold at floor level along the concave front, then steps (<= 0.16 m) down to the forecourt only where the terrain is still below the floor; none once the forecourt is at D7"
+  },
+  "ground_floor": {
+   "confidence": "medium (look), inferred (contents)",
+   "source": "15 NOTES §3.1-3.2 (P4/P5), 19 V4 (7 Dec 2026); audit A6/A7",
+   "value": "open stall bays: dark deep openings between white columns, part-raised yellow/grey shutters, crates, baskets and garment rails spilling out under the canopy (front + flanks); green corrugated lean-tos on the NW lane"
+  },
+  "heights": {
+   "confidence": "medium (bridge level high)",
+   "source": "STRUCTURE_2026.md §1/§3 (ref 20 deck frame scaled by the 1.0 m parapet; NOTES §2.3/§3.1 band heights)",
+   "value": "ground 0, mezzanine 4.4, bridge/upper floor 8.82 (abs 1497.82, unchanged), roof terrace 12.9, front parapet band 12.2-14.1; Khu B roof 12.6, A-B links 4.4-12.6"
+  },
+  "khu_b_canopy": {
+   "confidence": "low (Khu B façade)",
+   "source": "fix for the stepped per-bay slabs reported by the L agent at the Colline foot; façade detail of Khu B unknown (inferred)",
+   "value": "continuous shopfront band + canopy following the street grade on every Khu B face (and the Khu A flanks)"
+  },
+  "lettering": {
+   "confidence": "medium (typeface approximated with Times New Roman Bold / Arial Bold)",
+   "source": "ref 20 §1a-1c; ref 19 frames showed an older sans lettering",
+   "value": "'CHỢ ĐÀ LẠT' red serif (east and west), 'MARCHÉ' sans"
+  },
+  "louvre_orientation": {
+   "confidence": "high",
+   "source": "ref 20 §1a and the fact-check; earlier notes / ref 19 read vertical fins",
+   "value": "horizontal"
+  },
+  "naming": {
+   "confidence": "high",
+   "source": "coordinator fact-check (14 Dec 2026)",
+   "value": "the concave roundabout front faces S/SSE; the bridge face is the NORTH-WEST face"
+  },
+  "night_market": {
+   "confidence": "medium",
+   "source": "fact-check (the neon sign is on the gateway, not the building); ref 20 §1g",
+   "value": "free-standing NTMK gateway (white filigree, turquoise globes, yellow neon CHỢ ĐÊM / ĐÀ LẠT with neon flowers) and a generic LED billboard are permanent geometry; NIGHT node: tents along NTMK, stools/tables on the stair landings, tricycle carts"
+  },
+  "omitted": {
+   "confidence": "n/a",
+   "source": "left to the lead",
+   "value": "Pharmacity-type blue shopfront at the stair foot (belongs to a city building, no brand text allowed), Sandals Flora / Das Bavico / Colline hotels, Dalat Center terraces"
+  },
+  "outlines": {
+   "confidence": "high",
+   "source": "osm:way/1303678482, 308446687, 1445968075, 1067653029, 99661181, 125314010, 51561533",
+   "value": "Khu A, Khu B (+ two A-B links as the notches of 308446687), row, bridge, stair, roundabout and NTMK read from data/raw OSM at build time; nothing traced from images"
+  },
+  "pivot_frame": {
+   "confidence": "high",
+   "source": "osm:way/1303678482 (checked at build: a vertex lies within 5 cm of the pivot)",
+   "value": "west corner of Khu A, local +x along the north-west flank (rotation 0.64929)"
+  },
+  "roof": {
+   "confidence": "high (items), medium (positions, sizes); the separate white globe and striped balloon of the first pass were removed",
+   "source": "fact-check; ref 20 §1b",
+   "value": "planter strip at the NW parapet with 6 columnar cypresses 5.2-6.5 m; one balloon-shaped wireframe lantern (3.2 m) on a lattice mast at the W/SW end (white by day, pink/red at night); a rooftop structure with a railed upper deck carrying MARCHÉ (dark letters to the bridge, blue neon to the roundabout) and the shades; white stair kiosk on the SE flank; external stair from bridge level"
+  },
+  "roundabout": {
+   "confidence": "high (elements), medium (height 8-10 m), low (figure poses)",
+   "source": "osm:way/125314010; ref 20 §1e",
+   "value": "garden with 4 flower beds, hedge ring, paths, benches; stone sculpture 9.6 m: 3-step round plinth, rocks, two standing female figures, 5-tier stylised pine; ring of 14 parked cars"
+  },
+  "row_under_bridge": {
+   "confidence": "high (storey counts NE of the bridge), medium (SW / west block), low (dimensions)",
+   "source": "video QEwy90 frames 22-10 (4-storey tube houses NE of the bridge, NAM KHANG / THẢO SAN boards, shutters, balconies), 22-00 (same row, red-framed louvres), 21-30, 23-20 (west block: 3 storeys with window bands); market-ring2 2026-12-15. Floor heights (3.6 + 3.2 m), unit widths, colours, which units have balconies, sign unit positions: INFERRED",
+   "tag": "frame (counts, texts) / INFERRED (sizes)",
+   "value": "OSM 1445968075, 15 units opposite the market flank of the NW lane: 3 storeys south-west of the bridge (terrace end), 4 storeys north-east of it, 2 under the deck (capped under the soffit); west block 3 storeys; ground floors open stalls or roller shutters; upper floors window bands + small balconies; fascia texts NAM KHANG (unit 12, shuttered) and THẢO SAN (unit 9); rusty tôn roofs kept"
+  },
+  "west_face": {
+   "confidence": "high (composition), medium (dimensions)",
+   "source": "fact-check; ref 20 §1c",
+   "value": "NW (bridge) face, top to bottom: white tiled sign band with red CHỢ ĐÀ LẠT 0.9 m, window band with a red LED board in its centre, white fretwork valance, blue banner, ONE-storey doorway 2.5 m clear; two rows of white-framed glazing to the right seen from the bridge"
+  }
+ },
+ "ramps": [
+  {
+   "cx": 30.299,
+   "cz": -31.818,
+   "hx": 4.4,
+   "hz": 31.884,
+   "name": "bridge_deck",
+   "rot": 0.019,
+   "y_minus_z": 8.84,
+   "y_plus_z": 8.84
+  },
+  {
+   "cx": 31.0,
+   "cz": -56.0,
+   "hx": 13.0,
+   "hz": 2.0,
+   "name": "terrace",
+   "rot": 0.0,
+   "y_minus_z": 8.77,
+   "y_plus_z": 8.77
+  },
+  {
+   "cx": 41.45,
+   "cz": -1.575,
+   "hx": 0.975,
+   "hz": 3.95,
+   "name": "roof_stair",
+   "rot": 1.571,
+   "y_minus_z": 8.82,
+   "y_plus_z": 12.9
+  },
+  {
+   "cx": 46.4,
+   "cz": -0.975,
+   "hx": 1.0,
+   "hz": 1.575,
+   "name": "roof_landing",
+   "rot": 0.0,
+   "y_minus_z": 12.9,
+   "y_plus_z": 12.9
+  },
+  {
+   "cx": 42.0,
+   "cz": 8.0,
+   "hx": 40.5,
+   "hz": 7.3,
+   "name": "roof_a1",
+   "rot": 0.0,
+   "y_minus_z": 12.9,
+   "y_plus_z": 12.9
+  },
+  {
+   "cx": 54.0,
+   "cz": 20.5,
+   "hx": 29.0,
+   "hz": 5.3,
+   "name": "roof_a2",
+   "rot": 0.0,
+   "y_minus_z": 12.9,
+   "y_plus_z": 12.9
+  },
+  {
+   "cx": 21.1,
+   "cz": -60.375,
+   "hx": 3.7,
+   "hz": 2.375,
+   "name": "terrace_ext0",
+   "rot": 0.0,
+   "y_minus_z": 8.77,
+   "y_plus_z": 8.77
+  },
+  {
+   "cx": 36.7,
+   "cz": -60.0,
+   "hx": 2.1,
+   "hz": 2.0,
+   "name": "terrace_ext1",
+   "rot": 0.0,
+   "y_minus_z": 8.77,
+   "y_plus_z": 8.77
+  },
+  {
+   "cx": 39.7,
+   "cz": -59.0,
+   "hx": 0.9,
+   "hz": 1.0,
+   "name": "terrace_ext2",
+   "rot": 0.0,
+   "y_minus_z": 8.77,
+   "y_plus_z": 8.77
+  },
+  {
+   "cx": 44.59,
+   "cz": -5.0,
+   "hx": 1.2,
+   "hz": 7.59,
+   "name": "side_stair",
+   "rot": 1.571,
+   "y_minus_z": 8.82,
+   "y_plus_z": 1.211
+  },
+  {
+   "cx": 36.0,
+   "cz": -5.0,
+   "hx": 1.0,
+   "hz": 1.2,
+   "name": "side_stair_top",
+   "rot": 0.0,
+   "y_minus_z": 8.84,
+   "y_plus_z": 8.84
+  },
+  {
+   "cx": 36.25,
+   "cz": -1.275,
+   "hx": 1.25,
+   "hz": 1.275,
+   "name": "roof_stair_foot",
+   "rot": 0.0,
+   "y_minus_z": 8.82,
+   "y_plus_z": 8.82
+  },
+  {
+   "cx": -0.624,
+   "cz": 7.478,
+   "hx": 7.858,
+   "hz": 0.8,
+   "name": "front_landing9",
+   "rot": -1.547,
+   "y_minus_z": 0.06,
+   "y_plus_z": 0.06
+  },
+  {
+   "cx": 2.162,
+   "cz": 16.328,
+   "hx": 2.551,
+   "hz": 0.8,
+   "name": "front_landing10",
+   "rot": -0.307,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 6.278,
+   "cz": 17.714,
+   "hx": 2.62,
+   "hz": 0.8,
+   "name": "front_landing11",
+   "rot": -0.342,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 10.36,
+   "cz": 19.34,
+   "hx": 2.637,
+   "hz": 0.8,
+   "name": "front_landing12",
+   "rot": -0.416,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 14.202,
+   "cz": 21.122,
+   "hx": 2.429,
+   "hz": 0.8,
+   "name": "front_landing13",
+   "rot": -0.454,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 18.18,
+   "cz": 23.303,
+   "hx": 2.98,
+   "hz": 0.8,
+   "name": "front_landing14",
+   "rot": -0.539,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 22.213,
+   "cz": 25.858,
+   "hx": 2.641,
+   "hz": 0.8,
+   "name": "front_landing15",
+   "rot": -0.595,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 26.001,
+   "cz": 28.57,
+   "hx": 2.86,
+   "hz": 0.8,
+   "name": "front_landing16",
+   "rot": -0.645,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 29.386,
+   "cz": 31.256,
+   "hx": 2.31,
+   "hz": 0.8,
+   "name": "front_landing17",
+   "rot": -0.704,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 31.934,
+   "cz": 33.372,
+   "hx": 1.782,
+   "hz": 0.8,
+   "name": "front_landing18",
+   "rot": -0.679,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 34.347,
+   "cz": 34.927,
+   "hx": 1.731,
+   "hz": 0.8,
+   "name": "front_landing19",
+   "rot": -0.462,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 37.55,
+   "cz": 35.138,
+   "hx": 1.887,
+   "hz": 0.8,
+   "name": "front_landing20",
+   "rot": 0.294,
+   "y_minus_z": 0.0,
+   "y_plus_z": 0.0
+  },
+  {
+   "cx": 37.829,
+   "cz": 36.057,
+   "hx": 1.887,
+   "hz": 0.16,
+   "name": "front_steps20",
+   "rot": 0.294,
+   "y_minus_z": 0.0,
+   "y_plus_z": -0.14
+  },
+  {
+   "cx": 44.287,
+   "cz": 30.537,
+   "hx": 6.858,
+   "hz": 0.8,
+   "name": "front_landing21",
+   "rot": 0.674,
+   "y_minus_z": 0.08,
+   "y_plus_z": 0.08
+  },
+  {
+   "cx": 44.986,
+   "cz": 31.412,
+   "hx": 6.858,
+   "hz": 0.32,
+   "name": "front_steps21",
+   "rot": 0.674,
+   "y_minus_z": 0.08,
+   "y_plus_z": -0.1
+  },
+  {
+   "cx": -64.233,
+   "cz": 25.873,
+   "hx": 8.0,
+   "hz": 7.15,
+   "name": "stair_l0",
+   "rot": 1.069,
+   "y_minus_z": 7.758,
+   "y_plus_z": 7.758
+  },
+  {
+   "cx": -56.373,
+   "cz": 30.186,
+   "hx": 8.0,
+   "hz": 1.815,
+   "name": "stair_f0",
+   "rot": 1.069,
+   "y_minus_z": 7.758,
+   "y_plus_z": 6.027
+  },
+  {
+   "cx": -52.81,
+   "cz": 32.142,
+   "hx": 8.0,
+   "hz": 2.25,
+   "name": "stair_l1",
+   "rot": 1.069,
+   "y_minus_z": 6.027,
+   "y_plus_z": 6.027
+  },
+  {
+   "cx": -49.68,
+   "cz": 33.859,
+   "hx": 8.0,
+   "hz": 1.32,
+   "name": "stair_f1",
+   "rot": 1.069,
+   "y_minus_z": 6.027,
+   "y_plus_z": 4.768
+  },
+  {
+   "cx": -45.63,
+   "cz": 36.082,
+   "hx": 8.0,
+   "hz": 3.3,
+   "name": "stair_l2",
+   "rot": 1.069,
+   "y_minus_z": 4.768,
+   "y_plus_z": 4.768
+  },
+  {
+   "cx": -41.579,
+   "cz": 38.305,
+   "hx": 8.0,
+   "hz": 1.32,
+   "name": "stair_f2",
+   "rot": 1.069,
+   "y_minus_z": 4.768,
+   "y_plus_z": 3.509
+  },
+  {
+   "cx": -38.274,
+   "cz": 40.119,
+   "hx": 8.0,
+   "hz": 2.45,
+   "name": "stair_l3",
+   "rot": 1.069,
+   "y_minus_z": 3.509,
+   "y_plus_z": 3.509
+  },
+  {
+   "cx": -34.969,
+   "cz": 41.932,
+   "hx": 8.0,
+   "hz": 1.32,
+   "name": "stair_f3",
+   "rot": 1.069,
+   "y_minus_z": 3.509,
+   "y_plus_z": 2.25
+  },
+  {
+   "cx": -31.445,
+   "cz": 43.866,
+   "hx": 8.0,
+   "hz": 2.7,
+   "name": "stair_l4",
+   "rot": 1.069,
+   "y_minus_z": 2.25,
+   "y_plus_z": 2.25
+  },
+  {
+   "cx": -27.776,
+   "cz": 45.88,
+   "hx": 8.0,
+   "hz": 1.485,
+   "name": "stair_f4",
+   "rot": 1.069,
+   "y_minus_z": 2.25,
+   "y_plus_z": 0.834
+  },
+  {
+   "cx": -25.686,
+   "cz": 47.027,
+   "hx": 8.0,
+   "hz": 0.9,
+   "name": "stair_l5",
+   "rot": 1.069,
+   "y_minus_z": 0.834,
+   "y_plus_z": 0.834
+  },
+  {
+   "cx": -23.739,
+   "cz": 48.095,
+   "hx": 8.0,
+   "hz": 1.32,
+   "name": "stair_f5",
+   "rot": 1.069,
+   "y_minus_z": 0.834,
+   "y_plus_z": -0.425
+  }
+ ],
+ "rotation_y": 0.64929,
+ "source": "OSM ways 1303678482 (Khu A), 308446687 (Khu B + links), 1445968075 (row under the bridge), 1067653029 (bridge), 99661181 (stair), 125314010 (roundabout), 51561533 (Nguyễn Thị Minh Khai); façade bands, roof items, bridge finish and night-market items from references/20_social_refs/NOTES.md §1 (Nov–Dec 2026 clips, proportions and colours only); heights inferred; walkway under the bridge, stair finish (ochre relief treads, urns, south lattice balustrade, 8+ riser flights), bridge soffit beams + globe lamps, NW-lane screens / arrow boards / crates and the arch LED board + motifs from references/30_video_qewy90/NOTES.md Top 10 #6 #9 #10 (Aug 2026 footage; proportions, colours and placements inferred)",
+ "spec_version": 3,
+ "tris": {
+  "lod0": 99968,
+  "lod1": 24905,
+  "night": 4062
+ },
+ "v": "16d0b34321",
+ "veg_clear": [
+  {
+   "lx": 20,
+   "lz": 14,
+   "r": 24
+  },
+  {
+   "lx": 62,
+   "lz": 13,
+   "r": 24
+  },
+  {
+   "lx": 122,
+   "lz": 11,
+   "r": 32
+  },
+  {
+   "lx": 4.4,
+   "lz": 57.8,
+   "r": 19
+  },
+  {
+   "lx": 31,
+   "lz": -32,
+   "r": 12
+  },
+  {
+   "lx": 20,
+   "lz": -44,
+   "r": 13
+  },
+  {
+   "lx": 41,
+   "lz": -44,
+   "r": 9
+  }
+ ],
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    8.0,
+    31.0
+   ],
+   "fly": false,
+   "look": [
+    22.0,
+    11.0,
+    18.0
+   ],
+   "name": "street (forecourt in front of the concave east façade)"
+  },
+  {
+   "at": [
+    29.0,
+    -60.0
+   ],
+   "fly": false,
+   "look": [
+    31.0,
+    12.5,
+    0.0
+   ],
+   "name": "bridge from Khu Hòa Bình (west face, MARCHÉ)"
+  },
+  {
+   "at": [
+    55.0,
+    95.0
+   ],
+   "fly": true,
+   "look": [
+    35.0,
+    8.0,
+    15.0
+   ],
+   "name": "aerial (south-east, roundabout + façade)",
+   "y": 48
+  }
+ ]
+}

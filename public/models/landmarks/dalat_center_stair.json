@@ -1,0 +1,569 @@
+{
+ "builder": "dc_stair",
+ "bytes": 117068,
+ "checks": [],
+ "city_cells": [
+  "0_-1"
+ ],
+ "colliders": [
+  {
+   "cx": -22.0,
+   "cz": 49.8,
+   "hx": 10.6,
+   "hz": 0.35,
+   "name": "plaza_edge5",
+   "rot": 1.571,
+   "y0": 5.451,
+   "y1": 12.451
+  },
+  {
+   "cx": -11.0,
+   "cz": 47.15,
+   "hx": 0.15,
+   "hz": 0.15,
+   "name": "post0",
+   "rot": 0.0,
+   "y0": 11.451,
+   "y1": 16.651
+  },
+  {
+   "cx": -6.75,
+   "cz": 47.15,
+   "hx": 0.15,
+   "hz": 0.15,
+   "name": "post1",
+   "rot": 0.0,
+   "y0": 11.451,
+   "y1": 16.651
+  },
+  {
+   "cx": -2.5,
+   "cz": 47.15,
+   "hx": 0.15,
+   "hz": 0.15,
+   "name": "post2",
+   "rot": 0.0,
+   "y0": 11.451,
+   "y1": 16.651
+  },
+  {
+   "cx": 1.75,
+   "cz": 47.15,
+   "hx": 0.15,
+   "hz": 0.15,
+   "name": "post3",
+   "rot": 0.0,
+   "y0": 11.451,
+   "y1": 16.651
+  },
+  {
+   "cx": 6.0,
+   "cz": 47.15,
+   "hx": 0.15,
+   "hz": 0.15,
+   "name": "post4",
+   "rot": 0.0,
+   "y0": 11.451,
+   "y1": 16.651
+  }
+ ],
+ "cull_footprints": [
+  [
+   [
+    141.04,
+    -182.95
+   ],
+   [
+    143.15,
+    -178.8
+   ],
+   [
+    133.83,
+    -174.07
+   ],
+   [
+    131.72,
+    -178.21
+   ]
+  ],
+  [
+   [
+    143.15,
+    -178.8
+   ],
+   [
+    144.96,
+    -175.23
+   ],
+   [
+    132.08,
+    -168.68
+   ],
+   [
+    130.27,
+    -172.25
+   ]
+  ],
+  [
+   [
+    144.96,
+    -175.23
+   ],
+   [
+    146.96,
+    -171.31
+   ],
+   [
+    133.63,
+    -164.53
+   ],
+   [
+    131.64,
+    -168.45
+   ]
+  ],
+  [
+   [
+    146.96,
+    -171.31
+   ],
+   [
+    149.26,
+    -166.79
+   ],
+   [
+    137.27,
+    -160.69
+   ],
+   [
+    134.97,
+    -165.21
+   ]
+  ],
+  [
+   [
+    149.25,
+    -166.79
+   ],
+   [
+    151.7,
+    -161.97
+   ],
+   [
+    137.48,
+    -154.75
+   ],
+   [
+    135.03,
+    -159.57
+   ]
+  ]
+ ],
+ "dims_basis": {
+  "corridor.hw/ceil0/ceil1": "inferred",
+  "corridor.z0/z1": "osm (stair line through the south lobe)",
+  "dims.wall_lining/plaza/plaza_volumes/pergola/sign/planters": "inferred",
+  "levels": "dem/roads (L0, L3) + inferred (rest)",
+  "plan.corners": "osm (way 525191979)",
+  "position/rotation_y": "osm (way 525191978 stair foot)",
+  "stair.tread/riser/flights/landing": "inferred (total rise from dem/roads)"
+ },
+ "exclude": [
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model",
+   "x": 137.44,
+   "z": -178.51
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model",
+   "x": 137.62,
+   "z": -173.74
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model",
+   "x": 139.3,
+   "z": -169.88
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model",
+   "x": 142.12,
+   "z": -166.0
+  },
+  {
+   "auto": "infill",
+   "cell": "0_-1",
+   "id": null,
+   "name": "inferred infill lot (gen_infill.py), overlaps the Bậc thang Dalat Center (NTMK -> Phan Bội Châu) model",
+   "x": 143.37,
+   "z": -160.77
+  }
+ ],
+ "exclude_ids": [],
+ "exclude_points": [
+  {
+   "x": 137.44,
+   "z": -178.51
+  },
+  {
+   "x": 137.62,
+   "z": -173.74
+  },
+  {
+   "x": 139.3,
+   "z": -169.88
+  },
+  {
+   "x": 142.12,
+   "z": -166.0
+  },
+  {
+   "x": 143.37,
+   "z": -160.77
+  }
+ ],
+ "footprint_world": [],
+ "glb": "dalat_center_stair.glb",
+ "ground": {
+  "floor_y": 1489.7,
+  "footway_osm_local": [
+   [
+    -1.01,
+    41.04
+   ],
+   [
+    -1.66,
+    67.8
+   ]
+  ],
+  "levels": [
+   0.15,
+   3.917,
+   7.684,
+   11.451,
+   15.218,
+   18.985,
+   23.485,
+   26.885,
+   30.285,
+   33.685,
+   37.085,
+   40.485,
+   43.885,
+   47.285,
+   50.685
+  ],
+  "method": "y = 0 at the NTMK street surface at the stair foot (OSM 525191978 first node; DEM 1489.58 + road ribbon 0.1)",
+  "ntmk_at_foot": 0.076,
+  "pbc_at_footway_end": 11.52,
+  "stair_osm_local": [
+   [
+    0.0,
+    -0.0
+   ],
+   [
+    -1.01,
+    41.04
+   ]
+  ]
+ },
+ "id": "dalat_center_stair",
+ "keepout_world": [
+  [
+   [
+    134.46,
+    -155.88
+   ],
+   [
+    117.75,
+    -178.66
+   ],
+   [
+    131.15,
+    -188.25
+   ],
+   [
+    138.26,
+    -193.47
+   ],
+   [
+    142.05,
+    -186.62
+   ],
+   [
+    151.39,
+    -168.31
+   ]
+  ],
+  [
+   [
+    94.24,
+    -148.57
+   ],
+   [
+    89.39,
+    -155.18
+   ],
+   [
+    119.02,
+    -176.92
+   ],
+   [
+    123.87,
+    -170.31
+   ]
+  ]
+ ],
+ "lod1_distance": 160,
+ "lod2_distance": 320,
+ "name": "Bậc thang Dalat Center (NTMK -> Phan Bội Châu)",
+ "night_distance": 450,
+ "overlapping_generic_footprints": [],
+ "position": {
+  "x": 89.763,
+  "y": 1489.7,
+  "z": -150.37
+ },
+ "provenance": {
+  "finish": {
+   "confidence": "medium (hue), low (shade)",
+   "source": "ref-20 frames dalat_center_stairs_down_into_old_market, dalat_center_colline_entrance_pergola (colour only)",
+   "tag": "inferred",
+   "value": "treads/landings warm grey-brown on the concrete material, plaza light grey paving with darker stripes (was the crazy-paving stone texture), frames painted dark"
+  },
+  "frame": {
+   "confidence": "high",
+   "source": "osm:way/525191978, osm:way/525191979 (public/assets/geo/bld/c_0_-1.json; corners checked at build within 0.3 m)",
+   "tag": "osm",
+   "value": "pivot = foot of the covered steps OSM 525191978 on Nguyễn Thị Minh Khai; local +x along the NTMK face (footprint edge B-C), +z up the stair towards Phan Bội Châu"
+  },
+  "levels": {
+   "confidence": "medium (level count: one listing source + vlog), floor heights inferred",
+   "source": "DEM + roads.json surfaces (NTMK 1489.7, PBC 1501.1 / ~1508 at the hotel corner); listing figures \"14 tầng ... 3 khối\", \"4 tầng hầm và 10 tầng nổi\", site 5,032 m2, building area 4,759 m2, GFA 43,140 m2 (batdongsan.com.vn Đà Lạt Center project pages, via search snippets; page itself refused automated fetch); ref-19 vlog \"8-9 storey\" dark hotel blocks",
+   "tag": "dem (L0 = NTMK, L3 = Phan Bội Châu at the footway end, checked at build within 0.35 m); inferred (level count and floor heights: listing figures conflict: \"14 tầng, 3 khối\" / \"4 tầng hầm và 10 tầng nổi\" (batdongsan.com.vn Đà Lạt Center pages, one site) vs \"1 tầng hầm, chợ đêm, 3 tầng chợ mới + 7 tầng khách sạn\" (another listing) vs \"10 floors, rooms on floors 4-10\" (trip.com / hotels.com Colline Dalat))",
+   "value": "L0 0.15 (NTMK) .. 5 market/parking levels at 3.77 m .. L3 = 11.45 = Phan Bội Châu at the footway end .. L5 18.98 = hotel lobby at the PBC corner, 4.5 m lobby, 3.4 m typical floors; 14 levels in all, roof +50.7 m above NTMK (1540.4 m)"
+  },
+  "line": {
+   "confidence": "high (line), medium (one straight run)",
+   "source": "osm:way/525191978 (highway=steps, covered=yes, layer=-1), osm:way/1408382936 (highway=footway, covered=yes, layer=-1); ref-20 §1f (\"wide internal stair straight down into the old market hall\")",
+   "tag": "osm",
+   "value": "covered public stair straight through the south lobe of the building from NTMK (y 0) to the Phan Bội Châu plaza (y 11.45), then the covered footway to the street"
+  },
+  "plaza": {
+   "confidence": "medium (form), low (extent)",
+   "source": "frame dalat_center_colline_entrance_pergola (form/colour); extents inferred to stay off the road",
+   "tag": "inferred",
+   "value": "paved plaza at Phan Bội Châu level between the south lobe and the street, darker paving stripes, timber-slat pergola on dark steel beams/posts over the entrance, \"CHỢ MỚI DALAT CENTER\" lit sign"
+  },
+  "stair": {
+   "confidence": "low (dimensions inferred)",
+   "source": "width and finish from the frame dalat_center_stairs_down_into_old_market (proportions/colours); rise from the DEM/roads; riser/tread/landing counts inferred",
+   "tag": "inferred (rise from dem/roads)",
+   "value": "7 m wide corridor (6.8 m clear), 69 risers of 0.165 m / 0.32 m treads in 5 flights with 2 m landings; central double stainless handrail, wall handrails; rust wall lining, timber ceiling slats with LED lines"
+  }
+ },
+ "provenance_rule": "tag per entry: \"text x2+\" = at least two text sources state it; \"osm\" / \"dem\" = measured from OSM geometry / the terrain + road surfaces; \"inferred\" = everything else, including any size or form read off a social-media frame (frames give form and colour only). See dims_basis for every dims key.",
+ "ramps": [
+  {
+   "cx": 0.0,
+   "cz": 3.875,
+   "hx": 3.4,
+   "hz": 0.925,
+   "name": "threshold",
+   "rot": 0.0,
+   "y_minus_z": 0.15,
+   "y_plus_z": 0.15
+  },
+  {
+   "cx": 0.0,
+   "cz": 7.04,
+   "hx": 3.4,
+   "hz": 2.24,
+   "name": "flight0",
+   "rot": 0.0,
+   "y_minus_z": 0.15,
+   "y_plus_z": 2.477
+  },
+  {
+   "cx": 0.0,
+   "cz": 10.28,
+   "hx": 3.4,
+   "hz": 1.0,
+   "name": "landing0",
+   "rot": 0.0,
+   "y_minus_z": 2.477,
+   "y_plus_z": 2.477
+  },
+  {
+   "cx": 0.0,
+   "cz": 13.52,
+   "hx": 3.4,
+   "hz": 2.24,
+   "name": "flight1",
+   "rot": 0.0,
+   "y_minus_z": 2.477,
+   "y_plus_z": 4.803
+  },
+  {
+   "cx": 0.0,
+   "cz": 16.76,
+   "hx": 3.4,
+   "hz": 1.0,
+   "name": "landing1",
+   "rot": 0.0,
+   "y_minus_z": 4.803,
+   "y_plus_z": 4.803
+  },
+  {
+   "cx": 0.0,
+   "cz": 20.0,
+   "hx": 3.4,
+   "hz": 2.24,
+   "name": "flight2",
+   "rot": 0.0,
+   "y_minus_z": 4.803,
+   "y_plus_z": 7.13
+  },
+  {
+   "cx": 0.0,
+   "cz": 23.24,
+   "hx": 3.4,
+   "hz": 1.0,
+   "name": "landing2",
+   "rot": 0.0,
+   "y_minus_z": 7.13,
+   "y_plus_z": 7.13
+  },
+  {
+   "cx": 0.0,
+   "cz": 26.32,
+   "hx": 3.4,
+   "hz": 2.08,
+   "name": "flight3",
+   "rot": 0.0,
+   "y_minus_z": 7.13,
+   "y_plus_z": 9.291
+  },
+  {
+   "cx": 0.0,
+   "cz": 29.4,
+   "hx": 3.4,
+   "hz": 1.0,
+   "name": "landing3",
+   "rot": 0.0,
+   "y_minus_z": 9.291,
+   "y_plus_z": 9.291
+  },
+  {
+   "cx": 0.0,
+   "cz": 32.48,
+   "hx": 3.4,
+   "hz": 2.08,
+   "name": "flight4",
+   "rot": 0.0,
+   "y_minus_z": 9.291,
+   "y_plus_z": 11.451
+  },
+  {
+   "cx": 0.0,
+   "cz": 37.13,
+   "hx": 3.4,
+   "hz": 2.57,
+   "name": "landing4",
+   "rot": 0.0,
+   "y_minus_z": 11.451,
+   "y_plus_z": 11.451
+  },
+  {
+   "cx": -7.97,
+   "cz": 49.65,
+   "hx": 14.03,
+   "hz": 10.35,
+   "name": "plaza0",
+   "rot": 0.0,
+   "y_minus_z": 11.451,
+   "y_plus_z": 11.451
+  },
+  {
+   "cx": -0.97,
+   "cz": 61.9,
+   "hx": 7.03,
+   "hz": 1.9,
+   "name": "plaza1",
+   "rot": 0.0,
+   "y_minus_z": 11.451,
+   "y_plus_z": 11.451
+  }
+ ],
+ "rotation_y": 2.203816,
+ "source": "OSM 525191978 (steps, covered, layer -1) + 1408382936 (footway, covered); levels from the DEM/road surfaces; finish from the ref-20 frame dalat_center_stairs_down_into_old_market (proportions/colours)",
+ "spec_version": 2,
+ "tris": {
+  "lod0": 4636,
+  "lod1": 2614,
+  "lod2": 96
+ },
+ "v": "5b6b6d4b3b",
+ "veg_clear": [
+  {
+   "lx": -8,
+   "lz": 52,
+   "r": 16
+  }
+ ],
+ "verified": true,
+ "views": [
+  {
+   "at": [
+    -1.0,
+    -9.0
+   ],
+   "fly": false,
+   "look": [
+    0,
+    4,
+    14
+   ],
+   "name": "street (NTMK, at the stair foot)"
+  },
+  {
+   "at": [
+    0.0,
+    12.0
+   ],
+   "fly": true,
+   "look": [
+    0,
+    9,
+    34
+   ],
+   "name": "inside (first landing, looking up)",
+   "y": 2.6
+  },
+  {
+   "at": [
+    -6.0,
+    62.0
+   ],
+   "fly": true,
+   "look": [
+    -1,
+    14,
+    40
+   ],
+   "name": "plaza (Phan Bội Châu entrance, pergola)",
+   "y": 11.45
+  }
+ ]
+}

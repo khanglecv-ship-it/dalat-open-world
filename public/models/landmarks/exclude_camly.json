@@ -1,0 +1,78 @@
+{
+ "exclude": [
+  {
+   "id": 1508778779,
+   "x": -1869.7,
+   "z": 37.3,
+   "name": "Cam Ly park gazebo (OSM 1508778779) -> 1-storey octagonal pavilion"
+  },
+  {
+   "x": -1788.9,
+   "z": 79.9,
+   "name": "ML footprint 26 m S of the falls (rendered 4 storeys) -> 1-storey kiosk"
+  },
+  {
+   "id": 1481504933,
+   "x": -1782.0,
+   "z": 9.9,
+   "name": "Cam Ly park building OSM 1481504933 (2 storeys) -> pink 1-storey hillside hut"
+  },
+  {
+   "id": 1481504934,
+   "x": -1748.0,
+   "z": 28.0,
+   "name": "OSM 1481504934 building=house (estimated 3 storeys) -> 1-storey white pitched-roof house [L]"
+  },
+  {
+   "id": 1481504931,
+   "x": -1759.5,
+   "z": -1.7,
+   "name": "OSM 1481504931 building=house, no levels (estimated 4 storeys / 13.8 m) -> 2-storey house [L]"
+  },
+  {
+   "x": -2338.6,
+   "z": 107.3,
+   "name": "ML footprint opposite No. 31 (estimated 1 level, L-shaped) -> 1-storey corrugated-roof houses (camly_ndq)"
+  },
+  {
+   "x": -2329.9,
+   "z": 118.2,
+   "name": "ML footprint N side ch~233 -> 1-storey corrugated-roof houses (camly_ndq)"
+  },
+  {
+   "x": -2320.5,
+   "z": 113.6,
+   "name": "ML footprint N side ch~223 -> 1-storey corrugated-roof houses (camly_ndq)"
+  },
+  {
+   "x": -2361.3,
+   "z": 120.8,
+   "name": "ML footprint N side ch~266 -> 1-storey corrugated-roof houses (camly_ndq)"
+  },
+  {
+   "x": -2343.3,
+   "z": 151.6,
+   "name": "ML footprint of No. 31 NĐQ (estimated 2 levels) -> villa approximation (camly_ndq)"
+  },
+  {
+   "x": -2329.0,
+   "z": 152.0,
+   "name": "ML 257 m2 E of No. 31 (estimated 2 levels) -> 1-storey blue-grey gabled house [M, Apr-2025 photo]"
+  },
+  {
+   "x": -2367.44,
+   "z": 153.33,
+   "name": "ML 918 m2 slab W of Hẻm 31 (estimated 2 levels, reaches the carriageway) -> canopy, grey house, shopfront, old 2-storey house [M]"
+  },
+  {
+   "x": -2387.69,
+   "z": 150.8,
+   "name": "ML 53 m2 sliver W of Hẻm 31 (estimated 2 levels) -> part of the old 2-storey house lot [L]"
+  },
+  {
+   "x": -2368.0,
+   "z": 177.9,
+   "name": "ML 132 m2 behind W of Hẻm 31 (estimated 2 levels) -> 4-storey white block with balconies + solar heater [M form / L footprint]"
+  }
+ ]
+}
