@@ -37,6 +37,11 @@ export class Post {
     this.renderer = renderer; this.atmo = atmo;
     const rt = new THREE.WebGLRenderTarget(innerWidth, innerHeight, { type: THREE.HalfFloatType, samples: MOBILE ? 0 : 4 });   // phone: no MSAA on the HDR target (memory + bandwidth)
     this.composer = new EffectComposer(renderer, rt);
+    // perf 20/12: GTAO used to re-render the whole scene into its own normal+depth target (~400 extra draw calls per frame,
+    // the cost of a second main pass). The main pass now keeps its depth (resolved from MSAA into a depth texture) and GTAO
+    // reconstructs normals from it (GTAOPass NORMAL_VECTOR_TYPE 0), the usual approach in console engines. ?aoreuse=0 = old pass.
+    this.aoReuse = !/[?&]aoreuse=0/.test(location.search);
+    if (this.aoReuse) for (const t of [this.composer.renderTarget1, this.composer.renderTarget2]) { t.depthTexture = new THREE.DepthTexture(t.width, t.height); t.depthTexture.type = THREE.UnsignedIntType; }
     this.composer.addPass(new RenderPass(scene, camera));
     // Half-float overflow (sun disc seen from altitude can exceed 65504) produces Inf, which the bloom
     // blur spreads to NaN across the whole frame. Clamp before bloom.
@@ -59,6 +64,7 @@ export class Post {
         { radius: 0.9, distanceExponent: 1.6, thickness: 1.5, scale: 1.0, samples: 12, distanceFallOff: 1.0, screenSpaceRadius: false },
         { lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 4, rings: 2, samples: 8 });
       this.ao.blendIntensity = 0.85;
+      if (this.aoReuse) this.ao.setGBuffer(this.composer.renderTarget1.depthTexture);
       this.composer.addPass(this.ao);
     }
     this.composer.addPass(this.sanitize);
@@ -118,6 +124,10 @@ export class Post {
     this.lutPass.enabled = !!(L && L.on && L.lutOn);
     const sm = this.renderer.shadowMap;   // once per frame, before the composer (see constructor)
     if (this.shadowOnce) { sm.autoUpdate = false; sm.needsUpdate = true; } else sm.autoUpdate = true;
+    if (this.ao && this.aoReuse) {   // RenderPass draws into readBuffer (ping-pong): point GTAO at that one's depth
+      const d = this.composer.readBuffer.depthTexture, A = this.ao;
+      if (A.depthTexture !== d) { A.depthTexture = d; A.gtaoMaterial.uniforms.tDepth.value = d; A.pdMaterial.uniforms.tDepth.value = d; A.depthRenderMaterial.uniforms.tDepth.value = d; }
+    }
     if (this.enabled) this.composer.render(dt); else this.renderer.render(this.composer.passes[0].scene, this.composer.passes[0].camera);
   }
 }

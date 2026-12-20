@@ -30,6 +30,7 @@ import { MOBILE, TOUCH } from './device.js';
 import { setCityRenderer } from '../buildings/cityModels.js';
 import { TouchControls } from '../ui/touch.js';
 import { capLoadedTextures } from './mobileTex.js';
+import { SizeCull } from '../rendering/sizeCull.js';
 
 const $ = (id) => document.getElementById(id);
 const setLoad = (msg, f) => { $('loadmsg').textContent = msg; $('loadbar').style.width = (f * 100).toFixed(0) + '%'; };
@@ -123,10 +124,11 @@ async function boot() {
 
   const nightLights = new NightLights(scene, atmo, { dressing, arch });
   const warm = new ShaderWarm(renderer, scene, camera, { nightLights });
+  const sizeCull = new SizeCull(scene, camera, renderer, atmo);
   const qa = new QA({ renderer, scene, camera, player, cars, atmo, landmarks, terrain, buildings, veg, roads, hf, state, input, hud, water, loadTimes, traffic, post, dressing, phys, arch });
   hud.water = water;
   window.QA = qa;
-  qa.warm = warm;
+  qa.warm = warm; qa.sizeCull = sizeCull;
   const perfHud = new PerfHud(renderer, warm); qa.perfHud = perfHud;
   if (params.has('qa')) import('./bookmarks.js').then(m => m.install(qa)).catch(e => console.error('[bookmarks]', e));   // package B: QA.bm locked cameras + luminance metric
 
@@ -217,6 +219,7 @@ async function boot() {
     terrain.update(camP, 3); buildings.update(camP); veg.update(camP, 3);
     dressing.update(camP); arch.update(camP); traffic.update(dt, camP, state);
     // planar reflection for the nearest lake
+    sizeCull.update(dt);   // HZD-style screen-size threshold: sub-pixel props not drawn, tiny shadows dropped
     warm.update(dt);   // perf 19/12: compile upcoming light states / new materials before they are drawn
     water.update(camera, renderer, scene, [veg.group, dressing.group, atmo.rain, traffic.group].filter(Boolean));
     post.render(dt, state);

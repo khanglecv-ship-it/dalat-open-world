@@ -136,7 +136,7 @@ export class Water {
     this.uniforms.uActiveLevel.value = level;
     for (const m of this.lakes) m.material.userData.active = m === best;
     // mirror camera
-    const mc = this.mirrorCam; mc.copy(camera);
+    const mc = this.mirrorCam; mc.copy(camera); mc.layers.set(0);   // perf 20/12: layer 1 = small objects (sizeCull.js), not reflected
     const p = camera.position.clone(); p.y = 2 * level - p.y; mc.position.copy(p);
     const tgt = new THREE.Vector3(0, 0, -1).applyQuaternion(camera.quaternion).add(camera.position); tgt.y = 2 * level - tgt.y;
     mc.up.set(0, -1, 0).applyQuaternion(new THREE.Quaternion()); mc.up.set(0, 1, 0);

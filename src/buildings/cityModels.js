@@ -28,6 +28,10 @@ export const INFILL = !/[?&]infill=0/.test(location.search);   // L0 300 (was 38
 // cell is ~2 M vertices: 70-100 ms frames when a cell appeared). Each mesh is now uploaded on its own, by drawing it once
 // into a 1x1 target, at most UP_BUDGET ms per frame; the cell is added to the scene only when all of it is on the GPU (the
 // previous LOD stays visible meanwhile, so nothing pops or goes missing). ?stage=0 = old behaviour.
+// phone: off (the merged copies add ~120 MB JS heap while the GLB buffer stays referenced by the other meshes; L1 gains only 2 draws/cell)
+const SAME_MAT = /[?&]samemat=1/.test(location.search) || (!MOBILE && !/[?&]samemat=0/.test(location.search));
+const SHADOW_PROXY = !/[?&]sproxy=0/.test(location.search);
+const REFLECT = /plaster|concrete|stone|brick|tile|metal|shutter|interior|glass_op|far/;
 const UP_BUDGET = 3, STAGE = !/[?&]stage=0/.test(location.search);
 let upR = null, upScene = null, upCam = null, upRT = null, upProxy = null; const upQ = [];
 export function setCityRenderer(r) { upR = r; }
@@ -37,7 +41,7 @@ function sliced(gen) {   // run a generator a few ms per frame (pumpSliced, from
 }
 function* uploadGen(root) {
   if (!upR) return;
-  const meshes = []; root.traverse(o => { if (o.isMesh) meshes.push(o); });
+  const meshes = []; if (Array.isArray(root)) meshes.push(...root); else root.traverse(o => { if (o.isMesh) meshes.push(o); });
   if (!upScene) { upScene = new THREE.Scene(); upCam = new THREE.OrthographicCamera(); upRT = new THREE.WebGLRenderTarget(1, 1);
     upProxy = new THREE.Mesh(undefined, new THREE.MeshBasicMaterial()); upProxy.frustumCulled = false; upScene.add(upProxy); }
   for (const o of meshes) {
@@ -47,6 +51,8 @@ function* uploadGen(root) {
     yield;
   }
 }
+const PROXY_MAT = new THREE.MeshBasicMaterial({ colorWrite: false }), PROXY_MAT2 = new THREE.MeshBasicMaterial({ colorWrite: false, side: THREE.DoubleSide });
+function idxVer(srcs) { let v = 0; for (const o of srcs) v += o.geometry.index ? o.geometry.index.version : 0; return v; }
 function pumpSliced() {
   const t0 = performance.now();
   while (upQ.length && performance.now() - t0 < UP_BUDGET) { const j = upQ[0]; if (j.gen.next().done) { upQ.shift(); j.res(); } }
@@ -167,6 +173,10 @@ export class CityModels {
   update(cam, radius, unload) {
     if (!this.index) return;
     pumpSliced();
+    if (SHADOW_PROXY && (this._pf = (this._pf || 0) + 1) % 30 === 0) for (const c of this.cells.values()) {
+      const o = c.obj; if (!o || !o.userData.shadowProxies || o.userData.proxyBusy) continue;
+      if (idxVer(o.userData.shadowSrcs) !== o.userData.shadowVer) { o.userData.proxyBusy = true; sliced(this._shadowProxyGen(o, true)).then(() => { o.userData.proxyBusy = false; }); }
+    }
     const todo = [];
     for (const key in this.index.cells) {
       const [i, j] = key.split('_').map(Number);
@@ -197,10 +207,14 @@ export class CityModels {
         o.castShadow = !glass && /plaster|concrete|tile|metal|film|brick|stone|slate|fabric|wood/.test(o.material.name) && (lod < 2 || !/wood|fabric/.test(o.material.name));
         o.receiveShadow = !/interior|letters|lamp/.test(o.material.name);
         o.matrixAutoUpdate = false; o.updateMatrix();
+        // perf 20/12: the lake reflection draws only walls / roofs / lit windows; details go to layer 1 (drawn + shadowed, not reflected)
+        if (!REFLECT.test(o.material.name)) o.layers.set(1);
         this.stats.tris += o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3;
       });
-      if (lod >= 1) { await sliced(this._mergeFarGen(g.scene)); if (c.loading !== lod || this.cells.get(key) !== c) { dispose(g.scene); return; } }
+      if (lod >= 1) { await sliced(this._mergeFarGen(g.scene, lod)); if (c.loading !== lod || this.cells.get(key) !== c) { dispose(g.scene); return; } }
+      if (SAME_MAT) { await sliced(this._mergeSameMatGen(g.scene)); if (c.loading !== lod || this.cells.get(key) !== c) { dispose(g.scene); return; } }
       g.scene.name = `city:${key}:L${lod}`; g.scene.updateMatrixWorld(true);
+      if (SHADOW_PROXY) { await sliced(this._shadowProxyGen(g.scene, false)); if (c.loading !== lod || this.cells.get(key) !== c) { dispose(g.scene); return; } }
       await sliced(uploadGen(g.scene));
       if (c.loading !== lod || this.cells.get(key) !== c) { dispose(g.scene); return; }
       this.group.add(g.scene);
@@ -237,14 +251,16 @@ export class CityModels {
   // per long flight = the remaining 70-170 ms frames). Now a generator that writes straight into the merged arrays and
   // yields every ~16 k vertices; the same transforms are applied (position: matrix, normal: normal matrix + normalize),
   // so the result is the same mesh. The cell is shown only once it is done (the previous LOD stays meanwhile).
-  *_mergeFarGen(root) {
+  *_mergeFarGen(root, lod = 1) {
+    // L2 cells (> 1.1 km) are far outside the sun shadow box (+-140 m, see atmosphere): one mesh, no shadow (was 2 per cell)
+    const oneGroup = lod >= 2;
     root.updateMatrixWorld(true);
     const parts = [];
     root.traverse(o => { if (o.isMesh && !/glass|lamp/.test(o.material.name) && !o.material.transparent) parts.push(o); });
     if (parts.length < 2) return;
     const inv = new THREE.Matrix4().copy(root.matrixWorld).invert(), M = new THREE.Matrix4(), N = new THREE.Matrix3();
-    for (const shadow of [true, false]) {
-      const ps = parts.filter(o => o.castShadow === shadow); if (!ps.length) continue;
+    for (const shadow of oneGroup ? [false] : [true, false]) {
+      const ps = oneGroup ? parts : parts.filter(o => o.castShadow === shadow); if (!ps.length) continue;
       let nv = 0, ni = 0; for (const o of ps) { const c = o.geometry.attributes.position.count; nv += c; ni += o.geometry.index ? o.geometry.index.count : c; }
       const P = new Float32Array(nv * 3), NN = MOBILE ? new Int8Array(nv * 3) : new Float32Array(nv * 3), C = MOBILE ? new Uint16Array(nv * 4) : new Float32Array(nv * 4), I = new Uint32Array(ni);
       const nq = MOBILE ? 127 : 1, H = MOBILE ? THREE.DataUtils.toHalfFloat : (x) => x;   // phone: normals int8, colours half float (40 -> 23 bytes per vertex)
@@ -282,6 +298,92 @@ export class CityModels {
       root.add(mesh);
     }
     for (const o of parts) { o.parent.remove(o); o.geometry.dispose(); }
+  }
+  // perf 20/12 (HZD-style batching for the shadow pass): every shadow-casting mesh of a cell (an L0 cell has ~16) is merged
+  // into one position-only proxy per material side, on layer 2 (only shadow cameras render it); the source meshes stop
+  // casting. Same triangles, same transforms: the shadow map does not change. Rebuilt when a landmark culls triangles out
+  // of the cell (index version change, see update()). Only for cells with >= 3 casters (far cells already have 1).
+  *_shadowProxyGen(root, upload) {
+    root.updateMatrixWorld(true);
+    const srcs = root.userData.shadowSrcs || [];
+    if (!root.userData.shadowSrcs) root.traverse(o => { if (o.isMesh && o.castShadow && !o.userData.isShadowProxy) srcs.push(o); });
+    if (srcs.length < 3) return;
+    const inv = new THREE.Matrix4().copy(root.matrixWorld).invert(), M = new THREE.Matrix4(), made = [];
+    for (const dbl of [false, true]) {
+      const ps = srcs.filter(o => (o.material.side === THREE.DoubleSide) === dbl); if (!ps.length) continue;
+      let nv = 0, ni = 0; for (const o of ps) { const c = o.geometry.attributes.position.count; nv += c; ni += o.geometry.index ? o.geometry.index.count : c; }
+      const P = new Float32Array(nv * 3), I = new Uint32Array(ni); let vo = 0, io = 0, step = 0;
+      for (const o of ps) {
+        const pa = o.geometry.attributes.position, n = pa.count; M.copy(o.matrixWorld).premultiply(inv); const e = M.elements;
+        for (let i = 0; i < n; i++) {
+          const x = pa.getX(i), y = pa.getY(i), z = pa.getZ(i), j = (vo + i) * 3;
+          P[j] = e[0] * x + e[4] * y + e[8] * z + e[12]; P[j + 1] = e[1] * x + e[5] * y + e[9] * z + e[13]; P[j + 2] = e[2] * x + e[6] * y + e[10] * z + e[14];
+          if (++step % 32768 === 0) yield;
+        }
+        const ix = o.geometry.index;
+        if (ix) { const a = ix.array, c = ix.count; for (let t = 0; t < c; t++) I[io + t] = a[t] + vo; io += c; } else { for (let t = 0; t < n; t++) I[io + t] = vo + t; io += n; }
+        vo += n; yield;
+      }
+      const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.setIndex(new THREE.BufferAttribute(I, 1)); g.computeBoundingSphere();
+      const m = new THREE.Mesh(g, dbl ? PROXY_MAT2 : PROXY_MAT); m.name = 'shadowProxy';
+      m.castShadow = true; m.receiveShadow = false; m.layers.set(2); m.matrixAutoUpdate = false; m.userData.isShadowProxy = true; m.userData.noSizeCull = true;
+      made.push(m);
+    }
+    const gone = () => upload && !root.parent;   // a rebuild whose cell was dropped meanwhile: free, do not attach
+    if (gone()) { made.forEach(m => m.geometry.dispose()); return; }
+    if (upload) yield* uploadGen(made);
+    if (gone()) { made.forEach(m => m.geometry.dispose()); return; }
+    for (const old of root.userData.shadowProxies || []) { root.remove(old); old.geometry.dispose(); }
+    for (const o of srcs) o.castShadow = false;
+    for (const m of made) { root.add(m); m.updateMatrixWorld(true); }
+    root.userData.shadowSrcs = srcs; root.userData.shadowProxies = made; root.userData.shadowVer = idxVer(srcs);
+  }
+  // perf 20/12: a cell's GLB has 2 meshes per material (normal + '_inf_' infill lots): an L0 cell drew ~40 meshes for 20
+  // materials, an L1 cell 6 for 3. Meshes with the same material, flags and attribute layout are merged into one (same
+  // triangles, same order inside each source, transforms applied), as a generator (sliced). Nothing reads per-mesh infill
+  // flags (?infill=0 removes those meshes before this step).
+  *_mergeSameMatGen(root) {
+    root.updateMatrixWorld(true);
+    const groups = new Map();
+    root.traverse(o => {
+      if (!o.isMesh || o.isInstancedMesh || o.userData.isShadowProxy || /^far/.test(o.name)) return;
+      const g = o.geometry, sig = Object.keys(g.attributes).sort().map(n => { const a = g.attributes[n]; return n + a.itemSize + a.array.constructor.name + a.normalized + !!a.isInterleavedBufferAttribute; }).join(',');
+      const k = o.material.uuid + '|' + o.castShadow + o.receiveShadow + o.layers.mask + '|' + sig + '|' + !!g.index;
+      if (!groups.has(k)) groups.set(k, []); groups.get(k).push(o);
+    });
+    const inv = new THREE.Matrix4().copy(root.matrixWorld).invert(), M = new THREE.Matrix4(), N = new THREE.Matrix3();
+    for (const ms of groups.values()) {
+      if (ms.length < 2) continue;
+      const g0 = ms[0].geometry, names = Object.keys(g0.attributes);
+      if (names.some(n => g0.attributes[n].isInterleavedBufferAttribute)) continue;
+      const mats = ms.map(o => M.copy(o.matrixWorld).premultiply(inv).clone()), ident = mats.every(m => m.equals(new THREE.Matrix4()));
+      if (!ident && (g0.attributes.position.array.constructor !== Float32Array || (g0.attributes.normal && g0.attributes.normal.array.constructor !== Float32Array))) continue;
+      let nv = 0, ni = 0; for (const o of ms) { nv += o.geometry.attributes.position.count; ni += o.geometry.index ? o.geometry.index.count : 0; }
+      const out = {}; for (const n of names) { const a = g0.attributes[n]; out[n] = new a.array.constructor(nv * a.itemSize); }
+      const I = g0.index ? new Uint32Array(ni) : null; let vo = 0, io = 0;
+      for (let mi = 0; mi < ms.length; mi++) {
+        const g = ms[mi].geometry, n = g.attributes.position.count;
+        for (const nm of names) out[nm].set(g.attributes[nm].array.subarray(0, n * g.attributes[nm].itemSize), vo * g.attributes[nm].itemSize);
+        if (!ident) {
+          const e = mats[mi].elements, P = out.position; N.getNormalMatrix(mats[mi]); const m = N.elements, NN = out.normal;
+          for (let i = vo * 3, end = (vo + n) * 3; i < end; i += 3) {
+            const x = P[i], y = P[i + 1], z = P[i + 2];
+            P[i] = e[0] * x + e[4] * y + e[8] * z + e[12]; P[i + 1] = e[1] * x + e[5] * y + e[9] * z + e[13]; P[i + 2] = e[2] * x + e[6] * y + e[10] * z + e[14];
+            if (NN) { const a = NN[i], b = NN[i + 1], c = NN[i + 2]; let u = m[0] * a + m[3] * b + m[6] * c, v = m[1] * a + m[4] * b + m[7] * c, t = m[2] * a + m[5] * b + m[8] * c; const l = Math.sqrt(u * u + v * v + t * t) || 1; NN[i] = u / l; NN[i + 1] = v / l; NN[i + 2] = t / l; }
+          }
+        }
+        if (I) { const ix = g.index.array, c = g.index.count; for (let t = 0; t < c; t++) I[io + t] = ix[t] + vo; io += c; }
+        vo += n; yield;
+      }
+      const mg = new THREE.BufferGeometry();
+      for (const n of names) { const a = g0.attributes[n]; mg.setAttribute(n, new THREE.BufferAttribute(out[n], a.itemSize, a.normalized)); }
+      if (I) mg.setIndex(new THREE.BufferAttribute(I, 1));
+      const o0 = ms[0], mesh = new THREE.Mesh(mg, o0.material);
+      mesh.name = o0.name.replace('_inf_', '_'); mesh.castShadow = o0.castShadow; mesh.receiveShadow = o0.receiveShadow; mesh.layers.mask = o0.layers.mask;
+      mesh.matrixAutoUpdate = false; mesh.updateMatrix();   // identity: positions are already in the cell root's space
+      root.add(mesh); mesh.updateMatrixWorld(true);
+      for (const o of ms) { o.parent.remove(o); o.geometry.dispose(); }
+    }
   }
   _count(obj, s) { obj.traverse(o => { if (o.isMesh) this.stats.tris += s * (o.geometry.index ? o.geometry.index.count / 3 : o.geometry.attributes.position.count / 3); }); }
   _drop(key) {
